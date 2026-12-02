@@ -1,77 +1,95 @@
 📊 事件驅動選股日報 2026-12-02
 ════════════════════════════════
-掃描 129 則新聞  |  偵測 6 個事件
+掃描 129 則新聞  |  偵測 7 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
-**【今日盤勢與焦點速報】**
+**【重點提要】**
+* **AI 產業分化加劇**：輝達高層動向與雲端巨頭財報顯示 AI 需求持續成長，但部分軟體服務商財報引發市場對投資回報率的疑慮，導致股價承壓。
+* **地緣政治推升能源風險**：荷姆茲海峽傳出油輪與天然氣船遇襲事件，加劇中東緊張局勢，帶動國際油價連續走揚。
+* **總經數據與升息預期分歧**：全球部分地區經濟成長放緩，但市場對各主要央行的升息與利率路徑預期仍存分歧，牽動匯市與金價波動。
+* **市場波動率異常**：VIX 指數出現罕見的 40 年來特殊訊號，反映投資人對當前總經環境與地緣政治風險的戒心升高。
 
-【重點提要】：
-* **AI 基礎建設持續擴張**：Google 宣布加碼投資 17 十億美元建設資料中心，同時資安機構呼籲加速加密升級，凸顯 AI 發展帶動的硬體與資安需求維持高檔。
-* **全球總經成長放緩**：澳洲經濟成長率降至一年多來新低，加上零售企業財報表現疲弱，反映部分區域景氣與終端需求出現轉弱跡象。
-* **地緣政治風險升溫**：俄烏戰事外溢疑慮增加，加上美中太空軍備競賽浮上檯面，地緣政治緊張局勢持續牽動市場神經。
-* **貿易保護與產業政策干預**：美國擬延長對中國車輛的進口禁令，且 AI 巨頭對政府補貼的依賴引發討論，顯示貿易壁壘與政策補貼仍是干預產業發展的重要變數。
-
-【具體總結】：
-今日市場多空交織，一方面由 Google 大舉投資資料中心帶動 AI 供應鏈與基礎建設題材維持熱度；另一方面，總體經濟數據放緩、地緣政治衝突升溫及貿易保護主義加強，為市場增添不確定性。整體資金在科技創新需求與防禦性避險情緒之間拉鋸，盤勢表現料將呈現震盪格局。
+**【具體總結】**
+今日市場同時受到 AI 產業喜憂參半的財報表現、中東地緣政治緊張推升能源價格，以及總體經濟放緩與升息預期交織的影響。VIX 指數的罕見波動顯示市場避險情緒濃厚，資金在科技成長股與防禦性資產間快速拉鋸，整體盤勢延續高震盪格局。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】27 則  🟢高信心
-  ▸ NSA urges faster encryption upgrades as AI discovery raises 
-    https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
-  ▸ Google to invest $17 billion in new Georgia data center camp
-    https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
-  ▸ CNBC CFO Summit live updates: The future of AI, policy and t
-    https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html
+【AI熱潮】20 則  🟢高信心
+  ▸ Salesforce’s stock sinks as earnings stoke Wall Street’s fea
+    https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories
+  ▸ What’s at stake as Nvidia CEO Jensen Huang faces public Sena
+    https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories
+  ▸ Snowflake Q3 FY27 slides: product revenue surges 45%, AI dri
+    https://www.investing.com/news/company-news/snowflake-q3-fy27-slides-product-revenue-surges-45-ai-drives-acceleration-93CH-5062882
 
-【景氣轉弱】3 則  🟢高信心
-  ▸ American Eagle shares pressured by Q3 sales miss, downbeat A
-    https://seekingalpha.com/news/4678882-american-eagle-shares-pressured-by-q3-sales-miss-downbeat-ae-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+【景氣轉弱】6 則  🟢高信心
+  ▸ I’m uncomfortable with this market. Three stocks that can we
+    https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html
+  ▸ The 'VIX' just did something it hasn't done in 40 years
+    https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html
   ▸ Australia's growth slows to more than 1-year low at 1.9% in 
     https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html
-  ▸ 比特幣熊市逾400天創史上最長紀錄 跌幅僅五成遠比過去溫和
-    https://tw.stock.yahoo.com/news/%E6%AF%94%E7%89%B9%E5%B9%A3%E7%86%8A%E5%B8%82%E9%80%BE400%E5%A4%A9%E5%89%B5%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%95%B7%E7%B4%80%E9%8C%84-%E8%B7%8C%E5%B9%85%E5%83%85%E4%BA%94%E6%88%90%E9%81%A0%E6%AF%94%E9%81%8E%E5%8E%BB%E6%BA%AB%E5%92%8C-195902163.html
 
-【戰爭升溫】2 則  🟢高信心
+【油價上升】5 則  🟢高信心
+  ▸ 荷姆茲海峽再傳油輪遇襲，紐油與布油週三續漲0.7%、0.6%
+    https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BD%E5%86%8D%E5%82%B3%E6%B2%B9%E8%BC%AA%E9%81%87%E8%A5%B2-%E7%B4%90%E6%B2%B9%E8%88%87%E5%B8%83%E6%B2%B9%E9%80%B1%E4%B8%89%E7%BA%8C%E6%BC%B20-7-0-6-231954260.html
+  ▸ 荷姆茲海峽LNG運輸船遭擊中，伊朗警告能源設施若遇襲將報復
+    https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BDlng%E9%81%8B%E8%BC%B8%E8%88%B9%E9%81%AD%E6%93%8A%E4%B8%AD-%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E8%83%BD%E6%BA%90%E8%A8%AD%E6%96%BD%E8%8B%A5%E9%81%87%E8%A5%B2%E5%B0%87%E5%A0%B1%E5%BE%A9-231757123.html
+  ▸ 俄羅斯柴油油輪改道駛離美國 Kpler：朝南美洲航行
+    https://tw.news.yahoo.com/%E4%BF%84%E7%BE%85%E6%96%AF%E6%9F%B4%E6%B2%B9%E6%B2%B9%E8%BC%AA%E6%94%B9%E9%81%93%E9%A7%9B%E9%9B%A2%E7%BE%8E%E5%9C%8B-kpler-%E6%9C%9D%E5%8D%97%E7%BE%8E%E6%B4%B2%E8%88%AA%E8%A1%8C-225754027.html
+
+【升息】5 則  🟢高信心
+  ▸ 加幣盤中反彈小漲0.08% 市場押注央行下週升息
+    https://tw.stock.yahoo.com/news/%E5%8A%A0%E5%B9%A3%E7%9B%A4%E4%B8%AD%E5%8F%8D%E5%BD%88%E5%B0%8F%E6%BC%B20-08-%E5%B8%82%E5%A0%B4%E6%8A%BC%E6%B3%A8%E5%A4%AE%E8%A1%8C%E4%B8%8B%E9%80%B1%E5%8D%87%E6%81%AF-223545976.html
+  ▸ 美就業降溫緩解升息憂慮 金價週三盤中反彈近2%
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%B0%B1%E6%A5%AD%E9%99%8D%E6%BA%AB%E7%B7%A9%E8%A7%A3%E5%8D%87%E6%81%AF%E6%86%82%E6%85%AE-%E9%87%91%E5%83%B9%E9%80%B1%E4%B8%89%E7%9B%A4%E4%B8%AD%E5%8F%8D%E5%BD%88%E8%BF%912-223539904.html
+  ▸ 市場還在等下周Fed升息 已有交易員下重注押明年底前降息
+    https://tw.stock.yahoo.com/news/%E5%B8%82%E5%A0%B4%E9%82%84%E5%9C%A8%E7%AD%89%E4%B8%8B%E5%91%A8fed%E5%8D%87%E6%81%AF-%E5%B7%B2%E6%9C%89%E4%BA%A4%E6%98%93%E5%93%A1%E4%B8%8B%E9%87%8D%E6%B3%A8%E6%8A%BC%E6%98%8E%E5%B9%B4%E5%BA%95%E5%89%8D%E9%99%8D%E6%81%AF-222002332.html
+
+【戰爭升溫】4 則  🟢高信心
   ▸ Rubio warns Ukraine war ‘metastasizing’ across Europe as Rus
     https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html
-  ▸ 太空軍備競賽升溫！美證實中國測試太空武器 警告威脅國安
-    https://tw.stock.yahoo.com/news/%E5%A4%AA%E7%A9%BA%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%AD%89%E5%AF%A6%E4%B8%AD%E5%9C%8B%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E8%AD%A6%E5%91%8A%E5%A8%81%E8%84%85%E5%9C%8B%E5%AE%89-193005429.html
+  ▸ 荷姆茲海峽再傳油輪遇襲，紐油與布油週三續漲0.7%、0.6%
+    https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BD%E5%86%8D%E5%82%B3%E6%B2%B9%E8%BC%AA%E9%81%87%E8%A5%B2-%E7%B4%90%E6%B2%B9%E8%88%87%E5%B8%83%E6%B2%B9%E9%80%B1%E4%B8%89%E7%BA%8C%E6%BC%B20-7-0-6-231954260.html
+  ▸ 荷姆茲海峽LNG運輸船遭擊中，伊朗警告能源設施若遇襲將報復
+    https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BDlng%E9%81%8B%E8%BC%B8%E8%88%B9%E9%81%AD%E6%93%8A%E4%B8%AD-%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E8%83%BD%E6%BA%90%E8%A8%AD%E6%96%BD%E8%8B%A5%E9%81%87%E8%A5%B2%E5%B0%87%E5%A0%B1%E5%BE%A9-231757123.html
+
+【關稅/貿易戰】2 則  🟢高信心
+  ▸ USTR稱對中國擬議關稅意見徵詢1/5截止，1/25舉行公聽會
+    https://tw.stock.yahoo.com/news/ustr%E7%A8%B1%E5%B0%8D%E4%B8%AD%E5%9C%8B%E6%93%AC%E8%AD%B0%E9%97%9C%E7%A8%85%E6%84%8F%E8%A6%8B%E5%BE%B5%E8%A9%A21-5%E6%88%AA%E6%AD%A2-1-25%E8%88%89%E8%A1%8C%E5%85%AC%E8%81%BD%E6%9C%83-232524316.html
+  ▸ 墨西哥力拚美國降汽車、鋼鋁關稅！再要求豁免未來新關稅 12月中旬有望簽協議
+    https://tw.stock.yahoo.com/news/%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%8A%9B%E6%8B%9A%E7%BE%8E%E5%9C%8B%E9%99%8D%E6%B1%BD%E8%BB%8A-%E9%8B%BC%E9%8B%81%E9%97%9C%E7%A8%85-%E5%86%8D%E8%A6%81%E6%B1%82%E8%B1%81%E5%85%8D%E6%9C%AA%E4%BE%86%E6%96%B0%E9%97%9C%E7%A8%85-12%E6%9C%88%E4%B8%AD%E6%97%AC%E6%9C%89%E6%9C%9B%E7%B0%BD%E5%8D%94%E8%AD%B0-220005357.html
 
 【政策補助】1 則  🟡單篇
-  ▸ AI巨頭遭批言行不一 高喊自由市場卻仰賴政府隱形金援
-    https://tw.stock.yahoo.com/news/ai%E5%B7%A8%E9%A0%AD%E9%81%AD%E6%89%B9%E8%A8%80%E8%A1%8C%E4%B8%8D-%E9%AB%98%E5%96%8A%E8%87%AA%E7%94%B1%E5%B8%82%E5%A0%B4%E5%8D%BB%E4%BB%B0%E8%B3%B4%E6%94%BF%E5%BA%9C%E9%9A%B1%E5%BD%A2%E9%87%91%E6%8F%B4-183319973.html
-
-【關稅/貿易戰】1 則  🟡單篇
-  ▸ 中國車至少擋到2042年！美眾院下周擬表決禁令 賓士可望保住銷美資格
-    https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%BB%8A%E8%87%B3%E5%B0%91%E6%93%8B%E5%88%B02042%E5%B9%B4-%E7%BE%8E%E7%9C%BE%E9%99%A2%E4%B8%8B%E5%91%A8%E6%93%AC%E8%A1%A8%E6%B1%BA%E7%A6%81%E4%BB%A4-%E8%B3%93%E5%A3%AB%E5%8F%AF%E6%9C%9B%E4%BF%9D%E4%BD%8F%E9%8A%B7%E7%BE%8E%E8%B3%87%E6%A0%BC-180005930.html
-
-【油價上升】1 則  🟡單篇
-  ▸ 美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？
-    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%88%87%E6%B2%B9%E5%83%B9%E5%90%8C%E6%AD%A5%E6%BC%B2-%E7%BE%8E%E8%82%A1%E5%8D%BB%E6%B2%92%E8%B7%8C-%E9%80%99%E6%AC%A1%E7%82%BA%E4%BD%95%E5%8F%8D%E6%88%90%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%A5%BD%E6%B6%88%E6%81%AF-173005049.html
+  ▸ Trump administration signals it will stop blocking renewable
+    https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
- 2. 8917.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
- 3. 2382.TW      +3.0  AI伺服器｜AI熱潮
- 4. 2356.TW      +3.0  AI伺服器｜AI熱潮
- 5. 2308.TW      +3.0  AI伺服器｜AI熱潮
- 6. 3017.TW      +3.0  AI伺服器｜AI熱潮
- 7. 6669.TWO     +3.0  AI伺服器｜AI熱潮
- 8. 2880.TW      +2.0  金融｜戰爭升溫
- 9. 2881.TW      +2.0  金融｜戰爭升溫
-10. 2882.TW      +2.0  金融｜戰爭升溫
+ 1. 6505.TW      +6.0  油電燃氣｜油價上升、戰爭升溫
+ 2. 8917.TW      +6.0  油電燃氣｜油價上升、戰爭升溫
+ 3. 2880.TW      +4.0  金融｜升息、戰爭升溫
+ 4. 2881.TW      +4.0  金融｜升息、戰爭升溫
+ 5. 2882.TW      +4.0  金融｜升息、戰爭升溫
+ 6. 2884.TW      +4.0  金融｜升息、戰爭升溫
+ 7. 2886.TW      +4.0  金融｜升息、戰爭升溫
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2603.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
- 2. 2609.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
- 3. 2615.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
- 4. 2618.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
- 5. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
- 6. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+ 1. 2603.TW      -6.0  交通運輸及航運｜油價上升、戰爭升溫
+ 2. 2609.TW      -6.0  交通運輸及航運｜油價上升、戰爭升溫
+ 3. 2615.TW      -6.0  交通運輸及航運｜油價上升、戰爭升溫
+ 4. 2618.TW      -6.0  交通運輸及航運｜油價上升、戰爭升溫
+ 5. 2330.TW      -3.2  半導體｜AI熱潮、景氣轉弱
+ 6. 2454.TW      -3.2  半導體｜AI熱潮、景氣轉弱
+ 7. 2303.TW      -3.2  半導體｜AI熱潮、景氣轉弱
+ 8. 2344.TW      -3.2  半導體｜AI熱潮、景氣轉弱
+ 9. 3711.TW      -3.2  半導體｜AI熱潮、景氣轉弱
+10. 2515.TW      -3.0  建材營造｜升息
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
