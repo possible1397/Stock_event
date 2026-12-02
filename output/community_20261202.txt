@@ -1,0 +1,359 @@
+📰 財經熱點日報 2026-12-02
+════════════════════════════════
+共掃描 129 則新聞
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】：
+* **AI 基礎建設持續擴張**：Google 宣布加碼投資 17 十億美元建設資料中心，同時資安機構呼籲加速加密升級，凸顯 AI 發展帶動的硬體與資安需求維持高檔。
+* **全球總經成長放緩**：澳洲經濟成長率降至一年多來新低，加上零售企業財報表現疲弱，反映部分區域景氣與終端需求出現轉弱跡象。
+* **地緣政治風險升溫**：俄烏戰事外溢疑慮增加，加上美中太空軍備競賽浮上檯面，地緣政治緊張局勢持續牽動市場神經。
+* **貿易保護與產業政策干預**：美國擬延長對中國車輛的進口禁令，且 AI 巨頭對政府補貼的依賴引發討論，顯示貿易壁壘與政策補貼仍是干預產業發展的重要變數。
+
+【具體總結】：
+今日市場多空交織，一方面由 Google 大舉投資資料中心帶動 AI 供應鏈與基礎建設題材維持熱度；另一方面，總體經濟數據放緩、地緣政治衝突升溫及貿易保護主義加強，為市場增添不確定性。整體資金在科技創新需求與防禦性避險情緒之間拉鋸，盤勢表現料將呈現震盪格局。
+
+🔥 熱門話題（依新聞則數）
+────────────────────────────────
+ 1. 🟢 AI熱潮  ██████████ 27則
+ 2. 🟢 景氣轉弱  ███ 3則
+ 3. 🟢 戰爭升溫  ██ 2則
+ 4. 🟡 政策補助  █ 1則
+ 5. 🟡 關稅/貿易戰  █ 1則
+ 6. 🟡 油價上升  █ 1則
+
+📋 精選新聞（附連結）
+────────────────────────────────
+【AI熱潮】
+  📌 相關股票：Google(GOOGL)、Nvidia(NVDA)
+  ▸ NSA urges faster encryption upgrades as AI discovery raises 
+    https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+  ▸ Google to invest $17 billion in new Georgia data center camp
+    https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
+  ▸ CNBC CFO Summit live updates: The future of AI, policy and t
+    https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html
+
+【景氣轉弱】
+  ▸ American Eagle shares pressured by Q3 sales miss, downbeat A
+    https://seekingalpha.com/news/4678882-american-eagle-shares-pressured-by-q3-sales-miss-downbeat-ae-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Australia's growth slows to more than 1-year low at 1.9% in 
+    https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html
+  ▸ 比特幣熊市逾400天創史上最長紀錄 跌幅僅五成遠比過去溫和
+    https://tw.stock.yahoo.com/news/%E6%AF%94%E7%89%B9%E5%B9%A3%E7%86%8A%E5%B8%82%E9%80%BE400%E5%A4%A9%E5%89%B5%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%95%B7%E7%B4%80%E9%8C%84-%E8%B7%8C%E5%B9%85%E5%83%85%E4%BA%94%E6%88%90%E9%81%A0%E6%AF%94%E9%81%8E%E5%8E%BB%E6%BA%AB%E5%92%8C-195902163.html
+
+【戰爭升溫】
+  ▸ Rubio warns Ukraine war ‘metastasizing’ across Europe as Rus
+    https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html
+  ▸ 太空軍備競賽升溫！美證實中國測試太空武器 警告威脅國安
+    https://tw.stock.yahoo.com/news/%E5%A4%AA%E7%A9%BA%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%AD%89%E5%AF%A6%E4%B8%AD%E5%9C%8B%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E8%AD%A6%E5%91%8A%E5%A8%81%E8%84%85%E5%9C%8B%E5%AE%89-193005429.html
+
+【政策補助】
+  ▸ AI巨頭遭批言行不一 高喊自由市場卻仰賴政府隱形金援
+    https://tw.stock.yahoo.com/news/ai%E5%B7%A8%E9%A0%AD%E9%81%AD%E6%89%B9%E8%A8%80%E8%A1%8C%E4%B8%8D-%E9%AB%98%E5%96%8A%E8%87%AA%E7%94%B1%E5%B8%82%E5%A0%B4%E5%8D%BB%E4%BB%B0%E8%B3%B4%E6%94%BF%E5%BA%9C%E9%9A%B1%E5%BD%A2%E9%87%91%E6%8F%B4-183319973.html
+
+【關稅/貿易戰】
+  ▸ 中國車至少擋到2042年！美眾院下周擬表決禁令 賓士可望保住銷美資格
+    https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%BB%8A%E8%87%B3%E5%B0%91%E6%93%8B%E5%88%B02042%E5%B9%B4-%E7%BE%8E%E7%9C%BE%E9%99%A2%E4%B8%8B%E5%91%A8%E6%93%AC%E8%A1%A8%E6%B1%BA%E7%A6%81%E4%BB%A4-%E8%B3%93%E5%A3%AB%E5%8F%AF%E6%9C%9B%E4%BF%9D%E4%BD%8F%E9%8A%B7%E7%BE%8E%E8%B3%87%E6%A0%BC-180005930.html
+
+【油價上升】
+  ▸ 美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%88%87%E6%B2%B9%E5%83%B9%E5%90%8C%E6%AD%A5%E6%BC%B2-%E7%BE%8E%E8%82%A1%E5%8D%BB%E6%B2%92%E8%B7%8C-%E9%80%99%E6%AC%A1%E7%82%BA%E4%BD%95%E5%8F%8D%E6%88%90%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%A5%BD%E6%B6%88%E6%81%AF-173005049.html
+
+🏭 熱門股票（被新聞提及次數）
+────────────────────────────────
+ 1. Nvidia   (NVDA)  ▪▪▪▪▪▪▪▪ 10次
+     → Warren, Wyden question whether Nvidia changed accounting pra
+       https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html
+ 2. Amazon   (AMZN)  ▪▪▪▪ 4次
+     → Amazon's Twitch CEO plans to leave livestreaming site after 
+       https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html
+ 3. Google   (GOOGL)  ▪▪▪ 3次
+     → Google to invest $17 billion in new Georgia data center camp
+       https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
+ 4. 鴻海       (2317.TW)  ▪▪▪ 3次
+     → 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+       https://money.udn.com/money/story/5612/9916602
+ 5. 南亞       (1303.TW)  ▪▪▪ 3次
+     → 機械業加速 AI 產業化 開闢高值化新戰場
+       https://money.udn.com/money/story/5612/9916572
+ 6. Tesla    (TSLA)  ▪▪ 2次
+     → Tesla, Google and Amazon are duking it out with robotaxis on
+       https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories
+ 7. 英業達      (2356.TW)  ▪ 1次
+     → 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+       https://money.udn.com/money/story/5612/9916602
+ 8. 緯穎       (6669.TWO)  ▪ 1次
+     → 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+       https://money.udn.com/money/story/5612/9916602
+ 9. 緯創       (3231.TW)  ▪ 1次
+     → 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+       https://money.udn.com/money/story/5612/9916602
+10. 和碩       (4938.TW)  ▪ 1次
+     → 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+       https://money.udn.com/money/story/5612/9916602
+
+📑 今日全部新聞
+────────────────────────────────
+  1. [investing_com] American Outdoor Brands earnings beat by $0.14, revenue topped estimates
+      https://www.investing.com/news/earnings/american-outdoor-brands-earnings-beat-by-014-revenue-topped-estimates-5062617
+  2. [investing_com] Interactive Strength says it has regained Nasdaq equity compliance after preferred stock exchange
+      https://www.investing.com/news/sec-filings/interactive-strength-says-it-has-regained-nasdaq-equity-compliance-after-preferred-stock-exchange-93CH-5062615
+  3. [investing_com] American Eagle Outfitters earnings beat by $0.04, revenue was in line with estimates
+      https://www.investing.com/news/earnings/american-eagle-outfitters-earnings-beat-by-004-revenue-was-in-line-with-estimates-5062614
+  4. [investing_com] Integra LifeSciences at Citi Annual Global Healthcare Conference 2026: turnaround builds
+      https://www.investing.com/news/transcripts/integra-lifesciences-at-citi-annual-global-healthcare-conference-2026-turnaround-builds-93CH-5062613
+  5. [investing_com] AEVEX at Goldman Sachs conference: growth shifts to core unmanned systems
+      https://www.investing.com/news/transcripts/aevex-at-goldman-sachs-conference-growth-shifts-to-core-unmanned-systems-93CH-5062612
+  6. [investing_com] VisionWave to execute 1-for-200 reverse stock split on Dec. 7
+      https://www.investing.com/news/company-news/visionwave-to-execute-1for200-reverse-stock-split-on-dec-7-93CH-5062609
+  7. [investing_com] HGP Intelligent Energy files S-4 for SPAC merger with Meshflow
+      https://www.investing.com/news/company-news/hgp-intelligent-energy-files-s4-for-spac-merger-with-meshflow-93CH-5062605
+  8. [investing_com] Loop Industries starts pre-FEED for European PET recycling plant
+      https://www.investing.com/news/company-news/loop-industries-starts-prefeed-for-european-pet-recycling-plant-93CH-5062606
+  9. [investing_com] Net Power receives NYSE non-compliance notice over stock price
+      https://www.investing.com/news/company-news/net-power-receives-nyse-noncompliance-notice-over-stock-price-93CH-5062602
+ 10. [investing_com] Invesco Mortgage Capital approves $50M share repurchase program
+      https://www.investing.com/news/company-news/invesco-mortgage-capital-approves-50m-share-repurchase-program-93CH-5062600
+ 11. [seeking_alpha] Snowflake in charts: Q3 product revenue surge 45.2% YoY, lifts $1M+ customers to 906
+      https://seekingalpha.com/news/4678922-snowflake-in-charts-q3-product-revenue-surge-452-yoy-lifts-1m-customers-to-906?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 12. [seeking_alpha] Ventas prices C$400M of 4.60% senior notes due 2032
+      https://seekingalpha.com/news/4678921-ventas-prices-c-400m-of-4_60-percent-senior-notes-due-2032?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 13. [seeking_alpha] Blaize gets Nasdaq notice for delayed quarterly report filing
+      https://seekingalpha.com/news/4678913-blaize-gets-nasdaq-notice-for-delayed-quarterly-report-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 14. [seeking_alpha] PennantPark Investment declares $0.08/share, comprised of a base dividend of $0.04/share and $0.04/ supplemental dividend
+      https://seekingalpha.com/news/4678923-pennantpark-investment-declares-008share-comprised-of-a-base-dividend-of-004share-and-004-supplemental-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 15. [seeking_alpha] Netskope pops up after Q3 results feature 27% revenue jump
+      https://seekingalpha.com/news/4678862-netskope-pops-up-after-q3-results-feature-27-revenue-jump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 16. [seeking_alpha] American Eagle shares pressured by Q3 sales miss, downbeat AE results
+      https://seekingalpha.com/news/4678882-american-eagle-shares-pressured-by-q3-sales-miss-downbeat-ae-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 17. [seeking_alpha] Stocks to watch on Wednesday after hours: SNOW, CRM, CBIO, FIVE
+      https://seekingalpha.com/news/4678919-stocks-to-watch-on-wednesday-after-hours-snow-crm-cbio-five?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 18. [cnbc_top] Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates
+      https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html
+ 19. [cnbc_top] Trump administration proposes first definition for ultraprocessed foods, new school lunch rules
+      https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html
+ 20. [cnbc_top] Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales
+      https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html
+ 21. [cnbc_top] Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates
+      https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html
+ 22. [cnbc_top] Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’
+      https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html
+ 23. [cnbc_top] Sandisk has fallen hard. Here's why I'm betting on a bounce
+      https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html
+ 24. [cnbc_top] Salesforce stock sinks 10% on weak earnings and revenue forecast
+      https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html
+ 25. [cnbc_top] Snowflake pops 10% on Q3 revenue beat, strong forecast
+      https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html
+ 26. [cnbc_top] NSA urges faster encryption upgrades as AI discovery raises security risks
+      https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+ 27. [cnbc_top] Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
+      https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html
+ 28. [cnbc_top] LeBron James and other sports superstars remember the lessons Warren Buffett taught them
+      https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html
+ 29. [cnbc_top] Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’
+      https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html
+ 30. [cnbc_top] Google to invest $17 billion in new Georgia data center campus
+      https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
+ 31. [cnbc_top] Anthropic gives the encryption industry a scare. What investors need to know
+      https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html
+ 32. [cnbc_top] Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17
+      https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html
+ 33. [cnbc_top] I’m uncomfortable with this market. Three stocks that can weather the turmoil
+      https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html
+ 34. [cnbc_top] Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform
+      https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html
+ 35. [cnbc_top] Why Boeing is rising again — and what could drive its next leg higher
+      https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html
+ 36. [cnbc_top] Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies
+      https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html
+ 37. [cnbc_top] The 'VIX' just did something it hasn't done in 40 years
+      https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html
+ 38. [cnbc_top] Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump
+      https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html
+ 39. [cnbc_top] Want to earn up to 90,000 points toward a Southwest Companion Pass? The deadline is less than two weeks away
+      https://www.cnbc.com/select/southwest-companion-pass-credit-card-deadline/
+ 40. [cnbc_top] Mike Khouw: This pandemic darling looks poised for a comeback.
+      https://www.cnbc.com/2026/12/02/mike-khouw-this-pandemic-darling-looks-poised-for-a-comeback.html
+ 41. [cnbc_top] Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more
+      https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html
+ 42. [cnbc_top] Macy's stock drops 15% as guidance underwhelms Wall Street
+      https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html
+ 43. [cnbc_top] Private companies added 76,000 jobs in November, close to expectations
+      https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html
+ 44. [cnbc_top] Here's why apartment rents heated up during the slowest month of the year
+      https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html
+ 45. [cnbc_top] BlackRock unveils hybrid ETFs to expand access to private markets
+      https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html
+ 46. [cnbc_top] Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders
+      https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html
+ 47. [cnbc_top] CNBC CFO Summit live updates: The future of AI, policy and the economy
+      https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html
+ 48. [marketwatch] Sandisk’s stock may be ‘underestimated’ even after this year’s big rally
+      https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories
+ 49. [marketwatch] I found three magic beans to grow my finances. Warren Buffett would approve.
+      https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories
+ 50. [marketwatch] Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth
+      https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories
+ 51. [marketwatch] Snowflake’s stock pops as blowout sales forecast outweighs earnings miss
+      https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories
+ 52. [marketwatch] What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday
+      https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories
+ 53. [marketwatch] Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died
+      https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories
+ 54. [marketwatch] What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.
+      https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories
+ 55. [marketwatch] I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?
+      https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories
+ 56. [marketwatch] Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami
+      https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories
+ 57. [marketwatch] What Warren Buffett can teach families about estate planning
+      https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories
+ 58. [udn_money] 輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負
+      https://money.udn.com/money/story/5612/9916602
+ 59. [udn_money] 輝達新運算平台問世 技嘉、仁寶跟著推出應對產品
+      https://money.udn.com/money/story/5612/9916612
+ 60. [udn_money] 生醫業下一個十年怎麼走？生策會提出五大策略 搶攻全球市場
+      https://money.udn.com/money/story/5612/9916655
+ 61. [udn_money] 國產新藥卻只能拿學名藥價？業界提多項改革訴求
+      https://money.udn.com/money/story/5612/9916667
+ 62. [udn_money] 機械業加速 AI 產業化 開闢高值化新戰場
+      https://money.udn.com/money/story/5612/9916572
+ 63. [udn_money] 機械業喊朝高附加價值轉型
+      https://money.udn.com/money/story/5612/9916573
+ 64. [udn_money] 亞馬遜自研 AI 晶片效能佳 台鏈沾光
+      https://money.udn.com/money/story/5612/9916578
+ 65. [udn_money] 長榮航重啟德里航線 卡位印度商務客運商機
+      https://money.udn.com/money/story/5612/9916582
+ 66. [udn_money] 連鎖業奧斯卡 35店長勝出
+      https://money.udn.com/money/story/5612/9916683
+ 67. [udn_money] 蔡德忠：善用 AI 改善服務流程
+      https://money.udn.com/money/story/5612/9916685
+ 68. [udn_money] 2026傑出店長／陳秋宏職場共融創造三贏
+      https://money.udn.com/money/story/5612/9916698
+ 69. [udn_money] 2026傑出店長／陳玥熹正向引擎靈活導航
+      https://money.udn.com/money/story/5612/9916691
+ 70. [udn_money] 2026傑出店長／邱郁雯建立團隊共同目標
+      https://money.udn.com/money/story/5612/9916692
+ 71. [udn_money] 2026傑出店長／曾俊翰把人生當故事分享
+      https://money.udn.com/money/story/5612/9916696
+ 72. [udn_money] 2026傑出店長／王凱韋耐心同理心挺長輩
+      https://money.udn.com/money/story/5612/9916705
+ 73. [udn_money] 2026傑出店長／陳宛資帶領夥伴走出店外
+      https://money.udn.com/money/story/5612/9916702
+ 74. [udn_money] 華新麗華航太材料賣到缺貨！英國廠產能拚翻倍 AI液冷、機器人商機接力
+      https://money.udn.com/money/story/10871/9916566
+ 75. [udn_money] 「開百貨是不是想不開？」華城重電訂單滿到2030年 卻想靠商場打造能源新商模
+      https://money.udn.com/money/story/10871/9916565
+ 76. [udn_money] 史上最難組裝iPhone！2,644個零件考驗製造實力 鴻海憑什麼獨拿訂單？
+      https://money.udn.com/money/story/11162/9916554
+ 77. [udn_money] 普生加入關鍵醫材國產化國家隊 搶攻高階檢測市場
+      https://money.udn.com/money/story/5612/9916543
+ 78. [cnbc_economy] North Korea vows to make China ties top foreign policy priority in historic meeting
+      https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html
+ 79. [cnbc_economy] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates
+      https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html
+ 80. [yahoo_tw] 駭客突破只需27秒 資安新創獲微軟創投等注資逾5000萬美元
+      https://tw.stock.yahoo.com/news/%E9%A7%AD%E5%AE%A2%E7%AA%81%E7%A0%B4%E5%8F%AA%E9%9C%8027%E7%A7%92-%E8%B3%87%E5%AE%89%E6%96%B0%E5%89%B5%E7%8D%B2%E5%BE%AE%E8%BB%9F%E5%89%B5%E6%8A%95%E7%AD%89%E6%B3%A8%E8%B3%87%E9%80%BE5000%E8%90%AC%E7%BE%8E%E5%85%83-211512481.html
+ 81. [yahoo_tw] 資安防禦拉升至機器速度 專家警告：決策權仍須由人類把關
+      https://tw.stock.yahoo.com/news/%E8%B3%87%E5%AE%89%E9%98%B2%E7%A6%A6%E6%8B%89%E5%8D%87%E8%87%B3%E6%A9%9F%E5%99%A8%E9%80%9F%E5%BA%A6-%E5%B0%88%E5%AE%B6%E8%AD%A6%E5%91%8A-%E6%B1%BA%E7%AD%96%E6%AC%8A%E4%BB%8D%E9%A0%88%E7%94%B1%E4%BA%BA%E9%A1%9E%E6%8A%8A%E9%97%9C-211139168.html
+ 82. [yahoo_tw] 81歲嬤「想回家了」！有房、有退休金仍被送養老院 原因超心酸
+      https://tw.stock.yahoo.com/news/81%E6%AD%B2%E5%AC%A4-%E6%83%B3%E5%9B%9E%E5%AE%B6%E4%BA%86-%E6%9C%89%E6%88%BF-%E6%9C%89%E9%80%80%E4%BC%91%E9%87%91%E4%BB%8D%E8%A2%AB%E9%80%81%E9%A4%8A%E8%80%81%E9%99%A2-%E5%8E%9F%E5%9B%A0%E8%B6%85%E5%BF%83%E9%85%B8-210530642.html
+ 83. [yahoo_tw] 反彈7千點市值ETF選誰？009816超車0050、006208 專家拆解2大優勢
+      https://tw.stock.yahoo.com/news/%E5%8F%8D%E5%BD%887%E5%8D%83%E9%BB%9E%E5%B8%82%E5%80%BCetf%E9%81%B8%E8%AA%B0-009816%E8%B6%85%E8%BB%8A0050-006208-%E5%B0%88%E5%AE%B6%E6%8B%86%E8%A7%A32%E5%A4%A7%E5%84%AA%E5%8B%A2-210530276.html
+ 84. [yahoo_tw] 應對資料中心電力告急 Equinix 攜手 Bloom Energy 部署逾百千瓦燃料電池
+      https://tw.stock.yahoo.com/news/%E6%87%89%E5%B0%8D%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%9B%BB%E5%8A%9B%E5%91%8A%E6%80%A5-equinix-%E6%94%9C%E6%89%8B-bloom-energy-205956445.html
+ 85. [yahoo_tw] AI 新創不能只看營收 華爾街分析師拋「鳳凰」門檻聚焦毛利
+      https://tw.stock.yahoo.com/news/ai-%E6%96%B0%E5%89%B5%E4%B8%8D%E8%83%BD%E5%8F%AA%E7%9C%8B%E7%87%9F%E6%94%B6-%E8%8F%AF%E7%88%BE%E8%A1%97%E5%88%86%E6%9E%90%E5%B8%AB%E6%8B%8B-%E9%B3%B3%E5%87%B0-%E9%96%80%E6%AA%BB%E8%81%9A%E7%84%A6%E6%AF%9B%E5%88%A9-205134003.html
+ 86. [yahoo_tw] AI 銷售代理推論延遲縮至毫秒級 資料架構助成本驟降七倍
+      https://tw.stock.yahoo.com/news/ai-%E9%8A%B7%E5%94%AE%E4%BB%A3%E7%90%86%E6%8E%A8%E8%AB%96%E5%BB%B6%E9%81%B2%E7%B8%AE%E8%87%B3%E6%AF%AB%E7%A7%92%E7%B4%9A-%E8%B3%87%E6%96%99%E6%9E%B6%E6%A7%8B%E5%8A%A9%E6%88%90%E6%9C%AC%E9%A9%9F%E9%99%8D%E4%B8%83%E5%80%8D-205108470.html
+ 87. [yahoo_tw] AI行情熄火了？這家大行從GPU價格看見不同訊號
+      https://tw.stock.yahoo.com/news/ai%E8%A1%8C%E6%83%85%E7%86%84%E7%81%AB%E4%BA%86-%E9%80%99%E5%AE%B6%E5%A4%A7%E8%A1%8C%E5%BE%9Egpu%E5%83%B9%E6%A0%BC%E7%9C%8B%E8%A6%8B%E4%B8%8D%E5%90%8C%E8%A8%8A%E8%99%9F-204358890.html
+ 88. [yahoo_tw] Capsugel收購完成，開啟下一成長階段
+      https://tw.stock.yahoo.com/news/capsugel%E6%94%B6%E8%B3%BC%E5%AE%8C%E6%88%90-%E9%96%8B%E5%95%9F%E4%B8%8B-%E6%88%90%E9%95%B7%E9%9A%8E%E6%AE%B5-204200889.html
+ 89. [yahoo_tw] 導入生成式AI別只看算力成本 評估模型耗費人力才是預算大頭
+      https://tw.stock.yahoo.com/news/%E5%B0%8E%E5%85%A5%E7%94%9F%E6%88%90%E5%BC%8Fai%E5%88%A5%E5%8F%AA%E7%9C%8B%E7%AE%97%E5%8A%9B%E6%88%90%E6%9C%AC-%E8%A9%95%E4%BC%B0%E6%A8%A1%E5%9E%8B%E8%80%97%E8%B2%BB%E4%BA%BA%E5%8A%9B%E6%89%8D%E6%98%AF%E9%A0%90%E7%AE%97%E5%A4%A7%E9%A0%AD-203848452.html
+ 90. [yahoo_tw] 美股即將邁入全天候時代 那斯達克等交易所擴大交易至23小時
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%8D%B3%E5%B0%87%E9%82%81%E5%85%A5%E5%85%A8%E5%A4%A9%E5%80%99%E6%99%82%E4%BB%A3-%E9%82%A3%E6%96%AF%E9%81%94%E5%85%8B%E7%AD%89%E4%BA%A4%E6%98%93%E6%89%80%E6%93%B4%E5%A4%A7%E4%BA%A4%E6%98%93%E8%87%B323%E5%B0%8F%E6%99%82-202906490.html
+ 91. [yahoo_tw] 10大網購信用卡排名賽　4張神卡10%回饋激戰
+      https://tw.news.yahoo.com/10%E5%A4%A7%E7%B6%B2%E8%B3%BC%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%8E%92%E5%90%8D%E8%B3%BD-4%E5%BC%B5%E7%A5%9E%E5%8D%A110-%E5%9B%9E%E9%A5%8B%E6%BF%80%E6%88%B0-201339238.html
+ 92. [yahoo_tw] 2027年減稅優惠來了！單身年薪無46.4萬免稅
+      https://tw.news.yahoo.com/2027%E5%B9%B4%E6%B8%9B%E7%A8%85%E5%84%AA%E6%83%A0%E4%BE%86%E4%BA%86-%E5%96%AE%E8%BA%AB%E5%B9%B4%E8%96%AA%E7%84%A146-4%E8%90%AC%E5%85%8D%E7%A8%85-201324826.html
+ 93. [yahoo_tw] 星巴克冬季聯名萌翻天　手標泰奶融入拉亞早餐
+      https://tw.news.yahoo.com/%E6%98%9F%E5%B7%B4%E5%85%8B%E5%86%AC%E5%AD%A3%E8%81%AF%E5%90%8D%E8%90%8C%E7%BF%BB%E5%A4%A9-%E6%89%8B%E6%A8%99%E6%B3%B0%E5%A5%B6%E8%9E%8D%E5%85%A5%E6%8B%89%E4%BA%9E%E6%97%A9%E9%A4%90-201307601.html
+ 94. [yahoo_tw] 股市動盪還是定存穩　台幣優存利率衝10%
+      https://tw.news.yahoo.com/%E8%82%A1%E5%B8%82%E5%8B%95%E7%9B%AA%E9%82%84%E6%98%AF%E5%AE%9A%E5%AD%98%E7%A9%A9-%E5%8F%B0%E5%B9%A3%E5%84%AA%E5%AD%98%E5%88%A9%E7%8E%87%E8%A1%9D10-201253708.html
+ 95. [yahoo_tw] 富邦金前3季賺1272億　信用卡狂刷近5000億
+      https://tw.news.yahoo.com/%E5%AF%8C%E9%82%A6%E9%87%91%E5%89%8D3%E5%AD%A3%E8%B3%BA1272%E5%84%84-%E4%BF%A1%E7%94%A8%E5%8D%A1%E7%8B%82%E5%88%B7%E8%BF%915000%E5%84%84-201224746.html
+ 96. [yahoo_tw] 放颱風假最愛傳貼圖　戀愛兔奪傳送量冠軍
+      https://tw.news.yahoo.com/%E6%94%BE%E9%A2%B1%E9%A2%A8%E5%81%87%E6%9C%80%E6%84%9B%E5%82%B3%E8%B2%BC%E5%9C%96-%E6%88%80%E6%84%9B%E5%85%94%E5%A5%AA%E5%82%B3%E9%80%81%E9%87%8F%E5%86%A0%E8%BB%8D-201205092.html
+ 97. [yahoo_tw] 北捷年末好康大出擊　捷運光聚落點亮台北
+      https://tw.news.yahoo.com/%E5%8C%97%E6%8D%B7%E5%B9%B4%E6%9C%AB%E5%A5%BD%E5%BA%B7%E5%A4%A7%E5%87%BA%E6%93%8A-%E6%8D%B7%E9%81%8B%E5%85%89%E8%81%9A%E8%90%BD%E9%BB%9E%E4%BA%AE%E5%8F%B0%E5%8C%97-201144013.html
+ 98. [yahoo_tw] 金管會年底密集開罰　12天內祭出6張罰單
+      https://tw.news.yahoo.com/%E9%87%91%E7%AE%A1%E6%9C%83%E5%B9%B4%E5%BA%95%E5%AF%86%E9%9B%86%E9%96%8B%E7%BD%B0-12%E5%A4%A9%E5%85%A7%E7%A5%AD%E5%87%BA6%E5%BC%B5%E7%BD%B0%E5%96%AE-201130340.html
+ 99. [yahoo_tw] 臉書AI紅娘有多猛？Tinder忙止血之際 Meta加碼搶攻交友市場
+      https://tw.stock.yahoo.com/news/%E8%87%89%E6%9B%B8ai%E7%B4%85%E5%A8%98%E6%9C%89%E5%A4%9A%E7%8C%9B-tinder%E5%BF%99%E6%AD%A2%E8%A1%80%E4%B9%8B%E9%9A%9B-meta%E5%8A%A0%E7%A2%BC%E6%90%B6%E6%94%BB%E4%BA%A4%E5%8F%8B%E5%B8%82%E5%A0%B4-201127352.html
+100. [yahoo_tw] 高鐵自由座管制常態化　元旦雙鐵加開班次搶票
+      https://tw.news.yahoo.com/%E9%AB%98%E9%90%B5%E8%87%AA%E7%94%B1%E5%BA%A7%E7%AE%A1%E5%88%B6%E5%B8%B8%E6%85%8B%E5%8C%96-%E5%85%83%E6%97%A6%E9%9B%99%E9%90%B5%E5%8A%A0%E9%96%8B%E7%8F%AD%E6%AC%A1%E6%90%B6%E7%A5%A8-201114398.html
+101. [yahoo_tw] GU集結JOJO歷代宿敵　adidas找復仇者助攻
+      https://tw.news.yahoo.com/gu%E9%9B%86%E7%B5%90jojo%E6%AD%B7%E4%BB%A3%E5%AE%BF%E6%95%B5-adidas%E6%89%BE%E5%BE%A9%E4%BB%87%E8%80%85%E5%8A%A9%E6%94%BB-201006556.html
+102. [yahoo_tw] 巴菲特與眾不同之處曝光！敢在市場悲觀時逆勢買進 日本五大商社成最佳印證
+      https://tw.stock.yahoo.com/news/%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%88%87%E7%9C%BE%E4%B8%8D%E5%90%8C%E4%B9%8B%E8%99%95%E6%9B%9D%E5%85%89-%E6%95%A2%E5%9C%A8%E5%B8%82%E5%A0%B4%E6%82%B2%E8%A7%80%E6%99%82%E9%80%86%E5%8B%A2%E8%B2%B7%E9%80%B2-%E6%97%A5%E6%9C%AC%E4%BA%94%E5%A4%A7%E5%95%86%E7%A4%BE%E6%88%90%E6%9C%80%E4%BD%B3%E5%8D%B0%E8%AD%89-201003518.html
+103. [yahoo_tw] 比特幣熊市逾400天創史上最長紀錄 跌幅僅五成遠比過去溫和
+      https://tw.stock.yahoo.com/news/%E6%AF%94%E7%89%B9%E5%B9%A3%E7%86%8A%E5%B8%82%E9%80%BE400%E5%A4%A9%E5%89%B5%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%95%B7%E7%B4%80%E9%8C%84-%E8%B7%8C%E5%B9%85%E5%83%85%E4%BA%94%E6%88%90%E9%81%A0%E6%AF%94%E9%81%8E%E5%8E%BB%E6%BA%AB%E5%92%8C-195902163.html
+104. [yahoo_tw] 對話中直接繳款 金融科技業者導入 AWS 催收 AI 代理
+      https://tw.stock.yahoo.com/news/%E5%B0%8D%E8%A9%B1%E4%B8%AD%E7%9B%B4%E6%8E%A5%E7%B9%B3%E6%AC%BE-%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E6%A5%AD%E8%80%85%E5%B0%8E%E5%85%A5-aws-%E5%82%AC%E6%94%B6-ai-194211382.html
+105. [yahoo_tw] 反制AI滲透測試工具 資安團隊推開源蜜罐反駭攻擊者
+      https://tw.stock.yahoo.com/news/%E5%8F%8D%E5%88%B6ai%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7-%E8%B3%87%E5%AE%89%E5%9C%98%E9%9A%8A%E6%8E%A8%E9%96%8B%E6%BA%90%E8%9C%9C%E7%BD%90%E5%8F%8D%E9%A7%AD%E6%94%BB%E6%93%8A%E8%80%85-193819304.html
+106. [yahoo_tw] 太空軍備競賽升溫！美證實中國測試太空武器 警告威脅國安
+      https://tw.stock.yahoo.com/news/%E5%A4%AA%E7%A9%BA%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%AD%89%E5%AF%A6%E4%B8%AD%E5%9C%8B%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E8%AD%A6%E5%91%8A%E5%A8%81%E8%84%85%E5%9C%8B%E5%AE%89-193005429.html
+107. [yahoo_tw] 喬州政治變天！Google 170億美元資料中心承諾電費不轉嫁、加碼補助撫民心
+      https://tw.stock.yahoo.com/news/%E5%96%AC%E5%B7%9E%E6%94%BF%E6%B2%BB%E8%AE%8A%E5%A4%A9-google-170%E5%84%84%E7%BE%8E%E5%85%83%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E6%89%BF%E8%AB%BE%E9%9B%BB%E8%B2%BB%E4%B8%8D%E8%BD%89%E5%AB%81-%E5%8A%A0%E7%A2%BC%E8%A3%9C%E5%8A%A9%E6%92%AB%E6%B0%91%E5%BF%83-192519988.html
+108. [yahoo_tw] VDyne宣布完成1.67億美元募資，以推進TriNova™經導管三尖瓣置換計畫
+      https://tw.stock.yahoo.com/news/vdyne%E5%AE%A3%E5%B8%83%E5%AE%8C%E6%88%901-67%E5%84%84%E7%BE%8E%E5%85%83%E5%8B%9F%E8%B3%87-%E4%BB%A5%E6%8E%A8%E9%80%B2trinova-%E7%B6%93%E5%B0%8E%E7%AE%A1%E4%B8%89%E5%B0%96%E7%93%A3%E7%BD%AE%E6%8F%9B%E8%A8%88%E7%95%AB-192400702.html
+109. [yahoo_tw] 美股高股息 ETF 抱 10 年 5,000 美元本金滾出逾三倍資產
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%AB%98%E8%82%A1%E6%81%AF-etf-%E6%8A%B1-10-%E5%B9%B4-190523018.html
+110. [yahoo_tw] 《強勢美股特報》ILMN,GEN,CHTR,SJM等4檔
+      https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-ilmn-gen-chtr-sjm%E7%AD%894%E6%AA%94-190500651.html
+111. [yahoo_tw] 《跌勢美股特報》KLAC,ADI,IP等3檔
+      https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-klac-adi-ip%E7%AD%893%E6%AA%94-190400668.html
+112. [yahoo_tw] Fed正刻意刺破AI泡沫？前貝萊德經理人提出三項觀察
+      https://tw.stock.yahoo.com/news/fed%E6%AD%A3%E5%88%BB%E6%84%8F%E5%88%BA%E7%A0%B4ai%E6%B3%A1%E6%B2%AB-%E5%89%8D%E8%B2%9D%E8%90%8A%E5%BE%B7%E7%B6%93%E7%90%86%E4%BA%BA%E6%8F%90%E5%87%BA%E4%B8%89%E9%A0%85%E8%A7%80%E5%AF%9F-190008488.html
+113. [yahoo_tw] 體質優於美國 歐洲高收益債BB級比重達七成
+      https://tw.stock.yahoo.com/news/%E9%AB%94%E8%B3%AA%E5%84%AA%E6%96%BC%E7%BE%8E%E5%9C%8B-%E6%AD%90%E6%B4%B2%E9%AB%98%E6%94%B6%E7%9B%8A%E5%82%B5bb%E7%B4%9A%E6%AF%94%E9%87%8D%E9%81%94%E4%B8%83%E6%88%90-185443876.html
+114. [yahoo_tw] AI巨頭遭批言行不一 高喊自由市場卻仰賴政府隱形金援
+      https://tw.stock.yahoo.com/news/ai%E5%B7%A8%E9%A0%AD%E9%81%AD%E6%89%B9%E8%A8%80%E8%A1%8C%E4%B8%8D-%E9%AB%98%E5%96%8A%E8%87%AA%E7%94%B1%E5%B8%82%E5%A0%B4%E5%8D%BB%E4%BB%B0%E8%B3%B4%E6%94%BF%E5%BA%9C%E9%9A%B1%E5%BD%A2%E9%87%91%E6%8F%B4-183319973.html
+115. [yahoo_tw] 輝達盤中跌逾2%！黃仁勳證詞難消疑慮 國會調查恐延續至明年
+      https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E7%9B%A4%E4%B8%AD%E8%B7%8C%E9%80%BE2-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AD%89%E8%A9%9E%E9%9B%A3%E6%B6%88%E7%96%91%E6%85%AE-%E5%9C%8B%E6%9C%83%E8%AA%BF%E6%9F%A5%E6%81%90%E5%BB%B6%E7%BA%8C%E8%87%B3%E6%98%8E%E5%B9%B4-183004956.html
+116. [yahoo_tw] 美新創推衛星自動駕駛系統 運算速度號稱提速兩千倍防太空垃圾
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%96%B0%E5%89%B5%E6%8E%A8%E8%A1%9B%E6%98%9F%E8%87%AA%E5%8B%95%E9%A7%95%E9%A7%9B%E7%B3%BB%E7%B5%B1-%E9%81%8B%E7%AE%97%E9%80%9F%E5%BA%A6%E8%99%9F%E7%A8%B1%E6%8F%90%E9%80%9F%E5%85%A9%E5%8D%83%E5%80%8D%E9%98%B2%E5%A4%AA%E7%A9%BA%E5%9E%83%E5%9C%BE-182010624.html
+117. [yahoo_tw] 輝達晶片外流案燒進內閣！參院揚言強制作證 盧特尼克改口同意閉門受詢
+      https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E5%A4%96%E6%B5%81%E6%A1%88%E7%87%92%E9%80%B2%E5%85%A7%E9%96%A3-%E5%8F%83%E9%99%A2%E6%8F%9A%E8%A8%80%E5%BC%B7%E5%88%B6%E4%BD%9C%E8%AD%89-%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E6%94%B9%E5%8F%A3%E5%90%8C%E6%84%8F%E9%96%89%E9%96%80%E5%8F%97%E8%A9%A2-181329076.html
+118. [yahoo_tw] 勒索軟體勒索週期解析 暗網外流網站成施壓工具
+      https://tw.stock.yahoo.com/news/%E5%8B%92%E7%B4%A2%E8%BB%9F%E9%AB%94%E5%8B%92%E7%B4%A2%E9%80%B1%E6%9C%9F%E8%A7%A3%E6%9E%90-%E6%9A%97%E7%B6%B2%E5%A4%96%E6%B5%81%E7%B6%B2%E7%AB%99%E6%88%90%E6%96%BD%E5%A3%93%E5%B7%A5%E5%85%B7-181006515.html
+119. [yahoo_tw] 《強勢美股特報》STRL,KD,COKE,BRKR等5檔
+      https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-strl-kd-coke-brkr%E7%AD%895%E6%AA%94-180700926.html
+120. [yahoo_tw] 《跌勢美股特報》DUOL,CDE,XRAY,FIVE等5檔
+      https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-duol-cde-xray-five%E7%AD%895%E6%AA%94-180700901.html
+121. [yahoo_tw] 輝達掌高階AI晶片近八成版圖 年營收衝破2100億美元
+      https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%8E%8C%E9%AB%98%E9%9A%8Eai%E6%99%B6%E7%89%87%E8%BF%91%E5%85%AB%E6%88%90%E7%89%88%E5%9C%96-%E5%B9%B4%E7%87%9F%E6%94%B6%E8%A1%9D%E7%A0%B42100%E5%84%84%E7%BE%8E%E5%85%83-180324806.html
+122. [yahoo_tw] 中國車至少擋到2042年！美眾院下周擬表決禁令 賓士可望保住銷美資格
+      https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%BB%8A%E8%87%B3%E5%B0%91%E6%93%8B%E5%88%B02042%E5%B9%B4-%E7%BE%8E%E7%9C%BE%E9%99%A2%E4%B8%8B%E5%91%A8%E6%93%AC%E8%A1%A8%E6%B1%BA%E7%A6%81%E4%BB%A4-%E8%B3%93%E5%A3%AB%E5%8F%AF%E6%9C%9B%E4%BF%9D%E4%BD%8F%E9%8A%B7%E7%BE%8E%E8%B3%87%E6%A0%BC-180005930.html
+123. [yahoo_tw] 缺工潮難解 美小型企業員工週薪增幅破 3%
+      https://tw.stock.yahoo.com/news/%E7%BC%BA%E5%B7%A5%E6%BD%AE%E9%9B%A3%E8%A7%A3-%E7%BE%8E%E5%B0%8F%E5%9E%8B%E4%BC%81%E6%A5%AD%E5%93%A1%E5%B7%A5%E9%80%B1%E8%96%AA%E5%A2%9E%E5%B9%85%E7%A0%B4-3-175635849.html
+124. [yahoo_tw] 資安預測：駭客恐藉企業內部 AI 發動攻擊 修補漏洞面臨時間戰
+      https://tw.stock.yahoo.com/news/%E8%B3%87%E5%AE%89%E9%A0%90%E6%B8%AC-%E9%A7%AD%E5%AE%A2%E6%81%90%E8%97%89%E4%BC%81%E6%A5%AD%E5%85%A7%E9%83%A8-ai-%E7%99%BC%E5%8B%95%E6%94%BB%E6%93%8A-%E4%BF%AE%E8%A3%9C%E6%BC%8F%E6%B4%9E%E9%9D%A2%E8%87%A8%E6%99%82%E9%96%93%E6%88%B0-174955318.html
+125. [yahoo_tw] 車用電子迎三年漲價潮 AI排擠效應推升關鍵零組件成本
+      https://tw.stock.yahoo.com/news/%E8%BB%8A%E7%94%A8%E9%9B%BB%E5%AD%90%E8%BF%8E%E4%B8%89%E5%B9%B4%E6%BC%B2%E5%83%B9%E6%BD%AE-ai%E6%8E%92%E6%93%A0%E6%95%88%E6%87%89%E6%8E%A8%E5%8D%87%E9%97%9C%E9%8D%B5%E9%9B%B6%E7%B5%84%E4%BB%B6%E6%88%90%E6%9C%AC-174943270.html
+126. [yahoo_tw] 連12紅告終！特斯拉上海廠11月銷量年減1.1%
+      https://tw.stock.yahoo.com/news/%E9%80%A312%E7%B4%85%E5%91%8A%E7%B5%82-%E7%89%B9%E6%96%AF%E6%8B%89%E4%B8%8A%E6%B5%B7%E5%BB%A011%E6%9C%88%E9%8A%B7%E9%87%8F%E5%B9%B4%E6%B8%9B1-1-174004116.html
+127. [yahoo_tw] 全球 66% 企業導入 ITDR 防護 身分威脅成資安新防線
+      https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83-66-%E4%BC%81%E6%A5%AD%E5%B0%8E%E5%85%A5-itdr-%E9%98%B2%E8%AD%B7-173325479.html
+128. [yahoo_tw] 美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%88%87%E6%B2%B9%E5%83%B9%E5%90%8C%E6%AD%A5%E6%BC%B2-%E7%BE%8E%E8%82%A1%E5%8D%BB%E6%B2%92%E8%B7%8C-%E9%80%99%E6%AC%A1%E7%82%BA%E4%BD%95%E5%8F%8D%E6%88%90%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%A5%BD%E6%B6%88%E6%81%AF-173005049.html
+129. [yahoo_tw] 任天堂年度遊戲回顧時程曝光 傳延至明年1月中旬登場
+      https://tw.stock.yahoo.com/news/%E4%BB%BB%E5%A4%A9%E5%A0%82%E5%B9%B4%E5%BA%A6%E9%81%8A%E6%88%B2%E5%9B%9E%E9%A1%A7%E6%99%82%E7%A8%8B%E6%9B%9D%E5%85%89-%E5%82%B3%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E4%B8%AD%E6%97%AC%E7%99%BB%E5%A0%B4-172149338.html
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議

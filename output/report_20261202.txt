@@ -1,0 +1,77 @@
+📊 事件驅動選股日報 2026-12-02
+════════════════════════════════
+掃描 129 則新聞  |  偵測 6 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】：
+* **AI 基礎建設持續擴張**：Google 宣布加碼投資 17 十億美元建設資料中心，同時資安機構呼籲加速加密升級，凸顯 AI 發展帶動的硬體與資安需求維持高檔。
+* **全球總經成長放緩**：澳洲經濟成長率降至一年多來新低，加上零售企業財報表現疲弱，反映部分區域景氣與終端需求出現轉弱跡象。
+* **地緣政治風險升溫**：俄烏戰事外溢疑慮增加，加上美中太空軍備競賽浮上檯面，地緣政治緊張局勢持續牽動市場神經。
+* **貿易保護與產業政策干預**：美國擬延長對中國車輛的進口禁令，且 AI 巨頭對政府補貼的依賴引發討論，顯示貿易壁壘與政策補貼仍是干預產業發展的重要變數。
+
+【具體總結】：
+今日市場多空交織，一方面由 Google 大舉投資資料中心帶動 AI 供應鏈與基礎建設題材維持熱度；另一方面，總體經濟數據放緩、地緣政治衝突升溫及貿易保護主義加強，為市場增添不確定性。整體資金在科技創新需求與防禦性避險情緒之間拉鋸，盤勢表現料將呈現震盪格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】27 則  🟢高信心
+  ▸ NSA urges faster encryption upgrades as AI discovery raises 
+    https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+  ▸ Google to invest $17 billion in new Georgia data center camp
+    https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html
+  ▸ CNBC CFO Summit live updates: The future of AI, policy and t
+    https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html
+
+【景氣轉弱】3 則  🟢高信心
+  ▸ American Eagle shares pressured by Q3 sales miss, downbeat A
+    https://seekingalpha.com/news/4678882-american-eagle-shares-pressured-by-q3-sales-miss-downbeat-ae-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Australia's growth slows to more than 1-year low at 1.9% in 
+    https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html
+  ▸ 比特幣熊市逾400天創史上最長紀錄 跌幅僅五成遠比過去溫和
+    https://tw.stock.yahoo.com/news/%E6%AF%94%E7%89%B9%E5%B9%A3%E7%86%8A%E5%B8%82%E9%80%BE400%E5%A4%A9%E5%89%B5%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%95%B7%E7%B4%80%E9%8C%84-%E8%B7%8C%E5%B9%85%E5%83%85%E4%BA%94%E6%88%90%E9%81%A0%E6%AF%94%E9%81%8E%E5%8E%BB%E6%BA%AB%E5%92%8C-195902163.html
+
+【戰爭升溫】2 則  🟢高信心
+  ▸ Rubio warns Ukraine war ‘metastasizing’ across Europe as Rus
+    https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html
+  ▸ 太空軍備競賽升溫！美證實中國測試太空武器 警告威脅國安
+    https://tw.stock.yahoo.com/news/%E5%A4%AA%E7%A9%BA%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%AD%89%E5%AF%A6%E4%B8%AD%E5%9C%8B%E6%B8%AC%E8%A9%A6%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E8%AD%A6%E5%91%8A%E5%A8%81%E8%84%85%E5%9C%8B%E5%AE%89-193005429.html
+
+【政策補助】1 則  🟡單篇
+  ▸ AI巨頭遭批言行不一 高喊自由市場卻仰賴政府隱形金援
+    https://tw.stock.yahoo.com/news/ai%E5%B7%A8%E9%A0%AD%E9%81%AD%E6%89%B9%E8%A8%80%E8%A1%8C%E4%B8%8D-%E9%AB%98%E5%96%8A%E8%87%AA%E7%94%B1%E5%B8%82%E5%A0%B4%E5%8D%BB%E4%BB%B0%E8%B3%B4%E6%94%BF%E5%BA%9C%E9%9A%B1%E5%BD%A2%E9%87%91%E6%8F%B4-183319973.html
+
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ 中國車至少擋到2042年！美眾院下周擬表決禁令 賓士可望保住銷美資格
+    https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%BB%8A%E8%87%B3%E5%B0%91%E6%93%8B%E5%88%B02042%E5%B9%B4-%E7%BE%8E%E7%9C%BE%E9%99%A2%E4%B8%8B%E5%91%A8%E6%93%AC%E8%A1%A8%E6%B1%BA%E7%A6%81%E4%BB%A4-%E8%B3%93%E5%A3%AB%E5%8F%AF%E6%9C%9B%E4%BF%9D%E4%BD%8F%E9%8A%B7%E7%BE%8E%E8%B3%87%E6%A0%BC-180005930.html
+
+【油價上升】1 則  🟡單篇
+  ▸ 美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E8%88%87%E6%B2%B9%E5%83%B9%E5%90%8C%E6%AD%A5%E6%BC%B2-%E7%BE%8E%E8%82%A1%E5%8D%BB%E6%B2%92%E8%B7%8C-%E9%80%99%E6%AC%A1%E7%82%BA%E4%BD%95%E5%8F%8D%E6%88%90%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E5%A5%BD%E6%B6%88%E6%81%AF-173005049.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
+ 2. 8917.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
+ 3. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 4. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 5. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 6. 3017.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 8. 2880.TW      +2.0  金融｜戰爭升溫
+ 9. 2881.TW      +2.0  金融｜戰爭升溫
+10. 2882.TW      +2.0  金融｜戰爭升溫
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2603.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 2. 2609.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 3. 2615.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 4. 2618.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 5. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 6. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
