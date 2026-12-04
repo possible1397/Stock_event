@@ -1,0 +1,97 @@
+📊 事件驅動選股日報 2026-12-04
+════════════════════════════════
+掃描 127 則新聞  |  偵測 9 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【重點提要】**
+* **AI產業波動加劇**：輝達執行長面臨美國參議院聽證會質疑，伴隨產業高檔震盪，但同業與資安相關概念股仍受資金青睞創高。
+* **記憶體族群強勢領漲**：受惠於大廠投資評等調升與費半指數帶動，日韓股市（如三星、SK海力士、鎧俠）強勁反彈，記憶體與半導體供應鏈成為焦點。
+* **全球央行升息預期升溫**：受地緣政治與通膨壓力影響，歐洲央行官員釋出12月可能升息的訊號，增添全球貨幣政策的不確定性。
+* **原物料與避險資產走揚**：國際鉬價大漲帶動相關概念股表現，同時因地緣衝突與加密貨幣波動，推升黃金等避險資產需求。
+
+**【具體總結】**
+今日盤勢呈現多空交織格局。一方面半導體與記憶體族群受惠資金點火強勢反彈，支撐亞洲與科技類股表現；另一方面，AI產業高檔震盪、歐洲央行升息預期升溫以及地緣政治風險，加劇了市場對通膨與政策路徑的觀望態度，資金在科技成長與避險資產間快速輪動。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】30 則  🟢高信心
+  ▸ Nvidia CEO faces barrage during US Senate hearing; unfurls p
+    https://seekingalpha.com/news/4679189-warren-accuses-nvidias-huang-of-lying-to-american-people-and-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Nvidia’s Jensen Huang is under fire and AI volatility is ris
+    https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories
+  ▸ Anthropic shares reach a new high as cybersecurity fears spi
+    https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories
+
+【記憶體漲價】5 則  🟢高信心
+  ▸ Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s 
+    https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories
+  ▸ KOSPI七個交易日自低點反彈逾兩成，三星電子與SK海力士領漲
+    https://tw.stock.yahoo.com/news/kospi%E4%B8%83%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5%E8%87%AA%E4%BD%8E%E9%BB%9E%E5%8F%8D%E5%BD%88%E9%80%BE%E5%85%A9%E6%88%90-%E4%B8%89%E6%98%9F%E9%9B%BB%E5%AD%90%E8%88%87sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E9%A0%98%E6%BC%B2-005653959.html
+  ▸ 費半大漲帶動，日韓股市早盤同步追高，KOSPI再漲2%、鎧俠急升7.3%
+    https://tw.stock.yahoo.com/news/%E8%B2%BB%E5%8D%8A%E5%A4%A7%E6%BC%B2%E5%B8%B6%E5%8B%95-%E6%97%A5%E9%9F%93%E8%82%A1%E5%B8%82%E6%97%A9%E7%9B%A4%E5%90%8C%E6%AD%A5%E8%BF%BD%E9%AB%98-kospi%E5%86%8D%E6%BC%B22-%E9%8E%A7%E4%BF%A0%E6%80%A5%E5%8D%877-3-003635205.html
+
+【升息】3 則  🟢高信心
+  ▸ Trump says he received phone call from Warsh ahead of Fed me
+    https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html
+  ▸ 希臘央行行長：ECB 12月很可能升息，明年政策路徑仍不明朗
+    https://tw.stock.yahoo.com/news/%E5%B8%8C%E8%87%98%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%B7-ecb-12%E6%9C%88%E5%BE%88%E5%8F%AF%E8%83%BD%E5%8D%87%E6%81%AF-%E6%98%8E%E5%B9%B4%E6%94%BF%E7%AD%96%E8%B7%AF%E5%BE%91%E4%BB%8D%E4%B8%8D%E6%98%8E%E6%9C%97-004106866.html
+  ▸ 通膨高漲＋伊朗戰事持續，歐洲央行管委Rehn稱12月有必要升息
+    https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E9%AB%98%E6%BC%B2-%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E6%8C%81%E7%BA%8C-%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E7%AE%A1%E5%A7%94rehn%E7%A8%B112%E6%9C%88%E6%9C%89%E5%BF%85%E8%A6%81%E5%8D%87%E6%81%AF-003624748.html
+
+【通膨上升】2 則  🟢高信心
+  ▸ 國際鉬價今年大漲逾六成，中國鉬概念股第三季獲利表現亮眼
+    https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%89%AC%E5%83%B9%E4%BB%8A%E5%B9%B4%E5%A4%A7%E6%BC%B2%E9%80%BE%E5%85%AD%E6%88%90-%E4%B8%AD%E5%9C%8B%E9%89%AC%E6%A6%82%E5%BF%B5%E8%82%A1%E7%AC%AC%E4%B8%89%E5%AD%A3%E7%8D%B2%E5%88%A9%E8%A1%A8%E7%8F%BE%E4%BA%AE%E7%9C%BC-004353391.html
+  ▸ 通膨高漲＋伊朗戰事持續，歐洲央行管委Rehn稱12月有必要升息
+    https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E9%AB%98%E6%BC%B2-%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E6%8C%81%E7%BA%8C-%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E7%AE%A1%E5%A7%94rehn%E7%A8%B112%E6%9C%88%E6%9C%89%E5%BF%85%E8%A6%81%E5%8D%87%E6%81%AF-003624748.html
+
+【戰爭升溫】2 則  🟢高信心
+  ▸ 通膨高漲＋伊朗戰事持續，歐洲央行管委Rehn稱12月有必要升息
+    https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E9%AB%98%E6%BC%B2-%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E6%8C%81%E7%BA%8C-%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E7%AE%A1%E5%A7%94rehn%E7%A8%B112%E6%9C%88%E6%9C%89%E5%BF%85%E8%A6%81%E5%8D%87%E6%81%AF-003624748.html
+  ▸ 加密幣暴跌推升避險需求，紐約期金和現貨金週四大漲2.48%、2.07%
+    https://tw.stock.yahoo.com/news/%E5%8A%A0%E5%AF%86%E5%B9%A3%E6%9A%B4%E8%B7%8C%E6%8E%A8%E5%8D%87%E9%81%BF%E9%9A%AA%E9%9C%80%E6%B1%82-%E7%B4%90%E7%B4%84%E6%9C%9F%E9%87%91%E5%92%8C%E7%8F%BE%E8%B2%A8%E9%87%91%E9%80%B1%E5%9B%9B%E5%A4%A7%E6%BC%B22-48-2-07-002207165.html
+
+【政策補助】2 則  🟢高信心
+  ▸ 川普簽署法案加速能源基建審批　再生能源可望受惠
+    https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%B0%BD%E7%BD%B2%E6%B3%95%E6%A1%88%E5%8A%A0%E9%80%9F%E8%83%BD%E6%BA%90%E5%9F%BA%E5%BB%BA%E5%AF%A9%E6%89%B9-%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E5%8F%AF%E6%9C%9B%E5%8F%97%E6%83%A0-003116918.html
+  ▸ 韓國明年新設2.6兆韓元半導體特別會計，加碼研發與園區建設
+    https://tw.stock.yahoo.com/news/%E9%9F%93%E5%9C%8B%E6%98%8E%E5%B9%B4%E6%96%B0%E8%A8%AD2-6%E5%85%86%E9%9F%93%E5%85%83%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%89%B9%E5%88%A5%E6%9C%83%E8%A8%88-%E5%8A%A0%E7%A2%BC%E7%A0%94%E7%99%BC%E8%88%87%E5%9C%92%E5%8D%80%E5%BB%BA%E8%A8%AD-002400262.html
+
+【油價下降】1 則  🟡單篇
+  ▸ Oil futures fall as focus returns to global glut, rising U.S
+    https://seekingalpha.com/news/4679388-oil-futures-fall-as-focus-returns-to-global-glut-rising-us-inventories?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【航運運價上升】1 則  🟡單篇
+  ▸ AI 商機帶動 長榮航看旺明年客貨運
+    https://money.udn.com/money/story/5612/9919070
+
+【景氣轉弱】1 則  🟡單篇
+  ▸ 美國11月S&P Global服務業PMI終值降至53.8，遜於初估與預期
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B11%E6%9C%88s-p-global%E6%9C%8D%E5%8B%99%E6%A5%ADpmi%E7%B5%82%E5%80%BC%E9%99%8D%E8%87%B353-8-%E9%81%9C%E6%96%BC%E5%88%9D%E4%BC%B0%E8%88%87%E9%A0%90%E6%9C%9F-010446691.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2880.TW      +4.0  金融｜升息、戰爭升溫
+ 2. 2881.TW      +4.0  金融｜升息、戰爭升溫
+ 3. 2882.TW      +4.0  金融｜升息、戰爭升溫
+ 4. 2884.TW      +4.0  金融｜升息、戰爭升溫
+ 5. 2886.TW      +4.0  金融｜升息、戰爭升溫
+ 6. 6505.TW      +3.8  油電燃氣｜通膨上升、戰爭升溫
+ 7. 8917.TW      +3.8  油電燃氣｜通膨上升、戰爭升溫
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2317.TW      -6.3  電子零組件｜記憶體漲價、通膨上升
+ 2. 2327.TW      -6.3  電子零組件｜記憶體漲價、通膨上升
+ 3. 3037.TW      -6.3  電子零組件｜記憶體漲價、通膨上升
+ 4. 2515.TW      -3.0  建材營造｜升息
+ 5. 5534.TW      -3.0  建材營造｜升息
+ 6. 2504.TW      -3.0  建材營造｜升息
+ 7. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 8. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
