@@ -1,83 +1,95 @@
 📊 事件驅動選股日報 2026-12-07
 ════════════════════════════════
-掃描 116 則新聞  |  偵測 6 個事件
+掃描 117 則新聞  |  偵測 9 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
-**【今日盤勢與焦點速報】**
+**【重點提要】**
+* **AI 應用與基礎建設外溢**：市場焦點轉向 AI 衍生的次世代贏家、量子運算整合及加密應用，科技巨頭動向持續牽動類股評價。
+* **地緣政治風險升溫**：中東與烏克蘭局勢緊張，加上美伊海上對峙與軍事事件，增添全球能源供應與市場避險情緒。
+* **記憶體供需與產業分歧**：DRAM 中長期供需吃緊態勢底定，但短期法人對部分記憶體廠的估值與漲勢保持審慎態度。
+* **總體經濟與通膨壓力**：國內民生必需品（蛋價、沙拉油）價格上揚，搭配國際央行升息預期升溫，通膨黏著度持續干擾市場資金布局。
 
-【重點提要】：
-* **AI 基礎設施持續擴張**：輝達高層言論與網通設備評等顯示，AI 相關流量與基礎建設需求仍為市場焦點，帶動相關供應鏈關注度。
-* **中東地緣政治風險升溫**：美軍攔截油輪與戰機事故加劇中東緊張局勢，推升市場對地緣政治與能源供應不確定性的防禦心理。
-* **記憶體市況多空交錯**：美光面臨法人審慎評估，但國內業者指出 DRAM 供給趨緊與市況轉佳，產業前景受到市場高度檢視。
-* **全球貨幣政策分化**：日本央行預期於 12 月升息，顯示主要經濟體在應對通膨與經濟成長時，貨幣政策路徑持續受到關注。
-
-【具體總結】：
-今日市場多空因素交織，AI 應用與記憶體供給緊俏支撐科技族群話題，但中東地緣政治衝突升溫及日本央行升息預期，加劇了總體經濟的不確定性。整體資金在科技成長動能與地緣政治避險需求間拉鋸，盤勢呈現審慎觀望格局。
+**【具體總結】**
+今日盤勢受地緣政治風險升溫與通膨壓力夾擊，市場對總體經濟走勢保持警戒。儘管 AI 題材與記憶體長線供需吃緊提供部分產業支撐，但在升息預期與避險情緒升溫下，資金動向轉趨保守，科技類股評價面臨調節壓力，整體盤勢呈現觀望。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】15 則  🟢高信心
+【AI熱潮】17 則  🟢高信心
+  ▸ Goldman Sachs says the next big AI winners won’t be tech sto
+    https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories
   ▸ Jensen Huang’s Senate performance was revealing — but not be
     https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories
-  ▸ Anthropic's Amodei pushes for AI guardrails, says he will be
-    https://seekingalpha.com/news/4679815-anthropics-amodei-pushes-for-ai-guardrails-says-he-will-be-very-involved?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-  ▸ A10 Networks stock initiated at Buy by B.Riley on AI traffic
-    https://www.investing.com/news/analyst-ratings/a10-networks-stock-initiated-at-buy-by-briley-on-ai-traffic-growth-potential-93CH-5070127
+  ▸ IonQ, Rigetti jump on UK quantum deals, AI encryption push
+    https://seekingalpha.com/news/4679816-ionq-rigetti-jump-on-uk-quantum-deals-ai-encryption-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
 
 【戰爭升溫】4 則  🟢高信心
-  ▸ Israel's Eisenkot forms new government to challenge Netanyah
-    https://seekingalpha.com/news/4679832-israelis-eisenkot-forms-new-government-to-challenge-netanyahu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ CIA chief says Putin unlikely to end Ukraine war this winter
+    https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html
   ▸ U.S. says it disabled tanker trying to run Iran blockade as 
     https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html
   ▸ U.S. F-16 went down in the Middle East after ‘incorrect targ
     https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html
 
-【記憶體漲價】3 則  🟢高信心
+【記憶體漲價】2 則  🟢高信心
   ▸ Micron’s stock set to fall as Bernstein warns its memory-chi
     https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories
-  ▸ 威剛11月營收創5個月新低　估明年DRAM供給緊
-    https://money.udn.com/money/story/5612/9925208
-  ▸ 威剛董事長陳立白表示：DRAM 的鬼故事實在太多 只有我們講人話
-    https://money.udn.com/money/story/5612/9925167
+  ▸ 威剛董座陳立白：不扯鬼話 2027年DRAM供應仍吃緊
+    https://money.udn.com/money/story/5612/9925325
 
-【升息】1 則  🟡單篇
-  ▸ BOJ set to hike rates in December, cautious on further moves
-    https://www.investing.com/news/stock-market-news/boj-set-to-hike-rates-in-december-cautious-on-further-moves-reuters-93CH-5070128
+【升息】2 則  🟢高信心
+  ▸ Economists lift India peak rate forecasts after RBI’s jumbo 
+    https://www.investing.com/news/economy-news/economists-lift-india-peak-rate-forecasts-after-rbis-jumbo-hike-5069928
+  ▸ Nasdaq futures fall as traders eye tech trade and wait for F
+    https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html
+
+【通膨上升】2 則  🟢高信心
+  ▸ 蛋價再漲2元!  批發價近蛋荒高點 業者嘆進貨成本增
+    https://tw.stock.yahoo.com/news/%E8%9B%8B%E5%83%B9%E5%86%8D%E6%BC%B22%E5%85%83-%E6%89%B9%E7%99%BC%E5%83%B9%E8%BF%91%E8%9B%8B%E8%8D%92%E9%AB%98%E9%BB%9E-%E6%A5%AD%E8%80%85%E5%98%86%E9%80%B2%E8%B2%A8%E6%88%90%E6%9C%AC%E5%A2%9E-101602263.html
+  ▸ 沙拉油價每桶漲破1300元 經濟部：已掌握異常廠商名單
+    https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E5%83%B9%E6%AF%8F%E6%A1%B6%E6%BC%B2%E7%A0%B41300%E5%85%83-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E6%8E%8C%E6%8F%A1%E7%95%B0%E5%B8%B8%E5%BB%A0%E5%95%86%E5%90%8D%E5%96%AE-101412058.html
+
+【美元貶值】1 則  🟡單篇
+  ▸ Sterling today: Pound edges up as dollar eases before Fed
+    https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310
+
+【油價上升】1 則  🟡單篇
+  ▸ U.S. says it disabled tanker trying to run Iran blockade as 
+    https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html
 
 【景氣轉弱】1 則  🟡單篇
-  ▸ First student loan bills are coming due for recent college g
-    https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html
+  ▸ 研調：電視品牌第4季面板採購減幅擴大　12月價格持平
+    https://tw.stock.yahoo.com/news/%E7%A0%94%E8%AA%BF-%E9%9B%BB%E8%A6%96%E5%93%81%E7%89%8C%E7%AC%AC4%E5%AD%A3%E9%9D%A2%E6%9D%BF%E6%8E%A1%E8%B3%BC%E6%B8%9B%E5%B9%85%E6%93%B4%E5%A4%A7-12%E6%9C%88%E5%83%B9%E6%A0%BC%E6%8C%81%E5%B9%B3-100639138.html
 
-【通膨上升】1 則  🟡單篇
-  ▸ 福勝亭也漲價了！13款定食今起調漲 最高漲幅8.8%
-    https://money.udn.com/money/story/5612/9925207
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ 防輝達伺服器非法轉運 經部擬擴大出口管制
+    https://tw.stock.yahoo.com/news/%E9%98%B2%E8%BC%9D%E9%81%94%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%9D%9E%E6%B3%95%E8%BD%89%E9%81%8B-%E7%B6%93%E9%83%A8%E6%93%AC%E6%93%B4%E5%A4%A7%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-095707869.html
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +4.8  油電燃氣｜戰爭升溫、通膨上升
- 2. 8917.TW      +4.8  油電燃氣｜戰爭升溫、通膨上升
- 3. 2880.TW      +3.4  金融｜戰爭升溫、升息
- 4. 2881.TW      +3.4  金融｜戰爭升溫、升息
- 5. 2882.TW      +3.4  金融｜戰爭升溫、升息
- 6. 2884.TW      +3.4  金融｜戰爭升溫、升息
- 7. 2886.TW      +3.4  金融｜戰爭升溫、升息
+ 1. 6505.TW      +7.7  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +7.7  油電燃氣｜戰爭升溫、通膨上升
+ 3. 2880.TW      +4.0  金融｜戰爭升溫、升息
+ 4. 2881.TW      +4.0  金融｜戰爭升溫、升息
+ 5. 2882.TW      +4.0  金融｜戰爭升溫、升息
+ 6. 2884.TW      +4.0  金融｜戰爭升溫、升息
+ 7. 2886.TW      +4.0  金融｜戰爭升溫、升息
  8. 2382.TW      +3.0  AI伺服器｜AI熱潮
  9. 2356.TW      +3.0  AI伺服器｜AI熱潮
 10. 2308.TW      +3.0  AI伺服器｜AI熱潮
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2317.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
- 2. 2327.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
- 3. 3037.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
- 4. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
- 5. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
- 6. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
- 7. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
- 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
- 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
-10. 2515.TW      -2.1  建材營造｜升息
+ 1. 2603.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 2. 2609.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 3. 2615.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 4. 2618.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 5. 2317.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 6. 2327.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 7. 3037.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 8. 2330.TW      -3.5  半導體｜AI熱潮、升息
+ 9. 2454.TW      -3.5  半導體｜AI熱潮、升息
+10. 2303.TW      -3.5  半導體｜AI熱潮、升息
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
