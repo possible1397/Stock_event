@@ -1,0 +1,83 @@
+📊 事件驅動選股日報 2026-12-07
+════════════════════════════════
+掃描 116 則新聞  |  偵測 6 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】：
+* **AI 基礎設施持續擴張**：輝達高層言論與網通設備評等顯示，AI 相關流量與基礎建設需求仍為市場焦點，帶動相關供應鏈關注度。
+* **中東地緣政治風險升溫**：美軍攔截油輪與戰機事故加劇中東緊張局勢，推升市場對地緣政治與能源供應不確定性的防禦心理。
+* **記憶體市況多空交錯**：美光面臨法人審慎評估，但國內業者指出 DRAM 供給趨緊與市況轉佳，產業前景受到市場高度檢視。
+* **全球貨幣政策分化**：日本央行預期於 12 月升息，顯示主要經濟體在應對通膨與經濟成長時，貨幣政策路徑持續受到關注。
+
+【具體總結】：
+今日市場多空因素交織，AI 應用與記憶體供給緊俏支撐科技族群話題，但中東地緣政治衝突升溫及日本央行升息預期，加劇了總體經濟的不確定性。整體資金在科技成長動能與地緣政治避險需求間拉鋸，盤勢呈現審慎觀望格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】15 則  🟢高信心
+  ▸ Jensen Huang’s Senate performance was revealing — but not be
+    https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories
+  ▸ Anthropic's Amodei pushes for AI guardrails, says he will be
+    https://seekingalpha.com/news/4679815-anthropics-amodei-pushes-for-ai-guardrails-says-he-will-be-very-involved?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ A10 Networks stock initiated at Buy by B.Riley on AI traffic
+    https://www.investing.com/news/analyst-ratings/a10-networks-stock-initiated-at-buy-by-briley-on-ai-traffic-growth-potential-93CH-5070127
+
+【戰爭升溫】4 則  🟢高信心
+  ▸ Israel's Eisenkot forms new government to challenge Netanyah
+    https://seekingalpha.com/news/4679832-israelis-eisenkot-forms-new-government-to-challenge-netanyahu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ U.S. says it disabled tanker trying to run Iran blockade as 
+    https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html
+  ▸ U.S. F-16 went down in the Middle East after ‘incorrect targ
+    https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html
+
+【記憶體漲價】3 則  🟢高信心
+  ▸ Micron’s stock set to fall as Bernstein warns its memory-chi
+    https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories
+  ▸ 威剛11月營收創5個月新低　估明年DRAM供給緊
+    https://money.udn.com/money/story/5612/9925208
+  ▸ 威剛董事長陳立白表示：DRAM 的鬼故事實在太多 只有我們講人話
+    https://money.udn.com/money/story/5612/9925167
+
+【升息】1 則  🟡單篇
+  ▸ BOJ set to hike rates in December, cautious on further moves
+    https://www.investing.com/news/stock-market-news/boj-set-to-hike-rates-in-december-cautious-on-further-moves-reuters-93CH-5070128
+
+【景氣轉弱】1 則  🟡單篇
+  ▸ First student loan bills are coming due for recent college g
+    https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html
+
+【通膨上升】1 則  🟡單篇
+  ▸ 福勝亭也漲價了！13款定食今起調漲 最高漲幅8.8%
+    https://money.udn.com/money/story/5612/9925207
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +4.8  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +4.8  油電燃氣｜戰爭升溫、通膨上升
+ 3. 2880.TW      +3.4  金融｜戰爭升溫、升息
+ 4. 2881.TW      +3.4  金融｜戰爭升溫、升息
+ 5. 2882.TW      +3.4  金融｜戰爭升溫、升息
+ 6. 2884.TW      +3.4  金融｜戰爭升溫、升息
+ 7. 2886.TW      +3.4  金融｜戰爭升溫、升息
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2317.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
+ 2. 2327.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
+ 3. 3037.TW      -4.8  電子零組件｜記憶體漲價、景氣轉弱
+ 4. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 5. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 6. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 7. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+10. 2515.TW      -2.1  建材營造｜升息
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
