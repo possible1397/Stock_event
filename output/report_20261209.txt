@@ -1,0 +1,103 @@
+📊 事件驅動選股日報 2026-12-09
+════════════════════════════════
+掃描 124 則新聞  |  偵測 11 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**今日盤勢與焦點速報**
+
+【重點提要】：
+* **AI 應用深化與安全隱憂**：微軟大規模導入 AI 代理提升企業效率，但市場對 AI 概念股評價出現分歧（花旗調降相關指數目標價），同時 AI 技術加速了資安威脅的發生頻率。
+* **聯準會貨幣政策轉向**：市場密切關注聯準會最新利率決策與經濟預測，升息預期與通膨隱憂再次成為左右市場情緒的核心變數。
+* **傳統產業與消費景氣放緩**：汽車巨頭面臨股價重挫與轉型壓力，知名服飾品牌則宣佈退出特定鞋類市場，反映終端消費與部分實體產業景氣轉弱。
+* **地緣政治推升能源風險**：中東葉門胡塞武裝組織攻擊利雅德大樓導致人員受傷，加劇區域緊張局勢，並對原油供應與油價形成上揚壓力。
+
+【具體總結】：
+今日市場受多重力道夾擊：一方面 AI 產業持續深化發展，卻伴隨評價調節與資安風險；另一方面，聯準會動向與地緣衝突推升通膨及油價疑慮，加上傳統車市與零售消費傳出景氣疲弱訊號，使整體資金在科技創新與防禦性資產間擺盪，盤勢預期維持震盪格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】12 則  🟢高信心
+  ▸ Microsoft runs 1 million AI agents against 200,000 employees
+    https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories
+  ▸ Citi sharply lowers target for this key AI-trade-driven inde
+    https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html
+  ▸ Hackers can now strike in under three hours as AI speeds up 
+    https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
+
+【升息】3 則  🟢高信心
+  ▸ Fed poised to unveil rate hike, updated policymaker projecti
+    https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966
+  ▸ Fed survey: After a December hike, inflation worries point t
+    https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html
+  ▸ Peterson: Why this could be the last boring Fed meeting
+    https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html
+
+【景氣轉弱】3 則  🟢高信心
+  ▸ Auto giant Stellantis shares hit lowest level since 2021 mer
+    https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html
+  ▸ Volkswagen offers ‘sprint’ bonus of around $54,000 to speed 
+    https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html
+  ▸ Lululemon says it will exit footwear category, reports decli
+    https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
+
+【戰爭升溫】1 則  🟡單篇
+  ▸ Houthi strike on Riyadh tower injures 13 as U.S. doubles dow
+    https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html
+
+【油價上升】1 則  🟡單篇
+  ▸ Houthi strike on Riyadh tower injures 13 as U.S. doubles dow
+    https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html
+
+【通膨上升】1 則  🟡單篇
+  ▸ Fed survey: After a December hike, inflation worries point t
+    https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html
+
+【航運運價上升】1 則  🟡單篇
+  ▸ 貨櫃三雄力甩傳統淡季　11月營收大幅年增
+    https://money.udn.com/money/story/5612/9930361
+
+【美元升值】1 則  🟡單篇
+  ▸ Fed決策前夕市場觀望　新台幣連2貶收33.016元
+    https://money.udn.com/money/story/5612/9930200
+
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ 盛餘董事會通過設立美國子公司 降低反傾銷風險
+    https://money.udn.com/money/story/5612/9930149
+
+【政策補助】1 則  🟡單篇
+  ▸ 台灣主權AI聚焦小型專業模型　政府帶頭採購助拓市場
+    https://money.udn.com/money/story/5612/9930139
+
+【記憶體漲價】1 則  🟡單篇
+  ▸ 記憶體快不行了？外媒爆「這款」現貨價崩2成 兇手竟是台廠
+    https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E5%BF%AB%E4%B8%8D%E8%A1%8C%E4%BA%86-%E5%A4%96%E5%AA%92%E7%88%86-%E9%80%99%E6%AC%BE-%E7%8F%BE%E8%B2%A8%E5%83%B9%E5%B4%A92%E6%88%90-%E5%85%87%E6%89%8B%E7%AB%9F%E6%98%AF%E5%8F%B0%E5%BB%A0-104826900.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +6.0  油電燃氣｜戰爭升溫、油價上升
+ 2. 8917.TW      +6.0  油電燃氣｜戰爭升溫、油價上升
+ 3. 2880.TW      +3.4  金融｜升息、戰爭升溫
+ 4. 2881.TW      +3.4  金融｜升息、戰爭升溫
+ 5. 2882.TW      +3.4  金融｜升息、戰爭升溫
+ 6. 2884.TW      +3.4  金融｜升息、戰爭升溫
+ 7. 2886.TW      +3.4  金融｜升息、戰爭升溫
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2317.TW      -4.3  電子零組件｜景氣轉弱、通膨上升
+ 2. 2327.TW      -4.3  電子零組件｜景氣轉弱、通膨上升
+ 3. 3037.TW      -4.3  電子零組件｜景氣轉弱、通膨上升
+ 4. 2515.TW      -3.0  建材營造｜升息
+ 5. 5534.TW      -3.0  建材營造｜升息
+ 6. 2504.TW      -3.0  建材營造｜升息
+ 7. 2603.TW      -2.1  交通運輸及航運｜戰爭升溫、油價上升
+ 8. 2609.TW      -2.1  交通運輸及航運｜戰爭升溫、油價上升
+ 9. 2615.TW      -2.1  交通運輸及航運｜戰爭升溫、油價上升
+10. 2618.TW      -2.1  交通運輸及航運｜戰爭升溫、油價上升
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
