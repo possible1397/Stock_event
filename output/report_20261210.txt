@@ -1,0 +1,94 @@
+📊 事件驅動選股日報 2026-12-10
+════════════════════════════════
+掃描 131 則新聞  |  偵測 6 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】：
+* **AI 產業分化加劇**：硬體大廠 Broadcom 財測強勁帶動股價，然軟體應用端如 Adobe 展望保守，顯示 AI 效益正由基礎建設向終端應用轉型並面臨檢視。
+* **總體經濟與房市降溫**：美國零售銷售成長創 18 個月新低、重機廠重整電動車業務，加上房市疲軟，反映在高利率環境下實體經濟與消費動能正逐步放緩。
+* **貨幣政策持續緊縮**：聯準會再度升息並釋出最新決策聲明，市場高度關注後續利率路徑對企業融資與資產評價的壓抑效果。
+* **地緣政治與貿易壁壘升高**：美俄關係緊張、中東局勢僵持，搭配美國持續推進禁止中國車輛法案及晶片出口管制，加劇全球供應鏈重組壓力。
+
+【具體總結】：
+今日市場受聯準會再度升息與地緣政治緊張夾擊，總經面臨景氣轉弱與高利率雙重壓力；同時，美中貿易戰升級與關稅壁壘衝擊特定產業鏈。儘管 AI 硬體需求依舊強勁，但整體資金在宏觀不確定性升高下，轉趨保守觀望，盤勢呈現多空交織、結構分化的格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】21 則  🟢高信心
+  ▸ Broadcom’s stock rises as the chip maker projects doubling o
+    https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
+  ▸ Is AI finally catching up to Photoshop? Adobe’s weak 2027 re
+    https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories
+  ▸ Exascale signs 1 MW data center capacity going online Q1 202
+    https://seekingalpha.com/news/4681199-exascale-signs-1-mw-data-center-capacity-going-online-q1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【景氣轉弱】8 則  🟢高信心
+  ▸ Harley-Davidson's electric motorcycle business LiveWire file
+    https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html
+  ▸ How Lowe's plans to gain more market share in a slow housing
+    https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html
+  ▸ Retail sales growth hits 18-month low, but holiday spending 
+    https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
+
+【升息】6 則  🟢高信心
+  ▸ Here are the five key takeaways from the Fed rate decision a
+    https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
+  ▸ The Fed raised interest rates for the second time this year.
+    https://www.cnbc.com/select/how-a-fed-rate-hike-could-affect-your-credit-card-debt/
+  ▸ Here is what changed in the new Fed statement
+    https://www.cnbc.com/2026/12/09/fed-decision-redline.html
+
+【戰爭升溫】4 則  🟢高信心
+  ▸ Five takeaways from Putin’s four-hour press conference. From
+    https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html
+  ▸ Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view
+    https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html
+  ▸ U.S. cannot bring troops back home as Iran must not have a n
+    https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html
+
+【關稅/貿易戰】3 則  🟢高信心
+  ▸ Nvidia's chip prices surge in Chinese black market after new
+    https://seekingalpha.com/news/4681200-nvidias-chip-prices-surge-in-chinese-black-market-after-new-us-rule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ House passes bill to ban Chinese vehicles in the U.S. throug
+    https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html
+  ▸ IFRS 18衝擊來襲！美國貿易政策變動　台灣企業如何布局2027年？
+    https://tw.stock.yahoo.com/news/ifrs-18%E8%A1%9D%E6%93%8A%E4%BE%86%E8%A5%B2-%E7%BE%8E%E5%9C%8B%E8%B2%BF%E6%98%93%E6%94%BF%E7%AD%96%E8%AE%8A%E5%8B%95-%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E5%A6%82%E4%BD%95%E5%B8%83%E5%B1%802027%E5%B9%B4-125802547.html
+
+【通膨下降】3 則  🟢高信心
+  ▸ U.S. consumer prices dip in November, but annual rate still 
+    https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
+  ▸ The closely watched CPI inflation report will be released Th
+    https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html
+  ▸ CPI月減仍難安心！美國11月核心通膨年增2.9% Fed升息預期不退
+    https://tw.stock.yahoo.com/news/cpi%E6%9C%88%E6%B8%9B%E4%BB%8D%E9%9B%A3%E5%AE%89%E5%BF%83-%E7%BE%8E%E5%9C%8B11%E6%9C%88%E6%A0%B8%E5%BF%83%E9%80%9A%E8%86%A8%E5%B9%B4%E5%A2%9E2-9-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%B8%8D%E9%80%80-133418584.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2880.TW      +4.0  金融｜升息、戰爭升溫
+ 2. 2881.TW      +4.0  金融｜升息、戰爭升溫
+ 3. 2882.TW      +4.0  金融｜升息、戰爭升溫
+ 4. 2884.TW      +4.0  金融｜升息、戰爭升溫
+ 5. 2886.TW      +4.0  金融｜升息、戰爭升溫
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2515.TW      -3.0  建材營造｜升息
+ 2. 5534.TW      -3.0  建材營造｜升息
+ 3. 2504.TW      -3.0  建材營造｜升息
+ 4. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 5. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 6. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 7. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
