@@ -4,91 +4,84 @@
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
-**【今日盤勢與焦點速報】**
+**【重點提要】**
+* **AI產業分化加劇**：輝達面臨美國國會聽證審查，博通因晶片展望強勁推升股價，而軟體巨頭Adobe則因未來財測疲弱引發市場對AI效益實現速度的疑慮。
+* **通膨黏著與升息預期**：美國最新CPI數據符合預期但難改緊縮路徑，引發市場對聯準會可能進一步升息或維持鷹派立 場的擔憂，美股與台指期夜盤隨之顯著回檔。
+* **總體經濟放緩**：美國零售銷售成長創下18個月新低，顯示高利率環境下終端消費動能逐漸轉弱。
+* **地緣政治風險**：中東戰事與俄烏動態持續干擾國際政經局勢，增添全球市場的不確定性。
 
-【重點提要】：
-* **AI 產業分化加劇**：硬體大廠 Broadcom 財測強勁帶動股價，然軟體應用端如 Adobe 展望保守，顯示 AI 效益正由基礎建設向終端應用轉型並面臨檢視。
-* **總體經濟與房市降溫**：美國零售銷售成長創 18 個月新低、重機廠重整電動車業務，加上房市疲軟，反映在高利率環境下實體經濟與消費動能正逐步放緩。
-* **貨幣政策持續緊縮**：聯準會再度升息並釋出最新決策聲明，市場高度關注後續利率路徑對企業融資與資產評價的壓抑效果。
-* **地緣政治與貿易壁壘升高**：美俄關係緊張、中東局勢僵持，搭配美國持續推進禁止中國車輛法案及晶片出口管制，加劇全球供應鏈重組壓力。
-
-【具體總結】：
-今日市場受聯準會再度升息與地緣政治緊張夾擊，總經面臨景氣轉弱與高利率雙重壓力；同時，美中貿易戰升級與關稅壁壘衝擊特定產業鏈。儘管 AI 硬體需求依舊強勁，但整體資金在宏觀不確定性升高下，轉趨保守觀望，盤勢呈現多空交織、結構分化的格局。
+**【具體總結】**
+今日盤勢受美國通膨數據與鷹派升息預期升溫影響，美股與台指期夜盤遭到顯著拋售。同時，零售數據轉弱與地緣政治緊張加深景氣疑慮，而AI族群內部則因個別企業財測與監管壓力出現分化。整體資金轉趨防禦，市場觀望情緒濃厚。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】21 則  🟢高信心
+【AI熱潮】19 則  🟢高信心
+  ▸ As Congress grills Nvidia’s CEO, these lawmakers are estimat
+    https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories
   ▸ Broadcom’s stock rises as the chip maker projects doubling o
     https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
   ▸ Is AI finally catching up to Photoshop? Adobe’s weak 2027 re
     https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories
-  ▸ Exascale signs 1 MW data center capacity going online Q1 202
-    https://seekingalpha.com/news/4681199-exascale-signs-1-mw-data-center-capacity-going-online-q1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
 
-【景氣轉弱】8 則  🟢高信心
-  ▸ Harley-Davidson's electric motorcycle business LiveWire file
-    https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html
-  ▸ How Lowe's plans to gain more market share in a slow housing
-    https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html
-  ▸ Retail sales growth hits 18-month low, but holiday spending 
-    https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
+【升息】11 則  🟢高信心
+  ▸ 元大看盤室／台股感覺多頭不夠強 為何？Fed升息一碼！關鍵在『明年續鷹』
+    https://tw.stock.yahoo.com/news/%E5%85%83%E5%A4%A7%E7%9C%8B%E7%9B%A4%E5%AE%A4-%E5%8F%B0%E8%82%A1%E6%84%9F%E8%A6%BA%E5%A4%9A%E9%A0%AD%E4%B8%8D%E5%A4%A0%E5%BC%B7-%E7%82%BA%E4%BD%95-fed%E5%8D%87%E6%81%AF-%E7%A2%BC-154029445.html
+  ▸ 美國通膨數據再引發升息預期　華爾街股市開低
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%80%9A%E8%86%A8%E6%95%B8%E6%93%9A%E5%86%8D%E5%BC%95%E7%99%BC%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F-%E8%8F%AF%E7%88%BE%E8%A1%97%E8%82%A1%E5%B8%82%E9%96%8B%E4%BD%8E-150826002.html
+  ▸ 快訊》台指期夜盤急殺350點 CPI難改升息路徑 道指狠摔500點
+    https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%80%A5%E6%AE%BA350%E9%BB%9E-cpi%E9%9B%A3%E6%94%B9%E5%8D%87%E6%81%AF%E8%B7%AF%E5%BE%91-%E9%81%93%E6%8C%87%E7%8B%A0%E6%91%94500%E9%BB%9E-144307408.html
 
-【升息】6 則  🟢高信心
-  ▸ Here are the five key takeaways from the Fed rate decision a
-    https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
-  ▸ The Fed raised interest rates for the second time this year.
-    https://www.cnbc.com/select/how-a-fed-rate-hike-could-affect-your-credit-card-debt/
-  ▸ Here is what changed in the new Fed statement
-    https://www.cnbc.com/2026/12/09/fed-decision-redline.html
+【通膨上升】7 則  🟢高信心
+  ▸ 美國通膨數據再引發升息預期　華爾街股市開低
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%80%9A%E8%86%A8%E6%95%B8%E6%93%9A%E5%86%8D%E5%BC%95%E7%99%BC%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F-%E8%8F%AF%E7%88%BE%E8%A1%97%E8%82%A1%E5%B8%82%E9%96%8B%E4%BD%8E-150826002.html
+  ▸ 美11月CPI年增符預期！美股早盤漲跌互見
+    https://tw.news.yahoo.com/%E7%BE%8E11%E6%9C%88cpi%E5%B9%B4%E5%A2%9E%E7%AC%A6%E9%A0%90%E6%9C%9F-%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-145443736.html
+  ▸ 快訊》台指期夜盤急殺350點 CPI難改升息路徑 道指狠摔500點
+    https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%80%A5%E6%AE%BA350%E9%BB%9E-cpi%E9%9B%A3%E6%94%B9%E5%8D%87%E6%81%AF%E8%B7%AF%E5%BE%91-%E9%81%93%E6%8C%87%E7%8B%A0%E6%91%94500%E9%BB%9E-144307408.html
 
-【戰爭升溫】4 則  🟢高信心
+【戰爭升溫】3 則  🟢高信心
+  ▸ Israel stocks lower at close of trade; TA 35 down 0.13%
+    https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-013-5079919
   ▸ Five takeaways from Putin’s four-hour press conference. From
     https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html
   ▸ Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view
     https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html
-  ▸ U.S. cannot bring troops back home as Iran must not have a n
-    https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html
 
-【關稅/貿易戰】3 則  🟢高信心
-  ▸ Nvidia's chip prices surge in Chinese black market after new
-    https://seekingalpha.com/news/4681200-nvidias-chip-prices-surge-in-chinese-black-market-after-new-us-rule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+【景氣轉弱】2 則  🟢高信心
+  ▸ Retail sales growth hits 18-month low, but holiday spending 
+    https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html
+  ▸ Harley-Davidson's electric motorcycle business LiveWire file
+    https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html
+
+【關稅/貿易戰】1 則  🟡單篇
   ▸ House passes bill to ban Chinese vehicles in the U.S. throug
     https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html
-  ▸ IFRS 18衝擊來襲！美國貿易政策變動　台灣企業如何布局2027年？
-    https://tw.stock.yahoo.com/news/ifrs-18%E8%A1%9D%E6%93%8A%E4%BE%86%E8%A5%B2-%E7%BE%8E%E5%9C%8B%E8%B2%BF%E6%98%93%E6%94%BF%E7%AD%96%E8%AE%8A%E5%8B%95-%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E5%A6%82%E4%BD%95%E5%B8%83%E5%B1%802027%E5%B9%B4-125802547.html
-
-【通膨下降】3 則  🟢高信心
-  ▸ U.S. consumer prices dip in November, but annual rate still 
-    https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
-  ▸ The closely watched CPI inflation report will be released Th
-    https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html
-  ▸ CPI月減仍難安心！美國11月核心通膨年增2.9% Fed升息預期不退
-    https://tw.stock.yahoo.com/news/cpi%E6%9C%88%E6%B8%9B%E4%BB%8D%E9%9B%A3%E5%AE%89%E5%BF%83-%E7%BE%8E%E5%9C%8B11%E6%9C%88%E6%A0%B8%E5%BF%83%E9%80%9A%E8%86%A8%E5%B9%B4%E5%A2%9E2-9-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%B8%8D%E9%80%80-133418584.html
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 2880.TW      +4.0  金融｜升息、戰爭升溫
- 2. 2881.TW      +4.0  金融｜升息、戰爭升溫
- 3. 2882.TW      +4.0  金融｜升息、戰爭升溫
- 4. 2884.TW      +4.0  金融｜升息、戰爭升溫
- 5. 2886.TW      +4.0  金融｜升息、戰爭升溫
- 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
- 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
- 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
- 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
-10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 1. 6505.TW      +5.5  油電燃氣｜通膨上升、戰爭升溫
+ 2. 8917.TW      +5.5  油電燃氣｜通膨上升、戰爭升溫
+ 3. 2880.TW      +4.0  金融｜升息、戰爭升溫
+ 4. 2881.TW      +4.0  金融｜升息、戰爭升溫
+ 5. 2882.TW      +4.0  金融｜升息、戰爭升溫
+ 6. 2884.TW      +4.0  金融｜升息、戰爭升溫
+ 7. 2886.TW      +4.0  金融｜升息、戰爭升溫
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2515.TW      -3.0  建材營造｜升息
- 2. 5534.TW      -3.0  建材營造｜升息
- 3. 2504.TW      -3.0  建材營造｜升息
- 4. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
- 5. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
- 6. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
- 7. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
- 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
- 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+ 1. 2317.TW      -3.1  電子零組件｜通膨上升、景氣轉弱
+ 2. 2327.TW      -3.1  電子零組件｜通膨上升、景氣轉弱
+ 3. 3037.TW      -3.1  電子零組件｜通膨上升、景氣轉弱
+ 4. 2515.TW      -3.0  建材營造｜升息
+ 5. 5534.TW      -3.0  建材營造｜升息
+ 6. 2504.TW      -3.0  建材營造｜升息
+ 7. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 8. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 9. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
+10. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
