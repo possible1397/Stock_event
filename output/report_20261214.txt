@@ -1,99 +1,78 @@
 📊 事件驅動選股日報 2026-12-14
 ════════════════════════════════
-掃描 123 則新聞  |  偵測 8 個事件
+掃描 124 則新聞  |  偵測 5 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
 **【今日盤勢與焦點速報】**
 
-**【重點提要】**
-* **AI板塊震盪**：受前日跌勢影響，美股期貨開盤偏向觀望，市場重新評估AI相關產業的成長估值與資金動能。
-* **地緣政治與貿易摩擦**：中東衝突持續、俄烏潛在網路戰風險升溫，加上美中科技禁令持續壓抑特定半導體供應鏈，增添市場不確定性。
-* **總體經濟與通膨雜音**：印度零售通膨率升破6%，部分地區面臨消費與原物料價格壓力，引發市場對成本推動型通膨的關注。
-* **景氣與季節性逆風**：部分傳統產業與零售通路面臨暖冬、消費動能放緩及技術性指標警訊，內需表現備受考驗。
+【重點提要】
+* **AI 產業分化**：AI 應用與融資熱度持續，但市場開始關注新興雲端服務商（neoclouds）財務健康，進而牽動晶片供應鏈與設備廠的潛在風險。
+* **景氣與技術面雜音**：納斯達克與科技股出現罕見的空方技術訊號，加上傳統製造業傳出減產庫存調節，加重市場對景氣轉弱的擔憂。
+* **地緣政治風險**：國際衝突與地緣政治言論升溫，同時伴隨能源網路安全隱憂，增添市場避險情緒。
+* **貨幣政策變數**：官員釋出春季前仍有升息可能，持續牽動全球資本市場對流動性的預期。
 
-**【具體總結】**
-今日市場受AI類股拉回、地緣政治緊張及通膨數據反彈等多重變數交織影響，投資情緒趨於審慎。資金在科技成長股與防禦性資產間頻繁擺盪，整體盤勢呈現高檔震盪格局，市場正密切觀察後續總體經濟數據與貿易政策的實質衝擊。
+【具體總結】
+今日市場多空交織，一方面AI長線題材持續受到關注，但供應鏈隱憂與科技股技術面轉弱訊號浮現；另一方面，地緣政治衝突未歇，加上聯準會官員釋出持續升息的鷹派預期，加劇市場對景氣放緩與流動性收緊的戒心，整體盤勢偏向謹慎觀望。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】27 則  🟢高信心
-  ▸ Wall St set for muted open as AI sector wobbles after losses
-    https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882
-  ▸ Anthropic inundated with positive initiations as it drives A
-    https://seekingalpha.com/news/4682113-anthropic-inundated-with-positive-initiations-as-it-drives-ai-adoption-across-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+【AI熱潮】20 則  🟢高信心
+  ▸ Perplexity CEO says revenue soaring, latest fundraising incl
+    https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
   ▸ The Anthropic post-IPO quiet period is over. Here’s how Wall
     https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories
+  ▸ Nvidia could be at ‘higher risk’ as neoclouds struggle with 
+    https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
 
-【景氣轉弱】4 則  🟢高信心
+【景氣轉弱】5 則  🟢高信心
   ▸ A rare Nasdaq-100 pattern has only flashed in four bear mark
     https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories
-  ▸ 股市、暖冬、選舉三大逆風百貨Q4超難做！新光三越、遠東SOGO出招
-    https://money.udn.com/money/story/5612/9939709
-  ▸ The 'Big Short 2'? Why this hedge fund sees echoes of the do
-    https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html
+  ▸ Stellantis plans to idle nine North American plants to cut i
+    https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html
+  ▸ Tech stocks triggered a signal that could mean more selling 
+    https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html
 
-【戰爭升溫】4 則  🟢高信心
+【戰爭升溫】3 則  🟢高信心
   ▸ 'Finish it all up': Trump says U.S. could go on the 'offensi
     https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html
   ▸ UK says Russia ‘almost certainly’ behind energy cyberattack
     https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html
-  ▸ 真主黨連14日反政府示威 封鎖黎巴嫩央行外道路
-    https://tw.news.yahoo.com/%E7%9C%9F%E4%B8%BB%E9%BB%A8%E9%80%A314%E6%97%A5%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81-%E5%B0%81%E9%8E%96%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%A4%AE%E8%A1%8C%E5%A4%96%E9%81%93%E8%B7%AF-141338151.html
+  ▸ 耶誕節與新年假期停火 俄國防部宣佈3時段
+    https://tw.news.yahoo.com/%E8%80%B6%E8%AA%95%E7%AF%80%E8%88%87%E6%96%B0%E5%B9%B4%E5%81%87%E6%9C%9F%E5%81%9C%E7%81%AB-%E4%BF%84%E5%9C%8B%E9%98%B2%E9%83%A8%E5%AE%A3%E4%BD%883%E6%99%82%E6%AE%B5-145605014.html
 
-【關稅/貿易戰】3 則  🟢高信心
-  ▸ Canada, India clinch trade deal with farm tariff concessions
-    https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762
-  ▸ 輝達中國生意再挨刀！新華三採購擔保砍半 分析師：美禁令影響不可逆
-    https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E4%B8%AD%E5%9C%8B%E7%94%9F%E6%84%8F%E5%86%8D%E6%8C%A8%E5%88%80-%E6%96%B0%E8%8F%AF%E4%B8%89%E6%8E%A1%E8%B3%BC%E6%93%94%E4%BF%9D%E7%A0%8D%E5%8D%8A-%E5%88%86%E6%9E%90%E5%B8%AB-%E7%BE%8E%E7%A6%81%E4%BB%A4%E5%BD%B1%E9%9F%BF%E4%B8%8D%E5%8F%AF%E9%80%86-135529556.html
-  ▸ 2越南航空公司與美企簽260億美元訂單　為貿易協議打頭陣
-    https://tw.stock.yahoo.com/news/2%E8%B6%8A%E5%8D%97%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E8%88%87%E7%BE%8E%E4%BC%81%E7%B0%BD260%E5%84%84%E7%BE%8E%E5%85%83%E8%A8%82%E5%96%AE-%E7%82%BA%E8%B2%BF%E6%98%93%E5%8D%94%E8%AD%B0%E6%89%93%E9%A0%AD%E9%99%A3-135225953.html
-
-【通膨上升】3 則  🟢高信心
-  ▸ India’s retail inflation jumps to 6.17% in November, undersh
-    https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html
-  ▸ 印度要買更多糖？免稅進口鬆綁 國際原糖期貨盤中急漲4.8%
-    https://tw.stock.yahoo.com/news/%E5%8D%B0%E5%BA%A6%E8%A6%81%E8%B2%B7%E6%9B%B4%E5%A4%9A%E7%B3%96-%E5%85%8D%E7%A8%85%E9%80%B2%E5%8F%A3%E9%AC%86%E7%B6%81-%E5%9C%8B%E9%9A%9B%E5%8E%9F%E7%B3%96%E6%9C%9F%E8%B2%A8%E7%9B%A4%E4%B8%AD%E6%80%A5%E6%BC%B24-8-134004276.html
-  ▸ 買氣回溫？全台Q3房貸件數重返4萬大關！天龍國平均房貸首破2千萬
-    https://tw.stock.yahoo.com/news/%E8%B2%B7%E6%B0%A3%E5%9B%9E%E6%BA%AB-%E5%85%A8%E5%8F%B0q3%E6%88%BF%E8%B2%B8%E4%BB%B6%E6%95%B8%E9%87%8D%E8%BF%944%E8%90%AC%E5%A4%A7%E9%97%9C-%E5%A4%A9%E9%BE%8D%E5%9C%8B%E5%B9%B3%E5%9D%87%E6%88%BF%E8%B2%B8%E9%A6%96%E7%A0%B42%E5%8D%83%E8%90%AC-133917662.html
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ ASML, a company crucial to Nvidia's AI chips, is caught in a
+    https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
 
 【升息】1 則  🟡單篇
-  ▸ Morgan Stanley strategist says peak hawkishness is serving u
-    https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories
-
-【政策補助】1 則  🟡單篇
-  ▸ 中國2027年經濟政策　中財辦：財政支出只增不減
-    https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B2027%E5%B9%B4%E7%B6%93%E6%BF%9F%E6%94%BF%E7%AD%96-%E4%B8%AD%E8%B2%A1%E8%BE%A6-%E8%B2%A1%E6%94%BF%E6%94%AF%E5%87%BA%E5%8F%AA%E5%A2%9E%E4%B8%8D%E6%B8%9B-135329623.html
-
-【美元貶值】1 則  🟡單篇
-  ▸ 紐西蘭央行按兵不動引質疑 紐元匯率創歷史新低
-    https://tw.stock.yahoo.com/news/%E7%B4%90%E8%A5%BF%E8%98%AD%E5%A4%AE%E8%A1%8C%E6%8C%89%E5%85%B5%E4%B8%8D%E5%8B%95%E5%BC%95%E8%B3%AA%E7%96%91-%E7%B4%90%E5%85%83%E5%8C%AF%E7%8E%87%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E4%BD%8E-134022815.html
+  ▸ 升息還沒完！Fed穆薩萊姆：一路到春季還要再升息幾次
+    https://tw.stock.yahoo.com/news/%E5%8D%87%E6%81%AF%E9%82%84%E6%B2%92%E5%AE%8C-fed%E7%A9%86%E8%96%A9%E8%90%8A%E5%A7%86-%E8%B7%AF%E5%88%B0%E6%98%A5%E5%AD%A3%E9%82%84%E8%A6%81%E5%86%8D%E5%8D%87%E6%81%AF%E5%B9%BE%E6%AC%A1-143330191.html
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +5.5  油電燃氣｜戰爭升溫、通膨上升
- 2. 8917.TW      +5.5  油電燃氣｜戰爭升溫、通膨上升
- 3. 2880.TW      +3.4  金融｜戰爭升溫、升息
- 4. 2881.TW      +3.4  金融｜戰爭升溫、升息
- 5. 2882.TW      +3.4  金融｜戰爭升溫、升息
- 6. 2884.TW      +3.4  金融｜戰爭升溫、升息
- 7. 2886.TW      +3.4  金融｜戰爭升溫、升息
- 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
- 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
-10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 1. 2880.TW      +3.4  金融｜戰爭升溫、升息
+ 2. 2881.TW      +3.4  金融｜戰爭升溫、升息
+ 3. 2882.TW      +3.4  金融｜戰爭升溫、升息
+ 4. 2884.TW      +3.4  金融｜戰爭升溫、升息
+ 5. 2886.TW      +3.4  金融｜戰爭升溫、升息
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2330.TW      -3.5  半導體｜AI熱潮、景氣轉弱
- 2. 2454.TW      -3.5  半導體｜AI熱潮、景氣轉弱
- 3. 2303.TW      -3.5  半導體｜AI熱潮、景氣轉弱
- 4. 2344.TW      -3.5  半導體｜AI熱潮、景氣轉弱
- 5. 3711.TW      -3.5  半導體｜AI熱潮、景氣轉弱
- 6. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
- 7. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
- 8. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
- 9. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
-10. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 1. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 2. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 3. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 4. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 5. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 6. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+ 7. 2515.TW      -2.1  建材營造｜升息
+ 8. 5534.TW      -2.1  建材營造｜升息
+ 9. 2504.TW      -2.1  建材營造｜升息
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
