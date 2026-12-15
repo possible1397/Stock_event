@@ -1,0 +1,80 @@
+📊 事件驅動選股日報 2026-12-15
+════════════════════════════════
+掃描 128 則新聞  |  偵測 6 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+【重點提要】
+* **AI 產業動能延續**：受惠於主要科技大廠與晶片供應商財報表現亮眼，加上 AI 應用代理技術的實際落地，重新點燃市場對半導體與伺服器供應鏈的多頭信心。
+* **通膨壓力持續緩解**：多國公布的最新躉售與消費者物價數據顯示通膨放緩，部分地區通膨率更創下波段新低，減輕物價上漲壓力。
+* **貨幣政策路徑分歧**：美國聯準會官員指出關稅政策可能推升通膨並暗示未來利率動向，而部分地區則因通膨降溫而影響升息預期，增添匯市與債市波動。
+* **總體經濟隱憂浮現**：部分物流與基礎建設相關企業股價觸及波段新低，加上貿易與關稅談的不確定性，反映市場對實體經濟與景氣動能的觀望態度。
+
+【具體總結】
+今日盤勢呈現多空交織格局。一方面，強勁的 AI 財報與晶片需求為科技類股注入強心針，支撐市場信心；另一方面，通膨降溫與各國央行貨幣政策的動態調整，搭配關稅議題及部分景氣轉弱的訊號，使資金在追求成長股的同時，對總體經濟走勢保持高度謹慎。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】30 則  🟢高信心
+  ▸ Broadcom’s stock is this analyst’s top chip pick as Anthropi
+    https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories
+  ▸ Anthropic's AI agents handle bulk of work at lab; outnumber 
+    https://seekingalpha.com/news/4682926-anthropics-ai-agents-handle-bulk-of-work-at-lab-outnumber-employees-by-8-to-1?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ 甲骨文財報亮麗 AI 鏈鬆口氣 有利重燃多頭信心 台積、廣達等打強心針
+    https://money.udn.com/money/story/5612/9942385
+
+【景氣轉弱】9 則  🟢高信心
+  ▸ Canadian yields mixed as traders digest U.S. PPI data, stock
+    https://www.investing.com/news/stock-market-news/canadian-yields-mixed-as-traders-digest-us-ppi-data-stock-market-weakness-5088096
+  ▸ Hub Group stock hits 52-week low at 19.56 USD
+    https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1956-usd-93CH-5088089
+  ▸ Core & Main stock hits 52-week low at 37.81 USD
+    https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3781-usd-93CH-5088088
+
+【通膨下降】4 則  🟢高信心
+  ▸ Argentina monthly inflation slows to 1.5% in November
+    https://www.investing.com/news/economy-news/argentina-monthly-inflation-slows-to-15-in-november-5088099
+  ▸ Argentina’s monthly inflation hits lowest since Milei took o
+    https://www.investing.com/news/economy-news/argentinas-monthly-inflation-hits-lowest-since-milei-took-office-5088100
+  ▸ Wholesale prices fell 0.1% in November, but core excluding f
+    https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html
+
+【關稅/貿易戰】2 則  🟢高信心
+  ▸ Fed’s Williams says tariffs hit U.S. inflation rate
+    https://www.investing.com/news/economy-news/feds-williams-says-tariffs-his-us-inflation-rate-5088098
+  ▸ Mexico leaves G20 without US trade deal as tariffs weigh on 
+    https://www.investing.com/news/stock-market-news/mexico-leaves-g20-without-us-trade-deal-as-tariffs-weigh-on-manufacturers-5087966
+
+【升息】2 則  🟢高信心
+  ▸ New York Fed President Williams points to more rate hikes, c
+    https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
+  ▸ Canada inflation cools to 2.4%, boosting odds of a rate hike
+    https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html
+
+【油價下降】1 則  🟡單篇
+  ▸ Gas prices fall to the lowest since early March but are stub
+    https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 2. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 3. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 4. 3017.TW      +3.0  AI伺服器｜AI熱潮
+ 5. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 6. 2880.TW      +2.0  金融｜升息
+ 7. 2881.TW      +2.0  金融｜升息
+ 8. 2882.TW      +2.0  金融｜升息
+ 9. 2884.TW      +2.0  金融｜升息
+10. 2886.TW      +2.0  金融｜升息
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 6505.TW      -3.1  油電燃氣｜通膨下降、油價下降
+ 2. 8917.TW      -3.1  油電燃氣｜通膨下降、油價下降
+ 3. 2515.TW      -3.0  建材營造｜升息
+ 4. 5534.TW      -3.0  建材營造｜升息
+ 5. 2504.TW      -3.0  建材營造｜升息
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
