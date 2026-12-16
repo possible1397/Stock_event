@@ -1,0 +1,91 @@
+📊 事件驅動選股日報 2026-12-16
+════════════════════════════════
+掃描 123 則新聞  |  偵測 9 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+**【重點提要】**
+* **AI與科技股波動**：AI相關話題持續延燒，但龍頭企業股價出現明顯修正，引發市場對高估值與族群資金輪動的關注。
+* **貨幣政策與升息預期**：多國央行官員釋出鷹派訊號，市場甚至預期聯準會未來重啟升息的時間點可能延後至2027年，增添總體經濟變數。
+* **能源價格走低**：油價與零售汽油價格滑落至數月低點，有助於緩解通膨壓力，為央行的政策空間提供喘息機會。
+* **政策補助與產業扶持**：國內聚焦中小微企業升級與AI政府智慧服務五年計畫，相關政策紅利與投資抵減有望支撐內需及科技應用族群。
+* **國際貿易壁壘**：中國車企憂心英國等地的潛在關稅衝擊，增添全球供應鏈與汽車產業的不確定性。
+
+**【具體總結】**
+今日市場多空交織，一方面科技股高檔修正與全球升息預期增溫干擾投資情緒；另一方面，油價回落減輕通膨壓力，搭配國內政策補助與AI應用推動，提供部分產業支撐。整體而言，資金正密切權衡總體經濟變數與政策走向，盤勢呈現觀望與族群輪動格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】19 則  🟢高信心
+  ▸ Kodiak AI has big plans after launching autonomous trucks in
+    https://seekingalpha.com/news/4683190-kodiak-ai-has-big-plans-after-launching-autonomous-trucks-in-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Nvidia’s stock has officially shed 50% in less than 50 tradi
+    https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories
+  ▸ Morning Bid: Nvidia halved
+    https://www.investing.com/news/commodities-news/morning-bid-nvidia-halved-5089600
+
+【升息】3 則  🟢高信心
+  ▸ Factbox-Wall St brokerages expect Fed to raise rates in 2027
+    https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590
+  ▸ New York Fed President Williams points to more rate hikes, c
+    https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
+  ▸ 英國11月CPI持平於3.6% 市場仍預計英國央行升息
+    https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8B11%E6%9C%88cpi%E6%8C%81%E5%B9%B3%E6%96%BC3-6-%E5%B8%82%E5%A0%B4%E4%BB%8D%E9%A0%90%E8%A8%88%E8%8B%B1%E5%9C%8B%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF-110003443.html
+
+【油價下降】2 則  🟢高信心
+  ▸ Gas prices fall to the lowest since early March but are stub
+    https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html
+  ▸ How falling oil prices can take pressure off the Fed and hel
+    https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html
+
+【政策補助】2 則  🟢高信心
+  ▸ 立院審「中小微升級條例」 投資抵減、加薪優惠送協商
+    https://tw.stock.yahoo.com/news/%E7%AB%8B%E9%99%A2%E5%AF%A9-%E4%B8%AD%E5%B0%8F%E5%BE%AE%E5%8D%87%E7%B4%9A%E6%A2%9D%E4%BE%8B-%E6%8A%95%E8%B3%87%E6%8A%B5%E6%B8%9B-%E5%8A%A0%E8%96%AA%E5%84%AA%E6%83%A0%E9%80%81%E5%8D%94%E5%95%86-110309740.html
+  ▸ 數發部攜手16部會讓AI賦能政府智慧服務 五年計畫經費121億元
+    https://tw.stock.yahoo.com/news/%E6%95%B8%E7%99%BC%E9%83%A8%E6%94%9C%E6%89%8B16%E9%83%A8%E6%9C%83%E8%AE%93ai%E8%B3%A6%E8%83%BD%E6%94%BF%E5%BA%9C%E6%99%BA%E6%85%A7%E6%9C%8D%E5%8B%99-%E4%BA%94%E5%B9%B4%E8%A8%88%E7%95%AB%E7%B6%93%E8%B2%BB121%E5%84%84%E5%85%83-110204852.html
+
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ BYD warns of potential impact from higher UK tariffs on Chin
+    https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【景氣轉弱】1 則  🟡單篇
+  ▸ The economy isn't doing Main Street many favors
+    https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html
+
+【通膨上升】1 則  🟡單篇
+  ▸ Factbox-Wall St brokerages expect Fed to raise rates in 2027
+    https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590
+
+【美元升值】1 則  🟡單篇
+  ▸ Australian central bank sells almost half its gold reserves 
+    https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html
+
+【戰爭升溫】1 則  🟡單篇
+  ▸ ‘Putin wants to make a deal,’ Trump says, but Zelenskyy like
+    https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2880.TW      +3.4  金融｜升息、戰爭升溫
+ 2. 2881.TW      +3.4  金融｜升息、戰爭升溫
+ 3. 2882.TW      +3.4  金融｜升息、戰爭升溫
+ 4. 2884.TW      +3.4  金融｜升息、戰爭升溫
+ 5. 2886.TW      +3.4  金融｜升息、戰爭升溫
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2515.TW      -3.0  建材營造｜升息
+ 2. 5534.TW      -3.0  建材營造｜升息
+ 3. 2504.TW      -3.0  建材營造｜升息
+ 4. 2901.TW      -2.1  休閒娛樂｜戰爭升溫
+ 5. 9941.TW      -2.1  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
