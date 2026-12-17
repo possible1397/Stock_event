@@ -1,0 +1,96 @@
+📊 事件驅動選股日報 2026-12-17
+════════════════════════════════
+掃描 127 則新聞  |  偵測 9 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】
+* **AI 產業分化加劇**：市場對 AI 效益與競爭格局的擔憂浮現，資金在不同科技巨頭與半導體供應鏈間的配置更趨謹慎。
+* **記憶體需求強勁**：受惠於大廠財報預期亮眼及與消費電子巨頭深化合作，記憶體與半導體製造供應鏈備受市場關注。
+* **總體經濟與就業疑慮**：美國就業數據微幅下滑、房市與勞動市場長期展望趨於保守，引發市場對未來景氣轉弱的討論。
+* **貨幣政策動向**：全球主要央行面臨升息壓力，同時部分地區通膨預期回落，增添總體經濟走勢的複雜性。
+
+【具體總結】
+今日市場焦點集中於 AI 產業評價分歧與記憶體族群的強勁基本面。然而，伴隨就業市場與房市釋出景氣放緩訊號，加上全球升息環境持續，投資人對總體經濟前景轉趨審慎，資金在成長型科技股與防禦性資產間的配置顯得格外拉鋸。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】18 則  🟢高信心
+  ▸ Michael Burry buys long-dated Nvidia calls to hedge against 
+    https://seekingalpha.com/news/4683643-michael-burry-buys-long-dated-nvidia-calls-to-hedge-against-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Musk calls report of SpaceX-Broadcom AI chip 'not true'
+    https://seekingalpha.com/news/4683648-musk-calls-report-of-spacex-broadcom-ai-chip-not-true?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Salesforce’s stock could trail its rivals as AI worries turn
+    https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories
+
+【記憶體漲價】3 則  🟢高信心
+  ▸ Micron’s earnings report is expected to show major growth — 
+    https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories
+  ▸ 美光與 Apple 擴大合作夥伴關係 攜手推動美國製造記憶體
+    https://money.udn.com/money/story/5612/9945726
+  ▸ 美光攜手蘋果，共同開發5G行動數據機記憶體解決方案
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E6%94%9C%E6%89%8B%E8%98%8B%E6%9E%9C-%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BC5g%E8%A1%8C%E5%8B%95%E6%95%B8%E6%93%9A%E6%A9%9F%E8%A8%98%E6%86%B6%E9%AB%94%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88-052517521.html
+
+【景氣轉弱】3 則  🟢高信心
+  ▸ For the first time since 1941, the S&P 500 is on pace to boo
+    https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories
+  ▸ Homebuilders warn frozen housing market could impact 2027 ec
+    https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html
+  ▸ 美國 11 月就業減少 6 千人 晨星估勞動市場 2028 年恐陷入負成長
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B-11-%E6%9C%88%E5%B0%B1%E6%A5%AD%E6%B8%9B%E5%B0%91-6-%E5%8D%83%E4%BA%BA-050818693.html
+
+【升息】2 則  🟢高信心
+  ▸ Europe’s major central banks poised to follow the Fed with y
+    https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html
+  ▸ Amid rising interest rates, here are 3 reasons I use the Wea
+    https://www.cnbc.com/select/why-i-love-my-wealthfront-cash-account/
+
+【通膨下降】1 則  🟡單篇
+  ▸ Australia’s consumer inflation expectations eased to 4.8% in
+    https://seekingalpha.com/news/4683637-australia-s-consumer-inflation-expectations-eased-to-4_8-percent-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【美元升值】1 則  🟡單篇
+  ▸ Dollar steady near 21-month peak ahead of ECB, BoE decisions
+    https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-as-focus-turns-to-ecb-boe-meetings-5091456
+
+【關稅/貿易戰】1 則  🟡單篇
+  ▸ Senate passes bill banning Chinese automakers in U.S. throug
+    https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html
+
+【戰爭升溫】1 則  🟡單篇
+  ▸ Israeli strike kills at least four Nepalese peacekeepers at 
+    https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html
+
+【政策補助】1 則  🟡單篇
+  ▸ 台積電砸 226 億美元前進德州 獲逾 2.6 億補助建新晶圓廠
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%A0%B8-226-%E5%84%84%E7%BE%8E%E5%85%83%E5%89%8D%E9%80%B2%E5%BE%B7%E5%B7%9E-%E7%8D%B2%E9%80%BE-2-060618115.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2880.TW      +3.4  金融｜升息、戰爭升溫
+ 2. 2881.TW      +3.4  金融｜升息、戰爭升溫
+ 3. 2882.TW      +3.4  金融｜升息、戰爭升溫
+ 4. 2884.TW      +3.4  金融｜升息、戰爭升溫
+ 5. 2886.TW      +3.4  金融｜升息、戰爭升溫
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2515.TW      -3.0  建材營造｜升息
+ 2. 5534.TW      -3.0  建材營造｜升息
+ 3. 2504.TW      -3.0  建材營造｜升息
+ 4. 2603.TW      -2.1  交通運輸及航運｜戰爭升溫
+ 5. 2609.TW      -2.1  交通運輸及航運｜戰爭升溫
+ 6. 2615.TW      -2.1  交通運輸及航運｜戰爭升溫
+ 7. 2618.TW      -2.1  交通運輸及航運｜戰爭升溫
+ 8. 2901.TW      -2.1  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -2.1  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
