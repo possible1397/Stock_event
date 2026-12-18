@@ -1,0 +1,99 @@
+📊 事件驅動選股日報 2026-12-18
+════════════════════════════════
+掃描 124 則新聞  |  偵測 9 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【重點提要】**
+* **AI 晶片與技術浪潮：** 輝達（Nvidia）股價與選擇權市場交投熱絡，反映市場對人工智慧基礎設施的持續需求，同時 AI 應用對職場與通膨潛在結構的影響也備受關注。
+* **日本央行進一步升息：** 日本宣佈升息 25 個基點至 1.5%，創下 31 年來新高，反映核心通膨壓力促使貨幣政策持續正常化。
+* **記憶體產業財報分化：** 美光（Micron）最新財報營收與獲利表現強勁，但市場對未來爆發式成長預期的轉變，引發股價波動與對記憶體市況的重新評估。
+* **地緣政治與貿易壁壘：** 美國國會通過法案禁止中國車輛進入美國市場，新加坡則關注美國關稅減免條件，顯示全球供應鏈與貿易政策持續緊縮。
+
+**【具體總結】**
+今日盤勢焦點集中於科技股 AI 題材的熱度延續與記憶體財報的多空拉鋸，搭配日本央行意外升息至 31 年新高帶動的全球央行政策轉向觀察。整體而言，在通膨壓力、貿易保護主義升溫及亞洲貨幣政策緊縮的交織下，市場資金在科技創新與總體經濟風險間尋求平衡，波動風險仍需持續留意。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】23 則  🟢高信心
+  ▸ Nvidia’s stock books its biggest gain since the day of Jense
+    https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+  ▸ How managers can coach their teams as AI changes the job
+    https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html
+  ▸ Nvidia options did something interesting during Lutnick's te
+    https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html
+
+【升息】4 則  🟢高信心
+  ▸ Bank of Japan raises key rate 25bps to 1.5%, highest since 1
+    https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Japan raises rates to fresh 31-year high as core inflation s
+    https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
+  ▸ China seen holding lending rates for 19th month as Fed tight
+    https://www.investing.com/news/economy-news/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms-5094246
+
+【記憶體漲價】3 則  🟢高信心
+  ▸ Micron’s days of blowout earnings forecasts may be in the pa
+    https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories
+  ▸ Micron beats on earnings as revenue more than quadruples. St
+    https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+  ▸ Micron's beat-and-raise wasn't enough. What's hitting the st
+    https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html
+
+【通膨上升】2 則  🟢高信心
+  ▸ Japan raises rates to fresh 31-year high as core inflation s
+    https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
+  ▸ Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflat
+    https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
+
+【關稅/貿易戰】2 則  🟢高信心
+  ▸ Congress passes bill banning Chinese vehicles in U.S., sends
+    https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html
+  ▸ 黃循財：美國有望減免對新加坡額外關稅，惟須滿足特定條件
+    https://tw.stock.yahoo.com/news/%E9%BB%83%E5%BE%AA%E8%B2%A1-%E7%BE%8E%E5%9C%8B%E6%9C%89%E6%9C%9B%E6%B8%9B%E5%85%8D%E5%B0%8D%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%A1%8D%E5%A4%96%E9%97%9C%E7%A8%85-%E6%83%9F%E9%A0%88%E6%BB%BF%E8%B6%B3%E7%89%B9%E5%AE%9A%E6%A2%9D%E4%BB%B6-045332208.html
+
+【景氣轉弱】2 則  🟢高信心
+  ▸ Nike misses earnings and revenue estimates as sales drop in 
+    https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html
+  ▸ 緯創董座林憲銘看新雲端業 市場發展太快衝擊資金鏈
+    https://money.udn.com/money/story/5612/9947285
+
+【油價下降】1 則  🟡單篇
+  ▸ Goldman Sachs names three airline stocks to buy for 2027 as 
+    https://www.investing.com/news/stock-market-news/goldman-sachs-names-three-airline-stocks-to-buy-for-2027-as-fuel-costs-ease-5094260
+
+【政策補助】1 則  🟡單篇
+  ▸ 過年前有望普發1萬 藍黨團今提案先行動支
+    https://tw.stock.yahoo.com/news/%E9%81%8E%E5%B9%B4%E5%89%8D%E6%9C%89%E6%9C%9B%E6%99%AE%E7%99%BC1%E8%90%AC-%E8%97%8D%E9%BB%A8%E5%9C%98%E4%BB%8A%E6%8F%90%E6%A1%88%E5%85%88%E8%A1%8C%E5%8B%95%E6%94%AF-050934246.html
+
+【美元貶值】1 則  🟡單篇
+  ▸ 新台幣開盤升4分　為33.08元
+    https://money.udn.com/money/story/5612/9947686
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 2. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 3. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 4. 3017.TW      +3.0  AI伺服器｜AI熱潮
+ 5. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 6. 2002.TW      +2.9  鋼鐵｜通膨上升、美元貶值
+ 7. 2006.TW      +2.9  鋼鐵｜通膨上升、美元貶值
+ 8. 2007.TW      +2.9  鋼鐵｜通膨上升、美元貶值
+ 9. 2408.TW      +2.5  記憶體｜記憶體漲價
+10. 3260.TW      +2.5  記憶體｜記憶體漲價
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2330.TW      -4.4  半導體｜AI熱潮、升息
+ 2. 2454.TW      -4.4  半導體｜AI熱潮、升息
+ 3. 2303.TW      -4.4  半導體｜AI熱潮、升息
+ 4. 3711.TW      -4.4  半導體｜AI熱潮、升息
+ 5. 2317.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 6. 2327.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 7. 3037.TW      -4.2  電子零組件｜記憶體漲價、通膨上升
+ 8. 2515.TW      -3.0  建材營造｜升息
+ 9. 5534.TW      -3.0  建材營造｜升息
+10. 2504.TW      -3.0  建材營造｜升息
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
