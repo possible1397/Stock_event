@@ -1,0 +1,76 @@
+📊 事件驅動選股日報 2026-12-21
+════════════════════════════════
+掃描 114 則新聞  |  偵測 5 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】
+* **AI 發展與安全疑慮**：AI 代理（Agents）自主性引發的安全與失控疑慮升溫，同時科技大廠面臨 AI 安全人才持續流失的問題。
+* **地緣政治風險加劇**：中東與俄烏衝突持續延燒，美國坦言伊朗局勢短期難解，牽動國際油價與區域穩定。
+* **記憶體迎超級週期**：受惠於產業結構轉變與需求強勁，DRAM 明年預估漲幅顯著，市場看好記憶體上升週期有望延續至 2030 年。
+* **總體經濟與通膨觀望**：亞股雖隨勢上揚，但市場對於通膨隱憂及重量級科技股動向仍保持高度戒備。
+
+【具體總結】
+今日市場多空交織，地緣政治升溫推升油價與通膨疑慮，使資金在風險資產前保持審慎；然而，記憶體產業受惠於超級週期展望而表現強勁。整體盤勢在 AI 技術治理隱憂與總經變數下，投資人正密切評估其對產業供應鏈與實質獲利的中長期影響。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】24 則  🟢高信心
+  ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
+    https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+  ▸ OpenAI agents go rogue in bizarre incident that raises the q
+    https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories
+  ▸ Google loses second AI safety engineer this month as Neel Na
+    https://seekingalpha.com/news/4684883-google-loses-second-ai-safety-engineer-this-month-as-neel-nanda-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【戰爭升溫】5 則  🟢高信心
+  ▸ Rubio confirms U.S. is not close to resolving Iran war as at
+    https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html
+  ▸ New Ukrainian strikes fully halt transport across Crimean Br
+    https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html
+  ▸ Netanyahu calls for toppling of Eisenkot's government, as Te
+    https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html
+
+【記憶體漲價】2 則  🟢高信心
+  ▸ How Micron morphed into one of America’s biggest moneymakers
+    https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories
+  ▸ DRAM明年料漲逾40%！Omdia：記憶體超級週期有望延續至2030年
+    https://tw.stock.yahoo.com/news/dram%E6%98%8E%E5%B9%B4%E6%96%99%E6%BC%B2%E9%80%BE40-omdia-%E8%A8%98%E6%86%B6%E9%AB%94%E8%B6%85%E7%B4%9A%E9%80%B1%E6%9C%9F%E6%9C%89%E6%9C%9B%E5%BB%B6%E7%BA%8C%E8%87%B32030%E5%B9%B4-043007713.html
+
+【通膨上升】1 則  🟡單篇
+  ▸ Shares climb in Asia, traders wary on Nvidia, inflation
+    https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374
+
+【油價上升】1 則  🟡單篇
+  ▸ Rubio confirms U.S. is not close to resolving Iran war as at
+    https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +6.9  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +6.9  油電燃氣｜戰爭升溫、通膨上升
+ 3. 2344.TW      +5.5  半導體/記憶體｜AI熱潮、記憶體漲價
+ 4. 2330.TW      +3.0  半導體｜AI熱潮
+ 5. 2454.TW      +3.0  半導體｜AI熱潮
+ 6. 2303.TW      +3.0  半導體｜AI熱潮
+ 7. 3711.TW      +3.0  半導體｜AI熱潮
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2603.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 2. 2609.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 3. 2615.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 4. 2618.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 5. 2317.TW      -3.5  電子零組件｜記憶體漲價、通膨上升
+ 6. 2327.TW      -3.5  電子零組件｜記憶體漲價、通膨上升
+ 7. 3037.TW      -3.5  電子零組件｜記憶體漲價、通膨上升
+ 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
