@@ -1,0 +1,101 @@
+📊 事件驅動選股日報 2026-12-23
+════════════════════════════════
+掃描 122 則新聞  |  偵測 8 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】
+* **AI 監管與晶片法案**：美國通過嚴格 AI 晶片法案，引發輝達（Nvidia）等半導體股走跌，並牽動美中科技爭端與供應鏈布局。
+* **台股重挫失守大關**：受國際科技股波動與總經觀望氣氛影響，台股權值股走弱，盤中大跌近 1,400 點，失守 38,000 點關卡，資金短暫避險至生技、資安等防禦型族群。
+* **地緣政治與貿易風險**：國際戰局持續牽動市場神經，美中科技對立亦波及農產品期貨價格。
+* **通膨與利率動向**：市場聚焦美國聯準會偏好的通膨數據與美元走勢，全球央行政策走向仍為資金主要變數。
+
+【具體總結】
+今日全球市場受美國通過嚴格 AI 晶片法案及地緣政治風險升溫影響，科技股走勢承壓；連帶使台股權值股全面倒地，大跌近 1,400 點。整體而言，市場在通膨隱憂與美中科技博弈下，避險情緒濃厚，資金正加速重新評估高估值科技股的潛在風險。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】26 則  🟢高信心
+  ▸ Nvidia and other chip stocks slide after the Match Act passe
+    https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
+  ▸ What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now
+    https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories
+  ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
+    https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+
+【景氣轉弱】5 則  🟢高信心
+  ▸ 【台北股市】跌1396.36點
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E8%B7%8C1396-36%E9%BB%9E-055946573.html
+  ▸ 今日台股》權值股倒一片！台股終場下跌1396點　「生技、資安股」一片紅通通
+    https://tw.news.yahoo.com/%E4%BB%8A%E6%97%A5%E5%8F%B0%E8%82%A1-%E6%AC%8A%E5%80%BC%E8%82%A1%E5%80%92-%E7%89%87-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E4%B8%8B%E8%B7%8C1396%E9%BB%9E-%E7%94%9F%E6%8A%80-055024402.html
+  ▸ 台股大跳水！終場崩跌1396點　失守3萬8大關
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E7%B5%82%E5%A0%B4%E5%B4%A9%E8%B7%8C1396%E9%BB%9E-%E5%A4%B1%E5%AE%883%E8%90%AC8%E5%A4%A7%E9%97%9C-054728729.html
+
+【戰爭升溫】4 則  🟢高信心
+  ▸ Trump says 'no immediate plan' for new military action again
+    https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html
+  ▸ Inside the Nordics’ ‘total defense’ model, as the rest of th
+    https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html
+  ▸ Senate Democrat calls Hegseth to testify before Congress on 
+    https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html
+
+【通膨上升】3 則  🟢高信心
+  ▸ Singapore CPI rises 2.3% in November on cars and airfares
+    https://www.investing.com/news/economic-indicators/singapore-cpi-rises-23-in-november-on-cars-and-airfares-93CH-5101959
+  ▸ Dollar holds just shy of 21-month high as traders eye inflat
+    https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801
+  ▸ Stock futures fall as release of Fed’s preferred inflation g
+    https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html
+
+【關稅/貿易戰】3 則  🟢高信心
+  ▸ 美國加大晶片管制　創意：受影響營收估最多3%
+    https://money.udn.com/money/story/5612/9957678
+  ▸ 美國會通過最嚴 AI 晶片法案 施振榮：對台影響不大、恐促陸突破限制
+    https://money.udn.com/money/story/5612/9957673
+  ▸ 美中科技爭端波及農產 芝加哥大豆期貨週二跌逾 2%
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E7%88%AD%E7%AB%AF%E6%B3%A2%E5%8F%8A%E8%BE%B2%E7%94%A2-%E8%8A%9D%E5%8A%A0%E5%93%A5%E5%A4%A7%E8%B1%86%E6%9C%9F%E8%B2%A8%E9%80%B1%E4%BA%8C%E8%B7%8C%E9%80%BE-2-054605874.html
+
+【美元升值】2 則  🟢高信心
+  ▸ Gold prices mixed as stronger dollar, Fed rate outlook weigh
+    https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887
+  ▸ Dollar holds just shy of 21-month high as traders eye inflat
+    https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801
+
+【升息】1 則  🟡單篇
+  ▸ BOJ minutes back gradual rate hikes, faster ETF sales starti
+    https://seekingalpha.com/news/4685989-boj-minutes-back-gradual-rate-hikes-faster-etf-sales-starting-january-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【記憶體漲價】1 則  🟡單篇
+  ▸ 6690億美元！韓2027半導體出口預計成長30%　記憶體漲速放緩還能撐起榮景？
+    https://tw.stock.yahoo.com/news/6690%E5%84%84%E7%BE%8E%E5%85%83-%E9%9F%932027%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%87%BA%E5%8F%A3%E9%A0%90%E8%A8%88%E6%88%90%E9%95%B730-%E8%A8%98%E6%86%B6%E9%AB%94%E6%BC%B2%E9%80%9F%E6%94%BE%E7%B7%A9%E9%82%84%E8%83%BD%E6%92%90%E8%B5%B7%E6%A6%AE%E6%99%AF-053600427.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +5.5  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +5.5  油電燃氣｜戰爭升溫、通膨上升
+ 3. 2880.TW      +3.4  金融｜戰爭升溫、升息
+ 4. 2881.TW      +3.4  金融｜戰爭升溫、升息
+ 5. 2882.TW      +3.4  金融｜戰爭升溫、升息
+ 6. 2884.TW      +3.4  金融｜戰爭升溫、升息
+ 7. 2886.TW      +3.4  金融｜戰爭升溫、升息
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2317.TW      -3.7  電子零組件｜景氣轉弱、通膨上升
+ 2. 2327.TW      -3.7  電子零組件｜景氣轉弱、通膨上升
+ 3. 3037.TW      -3.7  電子零組件｜景氣轉弱、通膨上升
+ 4. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 5. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 6. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 7. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫
+ 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+10. 2515.TW      -2.1  建材營造｜升息
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
