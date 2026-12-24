@@ -1,0 +1,102 @@
+📊 事件驅動選股日報 2026-12-24
+════════════════════════════════
+掃描 124 則新聞  |  偵測 10 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【重點提要】**
+* **AI 發展與監管關注**：業界高層對 AI 智慧超越人類與自主代理（agent）潛在風險發出警示，同時相關企業估值與市場熱度持續受到法人高度關注。
+* **美中貿易暫時緩解**：美中貿易休兵期延長六個月，激勵亞洲股市與科技股反彈，舒緩市場對於地緣政治與貿易摩擦的短期擔憂。
+* **貨幣政策與利率走向**：日本央行關注 AI 等因素對升息節奏的影響，公債標售平穩；加密貨幣與總體經濟則持續評估未來利率循環的長期考驗。
+* **原物料與終端需求修正**：國際油價持續走跌，反映市場對中東風險與實體經濟需求的權衡，部分傳統產業與石化供應鏈對後市看法轉趨審慎。
+* **房市與總體景氣訊號**：美國 11 月新屋銷售創四年多來新低，台灣智庫也指出明年景氣將面臨多重轉折點，突顯實體經濟動能放緩的風險。
+
+**【具體總結】**
+今日盤勢受美中貿易休兵延長與科技股反彈激勵，帶動亞洲市場情緒回穩；然而，美國房市數據走弱與國際油價下跌，凸顯實體經濟與終端需求仍存隱憂。整體資金在 AI 長期成長題材與總體景氣轉弱的疑慮間拉鋸，投資人持續密切關注全球央行貨幣政策動向及貿易局勢的後續變化。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】24 則  🟢高信心
+  ▸ AI is getting smarter than people, Sam Altman warns — as he 
+    https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
+  ▸ Anthropic’s stock jumps 10% as analysts chart a path to more
+    https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories
+  ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
+    https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+
+【關稅/貿易戰】6 則  🟢高信心
+  ▸ U.S. and China extend trade truce by six months as tensions 
+    https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
+  ▸ Asian markets climb on tech rebound, six-month U.S.-China tr
+    https://seekingalpha.com/news/4686518-asian-markets-climb-on-tech-rebound-six-month-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Asia stocks gain as U.S.-China trade truce extension lifts s
+    https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642
+
+【升息】3 則  🟢高信心
+  ▸ Bank of Japan highlights AI as key factor affecting rate-hik
+    https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653
+  ▸ Bitcoin's four-year cycle faces a major test in 2027 as rate
+    https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
+  ▸ 日本2年期公債標售平穩過關 投資人關注央行後續升息節奏
+    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC2%E5%B9%B4%E6%9C%9F%E5%85%AC%E5%82%B5%E6%A8%99%E5%94%AE%E5%B9%B3%E7%A9%A9%E9%81%8E%E9%97%9C-%E6%8A%95%E8%B3%87%E4%BA%BA%E9%97%9C%E6%B3%A8%E5%A4%AE%E8%A1%8C%E5%BE%8C%E7%BA%8C%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F-054002780.html
+
+【油價下降】2 則  🟢高信心
+  ▸ Oil extends losses as traders weigh Middle East risks agains
+    https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605
+  ▸ 油價下跌、客戶需求轉趨觀望 和益審慎看明年營運
+    https://money.udn.com/money/story/5612/9960098
+
+【景氣轉弱】2 則  🟢高信心
+  ▸ U.S. new home sales drop to more than four-year low in Novem
+    https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
+  ▸ 台經院孫明德：明年景氣要關注三個轉折點的衝擊
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2%E5%AD%AB%E6%98%8E%E5%BE%B7-%E6%98%8E%E5%B9%B4%E6%99%AF%E6%B0%A3%E8%A6%81%E9%97%9C%E6%B3%A8%E4%B8%89%E5%80%8B%E8%BD%89%E6%8A%98%E9%BB%9E%E7%9A%84%E8%A1%9D%E6%93%8A-052550156.html
+
+【記憶體漲價】1 則  🟡單篇
+  ▸ SK hynix commits $10B to AI and semiconductor investments in
+    https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+
+【戰爭升溫】1 則  🟡單篇
+  ▸ SpaceX says it found ‘extensive’ unauthorized drone use by U
+    https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
+
+【政策補助】1 則  🟡單篇
+  ▸ States launch home energy rebates after hiatus — some consum
+    https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
+
+【通膨上升】1 則  🟡單篇
+  ▸ Core inflation accelerated to a three-year high, Fed’s prefe
+    https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+
+【美元升值】1 則  🟡單篇
+  ▸ 新台幣午盤貶1.5分　暫收33.111元
+    https://money.udn.com/money/story/5612/9959937
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2880.TW      +3.4  金融｜升息、戰爭升溫
+ 2. 2881.TW      +3.4  金融｜升息、戰爭升溫
+ 3. 2882.TW      +3.4  金融｜升息、戰爭升溫
+ 4. 2884.TW      +3.4  金融｜升息、戰爭升溫
+ 5. 2886.TW      +3.4  金融｜升息、戰爭升溫
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2515.TW      -3.0  建材營造｜升息
+ 2. 5534.TW      -3.0  建材營造｜升息
+ 3. 2504.TW      -3.0  建材營造｜升息
+ 4. 2317.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
+ 5. 2327.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
+ 6. 3037.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
+ 7. 2901.TW      -2.1  休閒娛樂｜戰爭升溫
+ 8. 9941.TW      -2.1  休閒娛樂｜戰爭升溫
+ 9. 2330.TW      -2.1  半導體｜AI熱潮、關稅/貿易戰
+10. 2454.TW      -2.1  半導體｜AI熱潮、關稅/貿易戰
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
