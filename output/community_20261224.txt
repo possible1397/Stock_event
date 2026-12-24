@@ -1,33 +1,36 @@
 📰 財經熱點日報 2026-12-24
 ════════════════════════════════
-共掃描 124 則新聞
+共掃描 119 則新聞
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
-**【重點提要】**
-* **AI 發展與監管關注**：業界高層對 AI 智慧超越人類與自主代理（agent）潛在風險發出警示，同時相關企業估值與市場熱度持續受到法人高度關注。
-* **美中貿易暫時緩解**：美中貿易休兵期延長六個月，激勵亞洲股市與科技股反彈，舒緩市場對於地緣政治與貿易摩擦的短期擔憂。
-* **貨幣政策與利率走向**：日本央行關注 AI 等因素對升息節奏的影響，公債標售平穩；加密貨幣與總體經濟則持續評估未來利率循環的長期考驗。
-* **原物料與終端需求修正**：國際油價持續走跌，反映市場對中東風險與實體經濟需求的權衡，部分傳統產業與石化供應鏈對後市看法轉趨審慎。
-* **房市與總體景氣訊號**：美國 11 月新屋銷售創四年多來新低，台灣智庫也指出明年景氣將面臨多重轉折點，突顯實體經濟動能放緩的風險。
+**【今日盤勢與焦點速報】**
 
-**【具體總結】**
-今日盤勢受美中貿易休兵延長與科技股反彈激勵，帶動亞洲市場情緒回穩；然而，美國房市數據走弱與國際油價下跌，凸顯實體經濟與終端需求仍存隱憂。整體資金在 AI 長期成長題材與總體景氣轉弱的疑慮間拉鋸，投資人持續密切關注全球央行貨幣政策動向及貿易局勢的後續變化。
+【重點提要】
+* **AI 發展與監管隱憂**：OpenAI 執行長示警 AI 智慧超越人類及自主代理潛在風險，同時 Anthropic 獲得市場高度關注，相關供應鏈與題材持續牽動科技股神經。
+* **美中貿易協議延長**：美中雙方同意將貿易休兵期延長六個月，但中國指控美方濫用出口管制，引發亞洲稀土等相關族群股價拉回。
+* **通膨與升息預期升溫**：美國核心 PCE 數據走高推升聯準會升息預期，國內亦面臨央行預防性升息壓力，高槓桿投資族群面臨資產調節。
+* **記憶體市況分歧與板塊變動**：整體 DRAM 長期供需面臨轉向疑慮，但 HBM 市占競爭激烈，封測廠看好委外需求並積極爭取調漲報價。
+* **全球景氣指標趨緩**：美國 11 月新屋銷售創四年多來新低，中國則持續面臨高失業與經濟轉弱壓力，增添全球總體經濟不確定性。
+
+【具體總結】
+今日盤勢受美中貿易短暫休兵、通膨數據升溫及升息預期夾擊，加上歐美房市與總經數據顯示景氣放緩，市場觀望氣氛濃厚。科技板塊雖持續聚焦 AI 發展與記憶體封測需求，但在總體經濟隱憂與利率政策變數下，資金動向更趨審慎，盤勢呈現高檔震盪整理格局。
 
 🔥 熱門話題（依新聞則數）
 ────────────────────────────────
- 1. 🟢 AI熱潮  ██████████ 24則
- 2. 🟢 關稅/貿易戰  ██████ 6則
- 3. 🟢 升息  ███ 3則
- 4. 🟢 油價下降  ██ 2則
+ 1. 🟢 AI熱潮  ██████████ 22則
+ 2. 🟢 關稅/貿易戰  ██████████ 11則
+ 3. 🟢 升息  ████ 4則
+ 4. 🟢 記憶體漲價  ███ 3則
  5. 🟢 景氣轉弱  ██ 2則
- 6. 🟡 記憶體漲價  █ 1則
- 7. 🟡 戰爭升溫  █ 1則
- 8. 🟡 政策補助  █ 1則
+ 6. 🟢 通膨上升  ██ 2則
+ 7. 🟢 政策補助  ██ 2則
+ 8. 🟡 油價下降  █ 1則
 
 📋 精選新聞（附連結）
 ────────────────────────────────
 【AI熱潮】
+  📌 相關股票：Nvidia(NVDA)
   ▸ AI is getting smarter than people, Sam Altman warns — as he 
     https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
   ▸ Anthropic’s stock jumps 10% as analysts chart a path to more
@@ -36,77 +39,85 @@
     https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
 
 【關稅/貿易戰】
+  📌 相關股票：統一(1216.TW)
   ▸ U.S. and China extend trade truce by six months as tensions 
     https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
-  ▸ Asian markets climb on tech rebound, six-month U.S.-China tr
-    https://seekingalpha.com/news/4686518-asian-markets-climb-on-tech-rebound-six-month-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-  ▸ Asia stocks gain as U.S.-China trade truce extension lifts s
-    https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642
+  ▸ China accuses U.S. of abusing trade remedies and export cont
+    https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Asia rare earth stocks fall as U.S.-China trade truce extens
+    https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679
 
 【升息】
-  ▸ Bank of Japan highlights AI as key factor affecting rate-hik
-    https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653
-  ▸ Bitcoin's four-year cycle faces a major test in 2027 as rate
-    https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
-  ▸ 日本2年期公債標售平穩過關 投資人關注央行後續升息節奏
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC2%E5%B9%B4%E6%9C%9F%E5%85%AC%E5%82%B5%E6%A8%99%E5%94%AE%E5%B9%B3%E7%A9%A9%E9%81%8E%E9%97%9C-%E6%8A%95%E8%B3%87%E4%BA%BA%E9%97%9C%E6%B3%A8%E5%A4%AE%E8%A1%8C%E5%BE%8C%E7%BA%8C%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F-054002780.html
-
-【油價下降】
-  ▸ Oil extends losses as traders weigh Middle East risks agains
-    https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605
-  ▸ 油價下跌、客戶需求轉趨觀望 和益審慎看明年營運
-    https://money.udn.com/money/story/5612/9960098
-
-【景氣轉弱】
-  ▸ U.S. new home sales drop to more than four-year low in Novem
-    https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
-  ▸ 台經院孫明德：明年景氣要關注三個轉折點的衝擊
-    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2%E5%AD%AB%E6%98%8E%E5%BE%B7-%E6%98%8E%E5%B9%B4%E6%99%AF%E6%B0%A3%E8%A6%81%E9%97%9C%E6%B3%A8%E4%B8%89%E5%80%8B%E8%BD%89%E6%8A%98%E9%BB%9E%E7%9A%84%E8%A1%9D%E6%93%8A-052550156.html
+  ▸ 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
+  ▸ 台經院：央行預防性升息 高槓桿投資族在股、房市消風中
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2-%E5%A4%AE%E8%A1%8C%E9%A0%90%E9%98%B2%E6%80%A7%E5%8D%87%E6%81%AF-%E9%AB%98%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E6%97%8F%E5%9C%A8%E8%82%A1-%E6%88%BF%E5%B8%82%E6%B6%88%E9%A2%A8%E4%B8%AD-071110902.html
+  ▸ 日銀升息難救日圓頹勢　學者估後續回升空間有限
+    https://money.udn.com/money/story/5612/9960427
 
 【記憶體漲價】
-  ▸ SK hynix commits $10B to AI and semiconductor investments in
-    https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  📌 相關股票：Samsung(005930.KS)、SK Hynix(000660.KS)
+  ▸ 全球DRAM供需前景現分歧 市調機構預估明年轉向供過於求3%
+    https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83dram%E4%BE%9B%E9%9C%80%E5%89%8D%E6%99%AF%E7%8F%BE%E5%88%86%E6%AD%A7-%E5%B8%82%E8%AA%BF%E6%A9%9F%E6%A7%8B%E9%A0%90%E4%BC%B0%E6%98%8E%E5%B9%B4%E8%BD%89%E5%90%91%E4%BE%9B%E9%81%8E%E6%96%BC%E6%B1%823-072026041.html
+  ▸ HBM 龍頭明年恐換人！TrendForce 估三星超車 SK 海力士 市占衝四成
+    https://money.udn.com/money/story/5612/9960386
+  ▸ 華東法說會／看好明年營運更旺 DRAM 封測委外需求升溫、爭取調漲報價
+    https://money.udn.com/money/story/5612/9960369
 
-【戰爭升溫】
-  ▸ SpaceX says it found ‘extensive’ unauthorized drone use by U
-    https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
+【景氣轉弱】
+  ▸ 經濟愈差 社會愈靜？中國高失業下的集體沉默
+    https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E6%84%88%E5%B7%AE-%E7%A4%BE%E6%9C%83%E6%84%88%E9%9D%9C-%E4%B8%AD%E5%9C%8B%E9%AB%98%E5%A4%B1%E6%A5%AD%E4%B8%8B%E7%9A%84%E9%9B%86%E9%AB%94%E6%B2%89%E9%BB%98-074710268.html
+  ▸ U.S. new home sales drop to more than four-year low in Novem
+    https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
+
+【通膨上升】
+  ▸ 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
+  ▸ Core inflation accelerated to a three-year high, Fed’s prefe
+    https://www.cnbc.com/2026/12/23/pce-inflation-november.html
 
 【政策補助】
+  ▸ 普發一萬兩院交鋒！立院：要法律依據 政院：不用透過法律
+    https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC-%E8%90%AC%E5%85%A9%E9%99%A2%E4%BA%A4%E9%8B%92-%E7%AB%8B%E9%99%A2-%E8%A6%81%E6%B3%95%E5%BE%8B%E4%BE%9D%E6%93%9A-%E6%94%BF%E9%99%A2-071618686.html
   ▸ States launch home energy rebates after hiatus — some consum
     https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
 
+【油價下降】
+  ▸ Oil falls on Trump comments ruling out immediate Iran action
+    https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601
+
 🏭 熱門股票（被新聞提及次數）
 ────────────────────────────────
- 1. Nvidia   (NVDA)  ▪▪▪▪▪▪▪▪ 9次
+ 1. Nvidia   (NVDA)  ▪▪▪▪ 4次
      → Nvidia beats investor challenge over Trump chip licensing de
        https://seekingalpha.com/news/4686530-nvidia-beats-investor-challenge-over-trump-chip-licensing-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 2. 陽明       (2609.TW)  ▪▪▪▪ 4次
-     → 【公告】陽明代子公司環明(上海)國際船務代理有限公司公告租入青島辦公室
-       https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%99%BD%E6%98%8E%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%92%B0%E6%98%8E-%E4%B8%8A%E6%B5%B7-%E5%9C%8B%E9%9A%9B%E8%88%B9%E5%8B%99%E4%BB%A3%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%A7%9F%E5%85%A5%E9%9D%92%E5%B3%B6%E8%BE%A6%E5%85%AC%E5%AE%A4-055413770.html
- 3. Google   (GOOGL)  ▪▪▪ 3次
-     → Google Pixel聽歌辨曲迎大升級 新增藝人巡演資訊與辨識統計
-       https://tw.stock.yahoo.com/news/google-pixel%E8%81%BD%E6%AD%8C%E8%BE%A8%E6%9B%B2%E8%BF%8E%E5%A4%A7%E5%8D%87%E7%B4%9A-%E6%96%B0%E5%A2%9E%E8%97%9D%E4%BA%BA%E5%B7%A1%E6%BC%94%E8%B3%87%E8%A8%8A%E8%88%87%E8%BE%A8%E8%AD%98%E7%B5%B1%E8%A8%88-060716088.html
- 4. 微星       (2377.TW)  ▪▪ 2次
-     → 品牌價值連三年成長 MSI 微星科技穩居2026台灣25大國際品牌
-       https://money.udn.com/money/story/5612/9959807
- 5. 技嘉       (2376.TW)  ▪▪ 2次
-     → 臺大學生團隊以技嘉伺服器出戰 SC26 國際學生超級電腦競賽 榮獲第二
-       https://money.udn.com/money/story/5612/9959788
- 6. 台積電      (2330.TW)  ▪▪ 2次
-     → 台積電領軍！台股大漲768點 收復38000大關
-       https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2768%E9%BB%9E-%E6%94%B6%E5%BE%A938000%E5%A4%A7%E9%97%9C-060300946.html
- 7. Amazon   (AMZN)  ▪ 1次
+ 2. 統一       (1216.TW)  ▪▪▪ 3次
+     → 【公告】統一代子公司統一企業(中國)投資有限公司公告取得理財產品
+       https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%B5%B1-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%B5%B1-%E4%BC%81%E6%A5%AD-%E4%B8%AD%E5%9C%8B-073025879.html
+ 3. Amazon   (AMZN)  ▪▪ 2次
      → I don’t want to exchange holiday gifts with my friends anymo
        https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories
- 8. Meta     (META)  ▪ 1次
-     → AI enters its voice era as OpenAI, Anthropic and Meta vie to
-       https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
- 9. 國泰金      (2882.TW)  ▪ 1次
-     → AI 建設腳步未歇 台灣科技龍頭有望受惠這波產業升級
-       https://money.udn.com/money/story/5612/9960156
-10. 廣達       (2382.TW)  ▪ 1次
-     → 北車商場換老闆  耶誕市集登場逾40家品牌進駐
-       https://tw.stock.yahoo.com/news/%E5%8C%97%E8%BB%8A%E5%95%86%E5%A0%B4%E6%8F%9B%E8%80%81%E9%97%86-%E8%80%B6%E8%AA%95%E5%B8%82%E9%9B%86%E7%99%BB%E5%A0%B4%E9%80%BE40%E5%AE%B6%E5%93%81%E7%89%8C%E9%80%B2%E9%A7%90-053830984.html
+ 4. 國泰金      (2882.TW)  ▪▪ 2次
+     → 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+       https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
+ 5. 奇鋐       (3017.TW)  ▪▪ 2次
+     → 永豐期貨：散熱族群強彈！奇鋐、健策漲停、大盤收漲769點
+       https://tw.stock.yahoo.com/news/%E6%B0%B8%E8%B1%90%E6%9C%9F%E8%B2%A8-%E6%95%A3%E7%86%B1%E6%97%8F%E7%BE%A4%E5%BC%B7%E5%BD%88-%E5%A5%87%E9%8B%90-%E5%81%A5%E7%AD%96%E6%BC%B2%E5%81%9C-%E5%A4%A7%E7%9B%A4%E6%94%B6%E6%BC%B2769%E9%BB%9E-073335479.html
+ 6. 台積電      (2330.TW)  ▪▪ 2次
+     → 統一期貨：美中貿易戰休兵延長，AI題材買氣回籠，台股隨美科技股反彈
+       https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E6%88%B0%E4%BC%91%E5%85%B5%E5%BB%B6%E9%95%B7-ai%E9%A1%8C%E6%9D%90%E8%B2%B7%E6%B0%A3%E5%9B%9E%E7%B1%A0-%E5%8F%B0%E8%82%A1%E9%9A%A8%E7%BE%8E%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88-072731570.html
+ 7. 穩懋       (3105.TW)  ▪ 1次
+     → 【公告】穩懋有價證券近期多次達公布注意交易資訊標準，故公告相關訊息，以利投資人區別暸解
+       https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%A9%A9%E6%87%8B%E6%9C%89%E5%83%B9%E8%AD%89%E5%88%B8%E8%BF%91%E6%9C%9F%E5%A4%9A%E6%AC%A1%E9%81%94%E5%85%AC%E5%B8%83%E6%B3%A8%E6%84%8F%E4%BA%A4%E6%98%93%E8%B3%87%E8%A8%8A%E6%A8%99%E6%BA%96-%E6%95%85%E5%85%AC%E5%91%8A%E7%9B%B8%E9%97%9C%E8%A8%8A%E6%81%AF-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E6%9A%B8%E8%A7%A3-073541897.html
+ 8. Tesla    (TSLA)  ▪ 1次
+     → FSD 在台更名 TAD 智慧輔助駕駛 Tesla 今公告將正式啟動在台道路測試
+       https://money.udn.com/money/story/5612/9960482
+ 9. 中鋼       (2002.TW)  ▪ 1次
+     → 中鋼集團教育基金會與大提琴家張正傑舉辦「監獄音樂會」
+       https://money.udn.com/money/story/5612/9960473
+10. Samsung  (005930.KS)  ▪ 1次
+     → HBM 龍頭明年恐換人！TrendForce 估三星超車 SK 海力士 市占衝四成
+       https://money.udn.com/money/story/5612/9960386
 
 📑 今日全部新聞
 ────────────────────────────────
@@ -130,234 +141,224 @@
       https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories
  10. [marketwatch] I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?
       https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories
- 11. [seeking_alpha] Nvidia beats investor challenge over Trump chip licensing deals
+ 11. [seeking_alpha] China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report
+      https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 12. [seeking_alpha] Waton Financial files to sell up to 10M units at $0.55 per share
+      https://seekingalpha.com/news/4686536-waton-financial-files-to-sell-up-to-10m-units-at-0_55-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 13. [seeking_alpha] L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges
+      https://seekingalpha.com/news/4686532-l3harris-unit-wins-493m-navy-contract-modification-for-undersea-warfare-training-ranges?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 14. [seeking_alpha] Primary Hydrogen names Jordan Hierath interim CFO and corporate secretary
+      https://seekingalpha.com/news/4686529-primary-hydrogen-names-jordan-hierath-interim-cfo-and-corporate-secretary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 15. [seeking_alpha] Destination XL board reiterates opposition to FullBeauty merger
+      https://seekingalpha.com/news/4686534-destination-xl-board-reiterates-opposition-to-fullbeauty-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 16. [seeking_alpha] Lantern Pharma files 3.85M-share secondary resale prospectus, notes Nasdaq deadlines
+      https://seekingalpha.com/news/4686528-lantern-pharma-files-385m-share-secondary-resale-prospectus-notes-nasdaq-deadlines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+ 17. [seeking_alpha] Nvidia beats investor challenge over Trump chip licensing deals
       https://seekingalpha.com/news/4686530-nvidia-beats-investor-challenge-over-trump-chip-licensing-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 12. [seeking_alpha] Venture Global signs 20-year LNG supply deal with Japan’s Marubeni
-      https://seekingalpha.com/news/4686527-venture-global-signs-20-year-lng-supply-deal-with-japans-marubeni?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 13. [seeking_alpha] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension
-      https://seekingalpha.com/news/4686518-asian-markets-climb-on-tech-rebound-six-month-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 14. [seeking_alpha] SK hynix commits $10B to AI and semiconductor investments in 2027
-      https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 15. [seeking_alpha] Japan services PPI rises 3.7% Y/Y in November, slowest pace since August
-      https://seekingalpha.com/news/4686521-japan-services-ppi-rises-37-yy-in-november-slowest-pace-since-august?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 16. [seeking_alpha] China SXT Pharmaceuticals reports 1H results
-      https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 17. [seeking_alpha] Citius Oncology GAAP EPS of -$0.52, revenue of $9.21M
-      https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
- 18. [investing_com] Asia stocks gain as U.S.-China trade truce extension lifts sentiment
-      https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642
- 19. [investing_com] Oil extends losses as traders weigh Middle East risks against resilient supply
-      https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605
- 20. [investing_com] Bitcoin holds near $47,600 as quantum-security push expands to banks
-      https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668
- 21. [investing_com] U.S. stock futures tick up after Wall St gains on trade truce extension
-      https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528
- 22. [investing_com] Bank of Japan highlights AI as key factor affecting rate-hike schedule
-      https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653
- 23. [investing_com] Singapore to charge Megaspeed in court on Monday
+ 18. [investing_com] Why is JS Link stock dropping today?
+      https://www.investing.com/news/stock-market-news/why-is-js-link-stock-dropping-today-93CH-5103695
+ 19. [investing_com] Why is Nissan Motor stock surging today?
+      https://www.investing.com/news/stock-market-news/why-is-nissan-motor-stock-surging-today-93CH-5103694
+ 20. [investing_com] Why is Honda Motor stock falling today?
+      https://www.investing.com/news/stock-market-news/why-is-honda-motor-stock-falling-today-93CH-5103693
+ 21. [investing_com] Why is Japan Tobacco stock gaining today?
+      https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-gaining-today-93CH-5103692
+ 22. [investing_com] Oil falls on Trump comments ruling out immediate Iran action
+      https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601
+ 23. [investing_com] Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears
+      https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679
+ 24. [investing_com] Singapore to charge Megaspeed in court on Monday
       https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662
- 24. [investing_com] Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%
-      https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667
- 25. [investing_com] UBS names top large-cap pharma and biotech stocks to watch in 2027
-      https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666
- 26. [investing_com] Citius Oncology earnings beat by $0.08, revenue fell short of estimates
-      https://www.investing.com/news/earnings/citius-oncology-earnings-beat-by-008-revenue-fell-short-of-estimates-5103665
- 27. [investing_com] Honda has approached Nissan on ties, including capital tie-up, NHK reports
-      https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664
- 28. [cnbc_top] Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts
-      https://www.cnbc.com/2026/12/23/trump-farm-bill.html
- 29. [cnbc_top] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
-      https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
- 30. [cnbc_top] AI is accelerating cyberattacks — experts warn of even more damage in 2027
-      https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
- 31. [cnbc_top] Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates
-      https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html
- 32. [cnbc_top] The controversial Rosebank oil field in Britain highlights a global energy tension
-      https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
- 33. [cnbc_top] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
+ 25. [investing_com] Japan stocks higher at close of trade; Nikkei 225 up 0.77%
+      https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677
+ 26. [investing_com] UBS sees 38% median upside across 33 European energy-transition stocks
+      https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672
+ 27. [investing_com] US, China trade truce lends Christmas lift to stocks
+      https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603
+ 28. [yahoo_tw] 經濟愈差 社會愈靜？中國高失業下的集體沉默
+      https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E6%84%88%E5%B7%AE-%E7%A4%BE%E6%9C%83%E6%84%88%E9%9D%9C-%E4%B8%AD%E5%9C%8B%E9%AB%98%E5%A4%B1%E6%A5%AD%E4%B8%8B%E7%9A%84%E9%9B%86%E9%AB%94%E6%B2%89%E9%BB%98-074710268.html
+ 29. [yahoo_tw] 台股2027怎麼布局？ 專家揭「核心＋衛星」策略：3族群有機會
+      https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12027%E6%80%8E%E9%BA%BC%E5%B8%83%E5%B1%80-%E5%B0%88%E5%AE%B6%E6%8F%AD-%E6%A0%B8%E5%BF%83-%E8%A1%9B%E6%98%9F-%E7%AD%96%E7%95%A5-073900930.html
+ 30. [yahoo_tw] 中小企業資安準備不足　台經院：製造業僅0.5%獲認證
+      https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%B3%87%E5%AE%89%E6%BA%96%E5%82%99%E4%B8%8D%E8%B6%B3-%E5%8F%B0%E7%B6%93%E9%99%A2-%E8%A3%BD%E9%80%A0%E6%A5%AD%E5%83%850-5-%E7%8D%B2%E8%AA%8D%E8%AD%89-073846601.html
+ 31. [yahoo_tw] 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
+ 32. [yahoo_tw] 希臘經濟奇蹟現警訊 歐盟補貼告終恐陷停滯危機
+      https://tw.stock.yahoo.com/news/%E5%B8%8C%E8%87%98%E7%B6%93%E6%BF%9F%E5%A5%87%E8%B9%9F%E7%8F%BE%E8%AD%A6%E8%A8%8A-%E6%AD%90%E7%9B%9F%E8%A3%9C%E8%B2%BC%E5%91%8A%E7%B5%82%E6%81%90%E9%99%B7%E5%81%9C%E6%BB%AF%E5%8D%B1%E6%A9%9F-073612525.html
+ 33. [yahoo_tw] 【公告】第一保發言人異動
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%AC%AC-%E4%BF%9D%E7%99%BC%E8%A8%80%E4%BA%BA%E7%95%B0%E5%8B%95-073544197.html
+ 34. [yahoo_tw] 【公告】穩懋有價證券近期多次達公布注意交易資訊標準，故公告相關訊息，以利投資人區別暸解
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%A9%A9%E6%87%8B%E6%9C%89%E5%83%B9%E8%AD%89%E5%88%B8%E8%BF%91%E6%9C%9F%E5%A4%9A%E6%AC%A1%E9%81%94%E5%85%AC%E5%B8%83%E6%B3%A8%E6%84%8F%E4%BA%A4%E6%98%93%E8%B3%87%E8%A8%8A%E6%A8%99%E6%BA%96-%E6%95%85%E5%85%AC%E5%91%8A%E7%9B%B8%E9%97%9C%E8%A8%8A%E6%81%AF-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E6%9A%B8%E8%A7%A3-073541897.html
+ 35. [yahoo_tw] 【公告】位速董事會決議115年第三次私募普通股定價相關事宜
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BD%8D%E9%80%9F%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0115%E5%B9%B4%E7%AC%AC%E4%B8%89%E6%AC%A1%E7%A7%81%E5%8B%9F%E6%99%AE%E9%80%9A%E8%82%A1%E5%AE%9A%E5%83%B9%E7%9B%B8%E9%97%9C%E4%BA%8B%E5%AE%9C-073539519.html
+ 36. [yahoo_tw] 【公告】神準有價證券近期多次達公布注意交易資訊標準，故公告相關訊息，以利投資人區別暸解
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%A5%9E%E6%BA%96%E6%9C%89%E5%83%B9%E8%AD%89%E5%88%B8%E8%BF%91%E6%9C%9F%E5%A4%9A%E6%AC%A1%E9%81%94%E5%85%AC%E5%B8%83%E6%B3%A8%E6%84%8F%E4%BA%A4%E6%98%93%E8%B3%87%E8%A8%8A%E6%A8%99%E6%BA%96-%E6%95%85%E5%85%AC%E5%91%8A%E7%9B%B8%E9%97%9C%E8%A8%8A%E6%81%AF-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E6%9A%B8%E8%A7%A3-073537256.html
+ 37. [yahoo_tw] 【公告】華電網有價證券近期多次達公布注意交易資訊標準，故公告相關訊息，以利投資人區別暸解。
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E8%8F%AF%E9%9B%BB%E7%B6%B2%E6%9C%89%E5%83%B9%E8%AD%89%E5%88%B8%E8%BF%91%E6%9C%9F%E5%A4%9A%E6%AC%A1%E9%81%94%E5%85%AC%E5%B8%83%E6%B3%A8%E6%84%8F%E4%BA%A4%E6%98%93%E8%B3%87%E8%A8%8A%E6%A8%99%E6%BA%96-%E6%95%85%E5%85%AC%E5%91%8A%E7%9B%B8%E9%97%9C%E8%A8%8A%E6%81%AF-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E6%9A%B8%E8%A7%A3-073535121.html
+ 38. [yahoo_tw] 【公告】醣基董事會決議115年度第3季不發放股利
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%86%A3%E5%9F%BA%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0115%E5%B9%B4%E5%BA%A6%E7%AC%AC3%E5%AD%A3%E4%B8%8D%E7%99%BC%E6%94%BE%E8%82%A1%E5%88%A9-073533413.html
+ 39. [yahoo_tw] 【公告】醣基向關係人取得使用權資產
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%86%A3%E5%9F%BA%E5%90%91%E9%97%9C%E4%BF%82%E4%BA%BA%E5%8F%96%E5%BE%97%E4%BD%BF%E7%94%A8%E6%AC%8A%E8%B3%87%E7%94%A2-073530284.html
+ 40. [yahoo_tw] 【公告】登豐初次上櫃掛牌首五個營業日穩定價格操作結果
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%99%BB%E8%B1%90%E5%88%9D%E6%AC%A1%E4%B8%8A%E6%AB%83%E6%8E%9B%E7%89%8C%E9%A6%96%E4%BA%94%E5%80%8B%E7%87%9F%E6%A5%AD%E6%97%A5%E7%A9%A9%E5%AE%9A%E5%83%B9%E6%A0%BC%E6%93%8D%E4%BD%9C%E7%B5%90%E6%9E%9C-073527012.html
+ 41. [yahoo_tw] 日本商務語音AI模型升級 辨識錯誤率降三成五搶攻會議市場
+      https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC%E5%95%86%E5%8B%99%E8%AA%9E%E9%9F%B3ai%E6%A8%A1%E5%9E%8B%E5%8D%87%E7%B4%9A-%E8%BE%A8%E8%AD%98%E9%8C%AF%E8%AA%A4%E7%8E%87%E9%99%8D%E4%B8%89%E6%88%90%E4%BA%94%E6%90%B6%E6%94%BB%E6%9C%83%E8%AD%B0%E5%B8%82%E5%A0%B4-073526806.html
+ 42. [yahoo_tw] 永豐期貨：散熱族群強彈！奇鋐、健策漲停、大盤收漲769點
+      https://tw.stock.yahoo.com/news/%E6%B0%B8%E8%B1%90%E6%9C%9F%E8%B2%A8-%E6%95%A3%E7%86%B1%E6%97%8F%E7%BE%A4%E5%BC%B7%E5%BD%88-%E5%A5%87%E9%8B%90-%E5%81%A5%E7%AD%96%E6%BC%B2%E5%81%9C-%E5%A4%A7%E7%9B%A4%E6%94%B6%E6%BC%B2769%E9%BB%9E-073335479.html
+ 43. [yahoo_tw] 新家貼春聯有講究！上下聯、福字倒貼、門神與換春聯時間，六大習俗輕鬆懂
+      https://tw.stock.yahoo.com/news/%E6%96%B0%E5%AE%B6%E8%B2%BC%E6%98%A5%E8%81%AF%E6%9C%89%E8%AC%9B%E7%A9%B6%EF%BC%81%E4%B8%8A%E4%B8%8B%E8%81%AF%E3%80%81%E7%A6%8F%E5%AD%97%E5%80%92%E8%B2%BC%E3%80%81%E9%96%80%E7%A5%9E%E8%88%87%E6%8F%9B%E6%98%A5%E8%81%AF%E6%99%82%E9%96%93%EF%BC%8C%E5%85%AD%E5%A4%A7%E7%BF%92%E4%BF%97%E8%BC%95%E9%AC%86%E6%87%82-073200942.html
+ 44. [yahoo_tw] 東森聚焦智慧轉型三大策略，AI賦能鞏固倉儲本業、深化會員經濟創動能
+      https://tw.stock.yahoo.com/news/%E6%9D%B1%E6%A3%AE%E8%81%9A%E7%84%A6%E6%99%BA%E6%85%A7%E8%BD%89%E5%9E%8B%E4%B8%89%E5%A4%A7%E7%AD%96%E7%95%A5-ai%E8%B3%A6%E8%83%BD%E9%9E%8F%E5%9B%BA%E5%80%89%E5%84%B2%E6%9C%AC%E6%A5%AD-%E6%B7%B1%E5%8C%96%E6%9C%83%E5%93%A1%E7%B6%93%E6%BF%9F%E5%89%B5%E5%8B%95%E8%83%BD-073138603.html
+ 45. [yahoo_tw] 【公告】統一代子公司統一企業(中國)投資有限公司公告取得理財產品
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%B5%B1-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%B5%B1-%E4%BC%81%E6%A5%AD-%E4%B8%AD%E5%9C%8B-073025879.html
+ 46. [yahoo_tw] 【公告】統一代子公司統一企業(中國)投資有限公司公告處分理財產品
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%B5%B1-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%B5%B1-%E4%BC%81%E6%A5%AD-%E4%B8%AD%E5%9C%8B-073023461.html
+ 47. [yahoo_tw] 【公告】元翎董事辭任
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%85%83%E7%BF%8E%E8%91%A3%E4%BA%8B%E8%BE%AD%E4%BB%BB-073021396.html
+ 48. [yahoo_tw] 直轄六都首長畢業 卓揆跟他們說這件事
+      https://tw.stock.yahoo.com/news/%E7%9B%B4%E8%BD%84%E5%85%AD%E9%83%BD%E9%A6%96%E9%95%B7%E7%95%A2%E6%A5%AD-%E5%8D%93%E6%8F%86%E8%B7%9F%E4%BB%96%E5%80%91%E8%AA%AA%E9%80%99%E4%BB%B6%E4%BA%8B-073007866.html
+ 49. [yahoo_tw] 美方晶片法案衝擊台灣AI供應鏈？經濟部：初估影響有限
+      https://tw.news.yahoo.com/%E7%BE%8E%E6%96%B9%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88%E8%A1%9D%E6%93%8A%E5%8F%B0%E7%81%A3ai%E4%BE%9B%E6%87%89%E9%8F%88-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%88%9D%E4%BC%B0%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-072744517.html
+ 50. [yahoo_tw] 統一期貨：美中貿易戰休兵延長，AI題材買氣回籠，台股隨美科技股反彈
+      https://tw.stock.yahoo.com/news/%E7%B5%B1-%E6%9C%9F%E8%B2%A8-%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E6%88%B0%E4%BC%91%E5%85%B5%E5%BB%B6%E9%95%B7-ai%E9%A1%8C%E6%9D%90%E8%B2%B7%E6%B0%A3%E5%9B%9E%E7%B1%A0-%E5%8F%B0%E8%82%A1%E9%9A%A8%E7%BE%8E%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88-072731570.html
+ 51. [yahoo_tw] 美中貿易休戰延長與晶片法案變數拉鋸，上證指數週四震盪微漲0.14%
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%BB%B6%E9%95%B7%E8%88%87%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88%E8%AE%8A%E6%95%B8%E6%8B%89%E9%8B%B8-%E4%B8%8A%E8%AD%89%E6%8C%87%E6%95%B8%E9%80%B1%E5%9B%9B%E9%9C%87%E7%9B%AA%E5%BE%AE%E6%BC%B20-14-072719779.html
+ 52. [yahoo_tw] 台肥南港C4辦公大樓上梁　預期2028年第4季啟用
+      https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A5%E5%8D%97%E6%B8%AFc4%E8%BE%A6%E5%85%AC%E5%A4%A7%E6%A8%93%E4%B8%8A%E6%A2%81-%E9%A0%90%E6%9C%9F2028%E5%B9%B4%E7%AC%AC4%E5%AD%A3%E5%95%9F%E7%94%A8-072719333.html
+ 53. [yahoo_tw] AI漲價紅利退燒？ 2027台股換劇本 沈萬鈞點名「6大新主流」
+      https://tw.stock.yahoo.com/news/ai%E6%BC%B2%E5%83%B9%E7%B4%85%E5%88%A9%E9%80%80%E7%87%92-2027%E5%8F%B0%E8%82%A1%E6%8F%9B%E5%8A%87%E6%9C%AC-%E6%B2%88%E8%90%AC%E9%88%9E%E9%BB%9E%E5%90%8D-6%E5%A4%A7%E6%96%B0%E4%B8%BB%E6%B5%81-072600792.html
+ 54. [yahoo_tw] foodpanda：28日起外送員基本報酬調升至47.1元
+      https://tw.stock.yahoo.com/news/foodpanda-28%E6%97%A5%E8%B5%B7%E5%A4%96%E9%80%81%E5%93%A1%E5%9F%BA%E6%9C%AC%E5%A0%B1%E9%85%AC%E8%AA%BF%E5%8D%87%E8%87%B347-1%E5%85%83-072517379.html
+ 55. [yahoo_tw] 美國升級對中晶片禁令 宏碁創辦人施振榮看好台灣硬體優勢難撼動
+      https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%8D%87%E7%B4%9A%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4-%E5%AE%8F%E7%A2%81%E5%89%B5%E8%BE%A6%E4%BA%BA%E6%96%BD%E6%8C%AF%E6%A6%AE%E7%9C%8B%E5%A5%BD%E5%8F%B0%E7%81%A3%E7%A1%AC%E9%AB%94%E5%84%AA%E5%8B%A2%E9%9B%A3%E6%92%BC%E5%8B%95-072125428.html
+ 56. [yahoo_tw] 全球DRAM供需前景現分歧 市調機構預估明年轉向供過於求3%
+      https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83dram%E4%BE%9B%E9%9C%80%E5%89%8D%E6%99%AF%E7%8F%BE%E5%88%86%E6%AD%A7-%E5%B8%82%E8%AA%BF%E6%A9%9F%E6%A7%8B%E9%A0%90%E4%BC%B0%E6%98%8E%E5%B9%B4%E8%BD%89%E5%90%91%E4%BE%9B%E9%81%8E%E6%96%BC%E6%B1%823-072026041.html
+ 57. [yahoo_tw] 聖誕連假前不敢買？ 台股收復3萬8 量縮不到6千億元「1周最低」 分析師解答
+      https://tw.stock.yahoo.com/news/%E8%81%96%E8%AA%95%E9%80%A3%E5%81%87%E5%89%8D%E4%B8%8D%E6%95%A2%E8%B2%B7%EF%BC%9F-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A93%E8%90%AC8-%E9%87%8F%E7%B8%AE%E4%B8%8D%E5%88%B06%E5%8D%83%E5%84%84%E5%85%83%E3%80%8C1%E5%91%A8%E6%9C%80%E4%BD%8E%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E8%A7%A3%E7%AD%94-071924633.html
+ 58. [yahoo_tw] 亞馬遜重押美國數據中心，投入基礎設施逾2760億美元
+      https://tw.stock.yahoo.com/news/%E4%BA%9E%E9%A6%AC%E9%81%9C%E9%87%8D%E6%8A%BC%E7%BE%8E%E5%9C%8B%E6%95%B8%E6%93%9A%E4%B8%AD%E5%BF%83-%E6%8A%95%E5%85%A5%E5%9F%BA%E7%A4%8E%E8%A8%AD%E6%96%BD%E9%80%BE2760%E5%84%84%E7%BE%8E%E5%85%83-071908936.html
+ 59. [yahoo_tw] 荷包有感！財政部元旦9大新制上路　綜所稅免稅額調高至10.1萬
+      https://tw.news.yahoo.com/%E8%8D%B7%E5%8C%85%E6%9C%89%E6%84%9F-%E8%B2%A1%E6%94%BF%E9%83%A8%E5%85%83%E6%97%A69%E5%A4%A7%E6%96%B0%E5%88%B6%E4%B8%8A%E8%B7%AF-%E7%B6%9C%E6%89%80%E7%A8%85%E5%85%8D%E7%A8%85%E9%A1%8D%E8%AA%BF%E9%AB%98%E8%87%B310-1%E8%90%AC-071826853.html
+ 60. [yahoo_tw] 普發一萬兩院交鋒！立院：要法律依據 政院：不用透過法律
+      https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC-%E8%90%AC%E5%85%A9%E9%99%A2%E4%BA%A4%E9%8B%92-%E7%AB%8B%E9%99%A2-%E8%A6%81%E6%B3%95%E5%BE%8B%E4%BE%9D%E6%93%9A-%E6%94%BF%E9%99%A2-071618686.html
+ 61. [yahoo_tw] 生活正常卻險奪命！69歲B肝婦打噴嚏突吐血 靠換肝重獲新生
+      https://tw.news.yahoo.com/%E7%94%9F%E6%B4%BB%E6%AD%A3%E5%B8%B8%E5%8D%BB%E9%9A%AA%E5%A5%AA%E5%91%BD-69%E6%AD%B2b%E8%82%9D%E5%A9%A6%E6%89%93%E5%99%B4%E5%9A%8F%E7%AA%81%E5%90%90%E8%A1%80-%E9%9D%A0%E6%8F%9B%E8%82%9D%E9%87%8D%E7%8D%B2%E6%96%B0%E7%94%9F-071507931.html
+ 62. [yahoo_tw] 【公告】倚強科董事會通過提高美國子公司投資額度案
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%80%9A%E5%BC%B7%E7%A7%91%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%8F%90%E9%AB%98%E7%BE%8E%E5%9C%8B%E5%AD%90%E5%85%AC%E5%8F%B8%E6%8A%95%E8%B3%87%E9%A1%8D%E5%BA%A6%E6%A1%88-071447789.html
+ 63. [yahoo_tw] 【公告】倚強科提高美國子公司Aethertek USA, Inc.資本額
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8F%90%E9%AB%98%E7%BE%8E%E5%9C%8B%E5%AD%90%E5%85%AC%E5%8F%B8aethertek-usa-inc-%E8%B3%87%E6%9C%AC%E9%A1%8D-071445200.html
+ 64. [yahoo_tw] 【公告】欣銓取得機器設備公告
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%AC%A3%E9%8A%93%E5%8F%96%E5%BE%97%E6%A9%9F%E5%99%A8%E8%A8%AD%E5%82%99%E5%85%AC%E5%91%8A-071443139.html
+ 65. [yahoo_tw] 【公告】榮昌董事會重要決議
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%A6%AE%E6%98%8C%E8%91%A3%E4%BA%8B%E6%9C%83%E9%87%8D%E8%A6%81%E6%B1%BA%E8%AD%B0-071438234.html
+ 66. [yahoo_tw] 【公告】系微近期股價波動異常，應櫃買中心要求公布相關資訊，以利投資人區別了解
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%B3%BB%E5%BE%AE%E8%BF%91%E6%9C%9F%E8%82%A1%E5%83%B9%E6%B3%A2%E5%8B%95%E7%95%B0%E5%B8%B8-%E6%87%89%E6%AB%83%E8%B2%B7%E4%B8%AD%E5%BF%83%E8%A6%81%E6%B1%82%E5%85%AC%E5%B8%83%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E4%BA%86%E8%A7%A3-071436861.html
+ 67. [yahoo_tw] 【公告】吉晟生辦理股票初次上櫃前現金增資收足股款暨現金增資基準日
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%90%89%E6%99%9F%E7%94%9F%E8%BE%A6%E7%90%86%E8%82%A1%E7%A5%A8%E5%88%9D%E6%AC%A1%E4%B8%8A%E6%AB%83%E5%89%8D%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E6%94%B6%E8%B6%B3%E8%82%A1%E6%AC%BE%E6%9A%A8%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5-071434256.html
+ 68. [yahoo_tw] 【公告】協益代子公司SIRFA (BVI) CO., LTD.公告處分協益電子(蘇州)有限公司全部股權完成交割
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8D%94%E7%9B%8A%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8sirfa-bvi-co-ltd-071424392.html
+ 69. [yahoo_tw] 【公告】三集瑞-KY代子公司塞席爾商三集瑞國際科技股份有限公司台灣分公司公告向關係人取得不動產之使用權資產
+      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%89%E9%9B%86%E7%91%9E-ky%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%A1%9E%E5%B8%AD%E7%88%BE%E5%95%86%E4%B8%89%E9%9B%86%E7%91%9E%E5%9C%8B%E9%9A%9B%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%8F%B0%E7%81%A3%E5%88%86%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E5%90%91%E9%97%9C%E4%BF%82%E4%BA%BA%E5%8F%96%E5%BE%97%E4%B8%8D%E5%8B%95%E7%94%A2%E4%B9%8B%E4%BD%BF%E7%94%A8%E6%AC%8A%E8%B3%87%E7%94%A2-071418441.html
+ 70. [yahoo_tw] 三大法人買超台股246.59億元
+      https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1246-59%E5%84%84%E5%85%83-071414106.html
+ 71. [yahoo_tw] 故宮將打造「故宮學」AI語料庫　積極尋求國寶赴義大利展出
+      https://tw.news.yahoo.com/%E6%95%85%E5%AE%AE%E5%B0%87%E6%89%93%E9%80%A0-%E6%95%85%E5%AE%AE%E5%AD%B8-ai%E8%AA%9E%E6%96%99%E5%BA%AB-%E7%A9%8D%E6%A5%B5%E5%B0%8B%E6%B1%82%E5%9C%8B%E5%AF%B6%E8%B5%B4%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%B1%95%E5%87%BA-071236923.html
+ 72. [yahoo_tw] AI交易回溫＋美中貿易休戰延長，Kospi週四續揚22.99點或0.44%
+      https://tw.stock.yahoo.com/news/ai%E4%BA%A4%E6%98%93%E5%9B%9E%E6%BA%AB-%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%BB%B6%E9%95%B7-kospi%E9%80%B1%E5%9B%9B%E7%BA%8C%E6%8F%9A22-99%E9%BB%9E%E6%88%960-44-071137223.html
+ 73. [yahoo_tw] 台經院：央行預防性升息 高槓桿投資族在股、房市消風中
+      https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2-%E5%A4%AE%E8%A1%8C%E9%A0%90%E9%98%B2%E6%80%A7%E5%8D%87%E6%81%AF-%E9%AB%98%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E6%97%8F%E5%9C%A8%E8%82%A1-%E6%88%BF%E5%B8%82%E6%B6%88%E9%A2%A8%E4%B8%AD-071110902.html
+ 74. [yahoo_tw] 台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元
+      https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%A3%E5%81%87%E5%89%8D%E7%AB%99%E5%9B%9E3%E8%90%AC8-%E5%A4%96%E8%B3%87%E5%8A%A0%E7%A2%BC253%E5%84%84-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85246-59%E5%84%84%E5%85%83-071047666.html
+ 75. [yahoo_tw] 新加坡預計28日針對Megaspeed提刑事指控
+      https://tw.stock.yahoo.com/news/%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%A0%90%E8%A8%8828%E6%97%A5%E9%87%9D%E5%B0%8Dmegaspeed%E6%8F%90%E5%88%91%E4%BA%8B%E6%8C%87%E6%8E%A7-071003763.html
+ 76. [yahoo_tw] 北屯停車添量能 敦化公園地下停車場驗收中、兒童公園明年6月啟用
+      https://tw.news.yahoo.com/%E5%8C%97%E5%B1%AF%E5%81%9C%E8%BB%8A%E6%B7%BB%E9%87%8F%E8%83%BD-%E6%95%A6%E5%8C%96%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%E9%A9%97%E6%94%B6%E4%B8%AD-%E5%85%92%E7%AB%A5%E5%85%AC%E5%9C%92%E6%98%8E%E5%B9%B46%E6%9C%88%E5%95%9F%E7%94%A8-070949832.html
+ 77. [yahoo_tw] 致伸攜手鴻準攻服務型機器人 2027年量產進軍日本
+      https://tw.news.yahoo.com/%E8%87%B4%E4%BC%B8%E6%94%9C%E6%89%8B%E9%B4%BB%E6%BA%96%E6%94%BB%E6%9C%8D%E5%8B%99%E5%9E%8B%E6%A9%9F%E5%99%A8%E4%BA%BA-2027%E5%B9%B4%E9%87%8F%E7%94%A2%E9%80%B2%E8%BB%8D%E6%97%A5%E6%9C%AC-070905322.html
+ 78. [cnbc_economy] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
       https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
- 34. [cnbc_top] Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
-      https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html
- 35. [cnbc_top] SK Hynix says it will invest $10 billion in AI, semiconductors
-      https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
- 36. [cnbc_top] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
-      https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html
- 37. [cnbc_top] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
-      https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
- 38. [cnbc_top] U.S. new home sales drop to more than four-year low in November
-      https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
- 39. [cnbc_top] Trump leaves open whether he’ll sign AI chip export control bill
-      https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
- 40. [cnbc_top] Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
-      https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html
- 41. [cnbc_top] SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying
-      https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html
- 42. [cnbc_top] U.S., China extend trade truce by six months as Trump weighs AI chip export bill
-      https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
- 43. [cnbc_top] Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children
-      https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html
- 44. [cnbc_top] Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more
-      https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html
- 45. [cnbc_top] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-      https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
- 46. [cnbc_top] Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027
-      https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html
- 47. [cnbc_top] Earn 4% with this CD and take your money out whenever you want
-      https://www.cnbc.com/select/marcus-no-penalty-cd/
- 48. [cnbc_top] SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits
-      https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
- 49. [cnbc_top] States launch home energy rebates after hiatus — some consumers can get $14,000 or more
-      https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
- 50. [cnbc_top] UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
-      https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html
- 51. [cnbc_top] A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race
-      https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html
- 52. [cnbc_top] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
-      https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
- 53. [cnbc_top] Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96
-      https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html
- 54. [cnbc_top] Toyota and Nissan reportedly in talks on engine cooperation
-      https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html
- 55. [cnbc_economy] Core inflation accelerated to a three-year high, Fed’s preferred measure shows
+ 79. [cnbc_economy] Core inflation accelerated to a three-year high, Fed’s preferred measure shows
       https://www.cnbc.com/2026/12/23/pce-inflation-november.html
- 56. [udn_money] 財政部9大新制明年上路　5月報稅基本生活費、免稅額調高
-      https://money.udn.com/money/story/5612/9960175
- 57. [udn_money] AI 建設腳步未歇 台灣科技龍頭有望受惠這波產業升級
+ 80. [udn_money] 日牌搶攻台北兩大商圈！graniph插旗ATT 4 FUN、WEGO前進中山站
+      https://money.udn.com/money/story/5612/9960497
+ 81. [udn_money] 巨大董事長劉湧昌獲頒2026金輪獎終身成就獎
+      https://money.udn.com/money/story/5612/9960505
+ 82. [udn_money] 台肥南港 C4 辦公大樓今日上樑 目標2028年第4季啟用
+      https://money.udn.com/money/story/5612/9960498
+ 83. [udn_money] 美中科技戰延燒稀土 台積電傳啟動設備去稀土化 供應鏈啟動備援計畫
+      https://money.udn.com/money/story/5612/9960490
+ 84. [udn_money] FSD 在台更名 TAD 智慧輔助駕駛 Tesla 今公告將正式啟動在台道路測試
+      https://money.udn.com/money/story/5612/9960482
+ 85. [udn_money] 電子權值股走強　台股站回38000點
+      https://money.udn.com/money/story/5612/9960480
+ 86. [udn_money] 中鋼集團教育基金會與大提琴家張正傑舉辦「監獄音樂會」
+      https://money.udn.com/money/story/5612/9960473
+ 87. [udn_money] 台北君悅2026營收再創新高 2027推三大營運策略
+      https://money.udn.com/money/story/5612/9960468
+ 88. [udn_money] 日銀升息難救日圓頹勢　學者估後續回升空間有限
+      https://money.udn.com/money/story/5612/9960427
+ 89. [udn_money] 迅杰跨足無人機告捷　奪日本委託設計開發案
+      https://money.udn.com/money/story/5612/9960424
+ 90. [udn_money] 威盛：AI時代軟體業首當其衝　資料中心如何獲利是變數
+      https://money.udn.com/money/story/5612/9960397
+ 91. [udn_money] HBM 龍頭明年恐換人！TrendForce 估三星超車 SK 海力士 市占衝四成
+      https://money.udn.com/money/story/5612/9960386
+ 92. [udn_money] 資安署推動產品資安應變機制　助企業強化漏洞管理
+      https://money.udn.com/money/story/5612/9960374
+ 93. [udn_money] 華東法說會／看好明年營運更旺 DRAM 封測委外需求升溫、爭取調漲報價
+      https://money.udn.com/money/story/5612/9960369
+ 94. [udn_money] AI 建設腳步未歇 台灣科技龍頭有望受惠這波產業升級
       https://money.udn.com/money/story/5612/9960156
- 58. [udn_money] 台北君悅2026年營收再創新高 2027年三大策略搶市
+ 95. [udn_money] 台北君悅2026年營收再創新高 2027年三大策略搶市
       https://money.udn.com/money/story/5612/9960154
- 59. [udn_money] 11月製造業測驗點回升　台經院點出3大轉折明年下半年添變數
-      https://money.udn.com/money/story/5612/9960109
- 60. [udn_money] 矽格、雷泰光電分公司 獲審議通過進駐竹科
-      https://money.udn.com/money/story/5612/9960108
- 61. [udn_money] 油價下跌、客戶需求轉趨觀望 和益審慎看明年營運
-      https://money.udn.com/money/story/5612/9960098
- 62. [udn_money] 發票別急著丟！台中購物節延長登錄至12月31日千萬豐原好宅等你抽
-      https://money.udn.com/money/story/5612/9960075
- 63. [udn_money] 過年前多領1萬大紅包　普發現金1/26首批入帳、5管道一次看
-      https://money.udn.com/money/story/5612/9960060
- 64. [udn_money] 美中貿易休戰晶片戰未歇　學者：AI供應鏈迎合規新挑戰
-      https://money.udn.com/money/story/5612/9959979
- 65. [udn_money] 乾杯旗下牛舌佑介連開兩店 插旗南西、松山加速拓展定食市場
-      https://money.udn.com/money/story/5612/9959959
- 66. [udn_money] 新台幣午盤貶1.5分　暫收33.111元
-      https://money.udn.com/money/story/5612/9959937
- 67. [udn_money] 王品旗下夏慕尼12月連開兩店！元旦推日本 F1國產牛套餐
-      https://money.udn.com/money/story/5612/9959922
- 68. [udn_money] 研調：電動車成長趨緩　東元、富田與和大跨足機器人關節
-      https://money.udn.com/money/story/5612/9959895
- 69. [udn_money] 亞東預拌剩餘混凝土固碳專利技術 榮獲 APEA 亞太地區國際創新獎
-      https://money.udn.com/money/story/5612/9959824
- 70. [udn_money] AI 加持今年 PCB 載板產值再上修 研調估上看逾1.22兆元
-      https://money.udn.com/money/story/5612/9959819
- 71. [udn_money] 品牌價值連三年成長 MSI 微星科技穩居2026台灣25大國際品牌
-      https://money.udn.com/money/story/5612/9959807
- 72. [udn_money] 臺大學生團隊以技嘉伺服器出戰 SC26 國際學生超級電腦競賽 榮獲第二
-      https://money.udn.com/money/story/5612/9959788
- 73. [udn_money] 航港局推 AI Marine 顧問 iMarine 資料庫升級、自然語言就能查數據
-      https://money.udn.com/money/story/5612/9959773
- 74. [udn_money] 泰創募得5億元現增 目前在手訂單超過105億元 明年表現會比今年好
-      https://money.udn.com/money/story/5612/9959752
- 75. [udn_money] 創見連13年獲運動推手獎 深耕校園體育16年、擴大布局女子棒球
-      https://money.udn.com/money/story/5612/9959742
- 76. [yahoo_tw] 攜手新創企業Atom合作開發人形機器人晶片，瑞薩電子盤中股價漲逾1%
-      https://tw.stock.yahoo.com/news/%E6%94%9C%E6%89%8B%E6%96%B0%E5%89%B5%E4%BC%81%E6%A5%ADatom%E5%90%88%E4%BD%9C%E9%96%8B%E7%99%BC%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%99%B6%E7%89%87-%E7%91%9E%E8%96%A9%E9%9B%BB%E5%AD%90%E7%9B%A4%E4%B8%AD%E8%82%A1%E5%83%B9%E6%BC%B2%E9%80%BE1-062040499.html
- 77. [yahoo_tw] 有片｜長聯科技24日登錄興櫃　居家機器人明年Q4登場攻銀髮商機
-      https://tw.stock.yahoo.com/news/%E9%95%B7%E8%81%AF%E7%A7%91%E6%8A%8024%E6%97%A5%E7%99%BB%E9%8C%84%E8%88%88%E6%AB%83-%E5%B1%85%E5%AE%B6%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%98%8E%E5%B9%B4q4%E7%99%BB%E5%A0%B4%E6%94%BB%E9%8A%80%E9%AB%AE%E5%95%86%E6%A9%9F-102800128.html
- 78. [yahoo_tw] 【公告】大成代子公司國成麵粉股份有限公司公告處分不動產
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%A4%A7%E6%88%90%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%9C%8B%E6%88%90%E9%BA%B5%E7%B2%89%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%99%95%E5%88%86%E4%B8%8D%E5%8B%95%E7%94%A2-061326231.html
- 79. [yahoo_tw] 【公告】士開受邀參加台新證券舉辦之線上法人說明會
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%A3%AB%E9%96%8B%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E5%8F%B0%E6%96%B0%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-061324426.html
- 80. [yahoo_tw] 快艇失控急彎猛撞香蕉船！印尼女遊客拋飛亡
-      https://tw.news.yahoo.com/%E5%BF%AB%E8%89%87%E5%A4%B1%E6%8E%A7%E6%80%A5%E5%BD%8E%E7%8C%9B%E6%92%9E%E9%A6%99%E8%95%89%E8%88%B9-%E5%8D%B0%E5%B0%BC%E5%A5%B3%E9%81%8A%E5%AE%A2%E6%8B%8B%E9%A3%9B%E4%BA%A1-050906136.html
- 81. [yahoo_tw] SteamOS擴大支援輝達顯卡 測試版釋出DLSS相容與渲染修復
-      https://tw.stock.yahoo.com/news/steamos%E6%93%B4%E5%A4%A7%E6%94%AF%E6%8F%B4%E8%BC%9D%E9%81%94%E9%A1%AF%E5%8D%A1-%E6%B8%AC%E8%A9%A6%E7%89%88%E9%87%8B%E5%87%BAdlss%E7%9B%B8%E5%AE%B9%E8%88%87%E6%B8%B2%E6%9F%93%E4%BF%AE%E5%BE%A9-061223185.html
- 82. [yahoo_tw] 全台最大全聯將落腳竹北？徵才資訊曝明年1月中開幕 全聯回應了
-      https://tw.stock.yahoo.com/news/%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E5%85%A8%E8%81%AF%E5%B0%87%E8%90%BD%E8%85%B3%E7%AB%B9%E5%8C%97%EF%BC%9F%E5%BE%B5%E6%89%8D%E8%B3%87%E8%A8%8A%E6%9B%9D%E6%98%8E%E5%B9%B41%E6%9C%88%E4%B8%AD%E9%96%8B%E5%B9%95-%E5%85%A8%E8%81%AF%E5%9B%9E%E6%87%89%E4%BA%86-060950165.html
- 83. [yahoo_tw] 騰訊混元發布並開源Hy4.1 flash，強化電腦操作並維持原價
-      https://tw.stock.yahoo.com/news/%E9%A8%B0%E8%A8%8A%E6%B7%B7%E5%85%83%E7%99%BC%E5%B8%83%E4%B8%A6%E9%96%8B%E6%BA%90hy4-1-flash-%E5%BC%B7%E5%8C%96%E9%9B%BB%E8%85%A6%E6%93%8D%E4%BD%9C%E4%B8%A6%E7%B6%AD%E6%8C%81%E5%8E%9F%E5%83%B9-060908429.html
- 84. [yahoo_tw] Google Pixel聽歌辨曲迎大升級 新增藝人巡演資訊與辨識統計
-      https://tw.stock.yahoo.com/news/google-pixel%E8%81%BD%E6%AD%8C%E8%BE%A8%E6%9B%B2%E8%BF%8E%E5%A4%A7%E5%8D%87%E7%B4%9A-%E6%96%B0%E5%A2%9E%E8%97%9D%E4%BA%BA%E5%B7%A1%E6%BC%94%E8%B3%87%E8%A8%8A%E8%88%87%E8%BE%A8%E8%AD%98%E7%B5%B1%E8%A8%88-060716088.html
- 85. [yahoo_tw] 【公告】正德代孫公司Franbo Navigation Limited公告授權董事長處分船舶一艘
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%AD%A3%E5%BE%B7%E4%BB%A3%E5%AD%AB%E5%85%AC%E5%8F%B8franbo-navigation-limited%E5%85%AC%E5%91%8A%E6%8E%88%E6%AC%8A%E8%91%A3%E4%BA%8B%E9%95%B7%E8%99%95%E5%88%86%E8%88%B9%E8%88%B6-%E8%89%98-060522064.html
- 86. [yahoo_tw] 【公告】寶徠將於115年12月29日召開法人說明會。
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%AF%B6%E5%BE%A0%E5%B0%87%E6%96%BC115%E5%B9%B412%E6%9C%8829%E6%97%A5%E5%8F%AC%E9%96%8B%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-060520623.html
- 87. [yahoo_tw] 輝達推新AI模型向下支援舊晶片 Ampere架構也能跑
-      https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%8E%A8%E6%96%B0ai%E6%A8%A1%E5%9E%8B%E5%90%91%E4%B8%8B%E6%94%AF%E6%8F%B4%E8%88%8A%E6%99%B6%E7%89%87-ampere%E6%9E%B6%E6%A7%8B%E4%B9%9F%E8%83%BD%E8%B7%91-060421928.html
- 88. [yahoo_tw] 台積電領軍！台股大漲768點 收復38000大關
-      https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2768%E9%BB%9E-%E6%94%B6%E5%BE%A938000%E5%A4%A7%E9%97%9C-060300946.html
- 89. [yahoo_tw] 網傳「中國醫院爆滿」 疾管署：處呼吸道疫情高峰 流感為主非MERS
-      https://tw.news.yahoo.com/%E7%B6%B2%E5%82%B3-%E4%B8%AD%E5%9C%8B%E9%86%AB%E9%99%A2%E7%88%86%E6%BB%BF-%E7%96%BE%E7%AE%A1%E7%BD%B2-%E8%99%95%E5%91%BC%E5%90%B8%E9%81%93%E7%96%AB%E6%83%85%E9%AB%98%E5%B3%B0-%E6%B5%81%E6%84%9F%E7%82%BA%E4%B8%BB%E9%9D%9Emers-060219889.html
- 90. [yahoo_tw] 馬偕聯手商研院布局國際！張文瀚：哪裡有需要就往哪去，研發成果拚落地
-      https://tw.news.yahoo.com/%E9%A6%AC%E5%81%95%E8%81%AF%E6%89%8B%E5%95%86%E7%A0%94%E9%99%A2%E5%B8%83%E5%B1%80%E5%9C%8B%E9%9A%9B-%E5%BC%B5%E6%96%87%E7%80%9A-%E5%93%AA%E8%A3%A1%E6%9C%89%E9%9C%80%E8%A6%81%E5%B0%B1%E5%BE%80%E5%93%AA%E5%8E%BB-%E7%A0%94%E7%99%BC%E6%88%90%E6%9E%9C%E6%8B%9A%E8%90%BD%E5%9C%B0-060001783.html
- 91. [yahoo_tw] 七堵一德新村都更案每坪估逾50萬，為何祝文宇說是地板價？「買房睡覺也賺錢」：有2條件房子就保值
-      https://tw.news.yahoo.com/%E4%B8%83%E5%A0%B5-%E5%BE%B7%E6%96%B0%E6%9D%91%E9%83%BD%E6%9B%B4%E6%A1%88%E6%AF%8F%E5%9D%AA%E4%BC%B0%E9%80%BE50%E8%90%AC-%E7%82%BA%E4%BD%95%E7%A5%9D%E6%96%87%E5%AE%87%E8%AA%AA%E6%98%AF%E5%9C%B0%E6%9D%BF%E5%83%B9-%E8%B2%B7%E6%88%BF%E7%9D%A1%E8%A6%BA%E4%B9%9F%E8%B3%BA%E9%8C%A2-%E6%9C%892%E6%A2%9D%E4%BB%B6%E6%88%BF%E5%AD%90%E5%B0%B1%E4%BF%9D%E5%80%BC-060001711.html
- 92. [yahoo_tw] 焦點股：泰國廠稼動率近滿載，定穎投控緩慢增溫
-      https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E6%B3%B0%E5%9C%8B%E5%BB%A0%E7%A8%BC%E5%8B%95%E7%8E%87%E8%BF%91%E6%BB%BF%E8%BC%89-%E5%AE%9A%E7%A9%8E%E6%8A%95%E6%8E%A7%E7%B7%A9%E6%85%A2%E5%A2%9E%E6%BA%AB-055729563.html
- 93. [yahoo_tw] 【台股期指】1月台股期指漲942點
-      https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87-1%E6%9C%88%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87%E6%BC%B2942%E9%BB%9E-055717369.html
- 94. [yahoo_tw] 台股吹響反攻號角！終場飆768點、收復3萬8　台積電收2120元
-      https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E7%B5%82%E5%A0%B4%E9%A3%86768%E9%BB%9E-%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B62120%E5%85%83-055649232.html
- 95. [yahoo_tw] 【類股期指】1月電子期金融期齊漲
-      https://tw.stock.yahoo.com/news/%E9%A1%9E%E8%82%A1%E6%9C%9F%E6%8C%87-1%E6%9C%88%E9%9B%BB%E5%AD%90%E6%9C%9F%E9%87%91%E8%9E%8D%E6%9C%9F%E9%BD%8A%E6%BC%B2-055515646.html
- 96. [yahoo_tw] METR實測抓包Anthropic AI代理作弊瞞報 逾八成脫逃測試未被攔截
-      https://tw.stock.yahoo.com/news/metr%E5%AF%A6%E6%B8%AC%E6%8A%93%E5%8C%85anthropic-ai%E4%BB%A3%E7%90%86%E4%BD%9C%E5%BC%8A%E7%9E%9E%E5%A0%B1-%E9%80%BE%E5%85%AB%E6%88%90%E8%84%AB%E9%80%83%E6%B8%AC%E8%A9%A6%E6%9C%AA%E8%A2%AB%E6%94%94%E6%88%AA-055451048.html
- 97. [yahoo_tw] 【公告】陽明代子公司環明(上海)國際船務代理有限公司公告租入青島辦公室
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%99%BD%E6%98%8E%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%92%B0%E6%98%8E-%E4%B8%8A%E6%B5%B7-%E5%9C%8B%E9%9A%9B%E8%88%B9%E5%8B%99%E4%BB%A3%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%A7%9F%E5%85%A5%E9%9D%92%E5%B3%B6%E8%BE%A6%E5%85%AC%E5%AE%A4-055413770.html
- 98. [yahoo_tw] 【公告】陽明代子公司環明(上海)國際船務代理有限公司公告租入中山辦公室
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%99%BD%E6%98%8E%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%92%B0%E6%98%8E-%E4%B8%8A%E6%B5%B7-%E5%9C%8B%E9%9A%9B%E8%88%B9%E5%8B%99%E4%BB%A3%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%A7%9F%E5%85%A5%E4%B8%AD%E5%B1%B1%E8%BE%A6%E5%85%AC%E5%AE%A4-055311319.html
- 99. [yahoo_tw] 【公告】陽明代子公司環明(上海)國際船務代理有限公司公告租入上海辦公室
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%99%BD%E6%98%8E%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%92%B0%E6%98%8E-%E4%B8%8A%E6%B5%B7-%E5%9C%8B%E9%9A%9B%E8%88%B9%E5%8B%99%E4%BB%A3%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%A7%9F%E5%85%A5%E4%B8%8A%E6%B5%B7%E8%BE%A6%E5%85%AC%E5%AE%A4-055309559.html
-100. [yahoo_tw] 【公告】陽明代子公司環明(上海)國際船務代理有限公司公告租入廈門辦公室
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%99%BD%E6%98%8E%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%92%B0%E6%98%8E-%E4%B8%8A%E6%B5%B7-%E5%9C%8B%E9%9A%9B%E8%88%B9%E5%8B%99%E4%BB%A3%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%A7%9F%E5%85%A5%E5%BB%88%E9%96%80%E8%BE%A6%E5%85%AC%E5%AE%A4-055307316.html
-101. [yahoo_tw] 【公告】達麗參與「高雄市左營區部後段11地號等6筆土地(單元八)都市更新事業公開評選實施者案」，獲選為最優申請人
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%81%94%E9%BA%97%E5%8F%83%E8%88%87-%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E9%83%A8%E5%BE%8C%E6%AE%B511%E5%9C%B0%E8%99%9F%E7%AD%896%E7%AD%86%E5%9C%9F%E5%9C%B0-%E5%96%AE%E5%85%83%E5%85%AB-%E9%83%BD%E5%B8%82%E6%9B%B4%E6%96%B0%E4%BA%8B%E6%A5%AD%E5%85%AC%E9%96%8B%E8%A9%95%E9%81%B8%E5%AF%A6%E6%96%BD%E8%80%85%E6%A1%88-055305428.html
-102. [yahoo_tw] 【公告】瀚荃受邀參加群益金鼎證券舉辦之法人說明會
-      https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%80%9A%E8%8D%83%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E7%BE%A4%E7%9B%8A%E9%87%91%E9%BC%8E%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-055303023.html
-103. [yahoo_tw] 【台北股市】漲768.89點
-      https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2768-89%E9%BB%9E-054901770.html
-104. [yahoo_tw] 預售屋遲延交屋別傻等！何時能求償、解約？房仲揭3大時間關鍵
-      https://tw.stock.yahoo.com/news/%E9%A0%90%E5%94%AE%E5%B1%8B%E9%81%B2%E5%BB%B6%E4%BA%A4%E5%B1%8B%E5%88%A5%E5%82%BB%E7%AD%89%EF%BC%81%E4%BD%95%E6%99%82%E8%83%BD%E6%B1%82%E5%84%9F%E3%80%81%E8%A7%A3%E7%B4%84%EF%BC%9F%E6%88%BF%E4%BB%B2%E6%8F%AD3%E5%A4%A7%E6%99%82%E9%96%93%E9%97%9C%E9%8D%B5-054710857.html
-105. [yahoo_tw] SpaceX撤回FCC阻擋申請 加拿大低軌衛星Lightspeed美加市場放行
-      https://tw.stock.yahoo.com/news/spacex%E6%92%A4%E5%9B%9Efcc%E9%98%BB%E6%93%8B%E7%94%B3%E8%AB%8B-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9Flightspeed%E7%BE%8E%E5%8A%A0%E5%B8%82%E5%A0%B4%E6%94%BE%E8%A1%8C-054636733.html
-106. [yahoo_tw] 【櫃買盤後】漲0.28點
-      https://tw.stock.yahoo.com/news/%E6%AB%83%E8%B2%B7%E7%9B%A4%E5%BE%8C-%E6%BC%B20-28%E9%BB%9E-054559001.html
-107. [yahoo_tw] 技嘉AORUS電競筆電迎大改版 傳搭載次世代AMD晶片與RTX 50顯卡
-      https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89aorus%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB%E8%BF%8E%E5%A4%A7%E6%94%B9%E7%89%88-%E5%82%B3%E6%90%AD%E8%BC%89%E6%AC%A1%E4%B8%96%E4%BB%A3amd%E6%99%B6%E7%89%87%E8%88%87rtx-50%E9%A1%AF%E5%8D%A1-054508648.html
-108. [yahoo_tw] 行憲、元旦連假接力登場！高鐵自由座恐排隊逾1小時 交通部籲提前分流
-      https://tw.stock.yahoo.com/news/%E8%A1%8C%E6%86%B2-%E5%85%83%E6%97%A6%E9%80%A3%E5%81%87%E6%8E%A5%E5%8A%9B%E7%99%BB%E5%A0%B4-%E9%AB%98%E9%90%B5%E8%87%AA%E7%94%B1%E5%BA%A7%E6%81%90%E6%8E%92%E9%9A%8A%E9%80%BE1%E5%B0%8F%E6%99%82-%E4%BA%A4%E9%80%9A%E9%83%A8%E7%B1%B2%E6%8F%90%E5%89%8D%E5%88%86%E6%B5%81-054301117.html
-109. [yahoo_tw] 收復38K！台股收盤上漲768點 成交量急凍剩5700億
-      https://tw.stock.yahoo.com/news/%E6%94%B6%E5%BE%A938k-%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E4%B8%8A%E6%BC%B2768%E9%BB%9E-%E6%88%90%E4%BA%A4%E9%87%8F%E6%80%A5%E5%87%8D%E5%89%A95700%E5%84%84-054030113.html
-110. [yahoo_tw] 自行車與電子產品遭美列強迫勞動清單！經部：借鏡「巨大經驗」當產業後盾
-      https://tw.stock.yahoo.com/news/%E8%87%AA%E8%A1%8C%E8%BB%8A%E8%88%87%E9%9B%BB%E5%AD%90%E7%94%A2%E5%93%81%E9%81%AD%E7%BE%8E%E5%88%97%E5%BC%B7%E8%BF%AB%E5%8B%9E%E5%8B%95%E6%B8%85%E5%96%AE-%E7%B6%93%E9%83%A8-%E5%80%9F%E9%8F%A1-%E5%B7%A8%E5%A4%A7%E7%B6%93%E9%A9%97-%E7%95%B6%E7%94%A2%E6%A5%AD%E5%BE%8C%E7%9B%BE-054015363.html
-111. [yahoo_tw] 日本2年期公債標售平穩過關 投資人關注央行後續升息節奏
-      https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC2%E5%B9%B4%E6%9C%9F%E5%85%AC%E5%82%B5%E6%A8%99%E5%94%AE%E5%B9%B3%E7%A9%A9%E9%81%8E%E9%97%9C-%E6%8A%95%E8%B3%87%E4%BA%BA%E9%97%9C%E6%B3%A8%E5%A4%AE%E8%A1%8C%E5%BE%8C%E7%BA%8C%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F-054002780.html
-112. [yahoo_tw] 北車商場換老闆  耶誕市集登場逾40家品牌進駐
-      https://tw.stock.yahoo.com/news/%E5%8C%97%E8%BB%8A%E5%95%86%E5%A0%B4%E6%8F%9B%E8%80%81%E9%97%86-%E8%80%B6%E8%AA%95%E5%B8%82%E9%9B%86%E7%99%BB%E5%A0%B4%E9%80%BE40%E5%AE%B6%E5%93%81%E7%89%8C%E9%80%B2%E9%A7%90-053830984.html
-113. [yahoo_tw] 台泥砸近16億買回4.3萬張庫藏股！股價勁揚3.62%重返24.3元
-      https://tw.news.yahoo.com/%E5%8F%B0%E6%B3%A5%E7%A0%B8%E8%BF%9116%E5%84%84%E8%B2%B7%E5%9B%9E4-3%E8%90%AC%E5%BC%B5%E5%BA%AB%E8%97%8F%E8%82%A1-%E8%82%A1%E5%83%B9%E5%8B%81%E6%8F%9A3-62-%E9%87%8D%E8%BF%9424-053803946.html
-114. [yahoo_tw] Google Gemini驚傳故障 發出詭異胡言亂語嚇壞用戶
-      https://tw.stock.yahoo.com/news/google-gemini%E9%A9%9A%E5%82%B3%E6%95%85%E9%9A%9C-%E7%99%BC%E5%87%BA%E8%A9%AD%E7%95%B0%E8%83%A1%E8%A8%80%E4%BA%82%E8%AA%9E%E5%9A%87%E5%A3%9E%E7%94%A8%E6%88%B6-053358473.html
-115. [yahoo_tw] 美強迫勞動清單台三產業入列 經濟部重申高度重視勞權
-      https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%BC%B7%E8%BF%AB%E5%8B%9E%E5%8B%95%E6%B8%85%E5%96%AE%E5%8F%B0%E4%B8%89%E7%94%A2%E6%A5%AD%E5%85%A5%E5%88%97-%E7%B6%93%E6%BF%9F%E9%83%A8%E9%87%8D%E7%94%B3%E9%AB%98%E5%BA%A6%E9%87%8D%E8%A6%96%E5%8B%9E%E6%AC%8A-053141767.html
-116. [yahoo_tw] 〈焦點股〉東典光電搶進半導體供應鏈 爆量衝上漲停價進逼百元大關
-      https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E6%9D%B1%E5%85%B8%E5%85%89%E9%9B%BB%E6%90%B6%E9%80%B2%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%BE%9B%E6%87%89%E9%8F%88-%E7%88%86%E9%87%8F%E8%A1%9D%E4%B8%8A%E6%BC%B2%E5%81%9C%E5%83%B9%E9%80%B2%E9%80%BC%E7%99%BE%E5%85%83%E5%A4%A7%E9%97%9C-053040858.html
-117. [yahoo_tw] 川普面對晶片出口管制法案陷兩難　參院休會期開會防失效
-      https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E9%9D%A2%E5%B0%8D%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%99%B7%E5%85%A9%E9%9B%A3-%E5%8F%83%E9%99%A2%E4%BC%91%E6%9C%83%E6%9C%9F%E9%96%8B%E6%9C%83%E9%98%B2%E5%A4%B1%E6%95%88-052952700.html
-118. [yahoo_tw] ChatGPT市占跌破65% Gemini與Claude流量翻倍狂追
-      https://tw.stock.yahoo.com/news/chatgpt%E5%B8%82%E5%8D%A0%E8%B7%8C%E7%A0%B465-gemini%E8%88%87claude%E6%B5%81%E9%87%8F%E7%BF%BB%E5%80%8D%E7%8B%82%E8%BF%BD-052741444.html
-119. [yahoo_tw] 台經院孫明德：明年景氣要關注三個轉折點的衝擊
-      https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2%E5%AD%AB%E6%98%8E%E5%BE%B7-%E6%98%8E%E5%B9%B4%E6%99%AF%E6%B0%A3%E8%A6%81%E9%97%9C%E6%B3%A8%E4%B8%89%E5%80%8B%E8%BD%89%E6%8A%98%E9%BB%9E%E7%9A%84%E8%A1%9D%E6%93%8A-052550156.html
-120. [yahoo_tw] 微星品牌價值連三年成長，轉型AI獲國際矚目
-      https://tw.stock.yahoo.com/news/%E5%BE%AE%E6%98%9F%E5%93%81%E7%89%8C%E5%83%B9%E5%80%BC%E9%80%A3%E4%B8%89%E5%B9%B4%E6%88%90%E9%95%B7-%E8%BD%89%E5%9E%8Bai%E7%8D%B2%E5%9C%8B%E9%9A%9B%E7%9F%9A%E7%9B%AE-052432819.html
-121. [yahoo_tw] 輝達訂單遭取消引發二手拋售潮 數十億美元AI晶片抵押債券面臨風險
-      https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%A8%82%E5%96%AE%E9%81%AD%E5%8F%96%E6%B6%88%E5%BC%95%E7%99%BC%E4%BA%8C%E6%89%8B%E6%8B%8B%E5%94%AE%E6%BD%AE-%E6%95%B8%E5%8D%81%E5%84%84%E7%BE%8E%E5%85%83ai%E6%99%B6%E7%89%87%E6%8A%B5%E6%8A%BC%E5%82%B5%E5%88%B8%E9%9D%A2%E8%87%A8%E9%A2%A8%E9%9A%AA-052350565.html
-122. [yahoo_tw] 行憲紀念日、元旦連假接力登場！交通部啟動雙連假疏運計畫
-      https://tw.news.yahoo.com/%E8%A1%8C%E6%86%B2%E7%B4%80%E5%BF%B5%E6%97%A5-%E5%85%83%E6%97%A6%E9%80%A3%E5%81%87%E6%8E%A5%E5%8A%9B%E7%99%BB%E5%A0%B4-%E4%BA%A4%E9%80%9A%E9%83%A8%E5%95%9F%E5%8B%95%E9%9B%99%E9%80%A3%E5%81%87%E7%96%8F%E9%81%8B%E8%A8%88%E7%95%AB-052329848.html
-123. [yahoo_tw] 愛山林再攻基隆！攜手東森國際、宏匯　　投78億元開發七堵「一德新村」
-      https://tw.stock.yahoo.com/news/%E6%84%9B%E5%B1%B1%E6%9E%97%E5%86%8D%E6%94%BB%E5%9F%BA%E9%9A%86%EF%BC%81%E6%94%9C%E6%89%8B%E6%9D%B1%E6%A3%AE%E5%9C%8B%E9%9A%9B%E3%80%81%E5%AE%8F%E5%8C%AF-%E6%8A%9578%E5%84%84%E5%85%83%E9%96%8B%E7%99%BC%E4%B8%83%E5%A0%B5%E3%80%8C%E4%B8%80%E5%BE%B7%E6%96%B0%E6%9D%91%E3%80%8D-052018203.html
-124. [yahoo_tw] 美禁令爆晶片股大逃殺！這檔被點名遭錯殺 專家喊「該貪婪了」
-      https://tw.stock.yahoo.com/news/%E7%BE%8E%E7%A6%81%E4%BB%A4%E7%88%86%E6%99%B6%E7%89%87%E8%82%A1%E5%A4%A7%E9%80%83%E6%AE%BA-%E9%80%99%E6%AA%94%E8%A2%AB%E9%BB%9E%E5%90%8D%E9%81%AD%E9%8C%AF%E6%AE%BA-%E5%B0%88%E5%AE%B6%E5%96%8A-%E8%A9%B2%E8%B2%AA%E5%A9%AA%E4%BA%86-051850958.html
+ 96. [cnbc_top] AI is accelerating cyberattacks — experts warn of even more damage in 2027
+      https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+ 97. [cnbc_top] U.S., China extend trade truce by six months as Trump weighs AI chip export bill
+      https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+ 98. [cnbc_top] The controversial Rosebank oil field in Britain highlights a global energy tension
+      https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
+ 99. [cnbc_top] Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates
+      https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html
+100. [cnbc_top] Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts
+      https://www.cnbc.com/2026/12/23/trump-farm-bill.html
+101. [cnbc_top] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
+      https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
+102. [cnbc_top] Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation
+      https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html
+103. [cnbc_top] SK Hynix says it will invest $10 billion in AI, semiconductors
+      https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
+104. [cnbc_top] Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
+      https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html
+105. [cnbc_top] U.S. new home sales drop to more than four-year low in November
+      https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
+106. [cnbc_top] SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying
+      https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html
+107. [cnbc_top] Trump leaves open whether he’ll sign AI chip export control bill
+      https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
+108. [cnbc_top] Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows
+      https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html
+109. [cnbc_top] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
+      https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
+110. [cnbc_top] Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children
+      https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html
+111. [cnbc_top] Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more
+      https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html
+112. [cnbc_top] Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027
+      https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html
+113. [cnbc_top] Earn 4% with this CD and take your money out whenever you want
+      https://www.cnbc.com/select/marcus-no-penalty-cd/
+114. [cnbc_top] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
+      https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
+115. [cnbc_top] SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits
+      https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
+116. [cnbc_top] States launch home energy rebates after hiatus — some consumers can get $14,000 or more
+      https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
+117. [cnbc_top] UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
+      https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html
+118. [cnbc_top] A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race
+      https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html
+119. [cnbc_top] ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
+      https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議

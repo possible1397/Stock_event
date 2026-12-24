@@ -1,22 +1,24 @@
 📊 事件驅動選股日報 2026-12-24
 ════════════════════════════════
-掃描 124 則新聞  |  偵測 10 個事件
+掃描 119 則新聞  |  偵測 8 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
-**【重點提要】**
-* **AI 發展與監管關注**：業界高層對 AI 智慧超越人類與自主代理（agent）潛在風險發出警示，同時相關企業估值與市場熱度持續受到法人高度關注。
-* **美中貿易暫時緩解**：美中貿易休兵期延長六個月，激勵亞洲股市與科技股反彈，舒緩市場對於地緣政治與貿易摩擦的短期擔憂。
-* **貨幣政策與利率走向**：日本央行關注 AI 等因素對升息節奏的影響，公債標售平穩；加密貨幣與總體經濟則持續評估未來利率循環的長期考驗。
-* **原物料與終端需求修正**：國際油價持續走跌，反映市場對中東風險與實體經濟需求的權衡，部分傳統產業與石化供應鏈對後市看法轉趨審慎。
-* **房市與總體景氣訊號**：美國 11 月新屋銷售創四年多來新低，台灣智庫也指出明年景氣將面臨多重轉折點，突顯實體經濟動能放緩的風險。
+**【今日盤勢與焦點速報】**
 
-**【具體總結】**
-今日盤勢受美中貿易休兵延長與科技股反彈激勵，帶動亞洲市場情緒回穩；然而，美國房市數據走弱與國際油價下跌，凸顯實體經濟與終端需求仍存隱憂。整體資金在 AI 長期成長題材與總體景氣轉弱的疑慮間拉鋸，投資人持續密切關注全球央行貨幣政策動向及貿易局勢的後續變化。
+【重點提要】
+* **AI 發展與監管隱憂**：OpenAI 執行長示警 AI 智慧超越人類及自主代理潛在風險，同時 Anthropic 獲得市場高度關注，相關供應鏈與題材持續牽動科技股神經。
+* **美中貿易協議延長**：美中雙方同意將貿易休兵期延長六個月，但中國指控美方濫用出口管制，引發亞洲稀土等相關族群股價拉回。
+* **通膨與升息預期升溫**：美國核心 PCE 數據走高推升聯準會升息預期，國內亦面臨央行預防性升息壓力，高槓桿投資族群面臨資產調節。
+* **記憶體市況分歧與板塊變動**：整體 DRAM 長期供需面臨轉向疑慮，但 HBM 市占競爭激烈，封測廠看好委外需求並積極爭取調漲報價。
+* **全球景氣指標趨緩**：美國 11 月新屋銷售創四年多來新低，中國則持續面臨高失業與經濟轉弱壓力，增添全球總體經濟不確定性。
+
+【具體總結】
+今日盤勢受美中貿易短暫休兵、通膨數據升溫及升息預期夾擊，加上歐美房市與總經數據顯示景氣放緩，市場觀望氣氛濃厚。科技板塊雖持續聚焦 AI 發展與記憶體封測需求，但在總體經濟隱憂與利率政策變數下，資金動向更趨審慎，盤勢呈現高檔震盪整理格局。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】24 則  🟢高信心
+【AI熱潮】22 則  🟢高信心
   ▸ AI is getting smarter than people, Sam Altman warns — as he 
     https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
   ▸ Anthropic’s stock jumps 10% as analysts chart a path to more
@@ -24,79 +26,77 @@
   ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
     https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
 
-【關稅/貿易戰】6 則  🟢高信心
+【關稅/貿易戰】11 則  🟢高信心
   ▸ U.S. and China extend trade truce by six months as tensions 
     https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
-  ▸ Asian markets climb on tech rebound, six-month U.S.-China tr
-    https://seekingalpha.com/news/4686518-asian-markets-climb-on-tech-rebound-six-month-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-  ▸ Asia stocks gain as U.S.-China trade truce extension lifts s
-    https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642
+  ▸ China accuses U.S. of abusing trade remedies and export cont
+    https://seekingalpha.com/news/4686520-china-accuses-us-of-abusing-trade-remedies-and-export-controls-in-2026-wto-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Asia rare earth stocks fall as U.S.-China trade truce extens
+    https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679
 
-【升息】3 則  🟢高信心
-  ▸ Bank of Japan highlights AI as key factor affecting rate-hik
-    https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653
-  ▸ Bitcoin's four-year cycle faces a major test in 2027 as rate
-    https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
-  ▸ 日本2年期公債標售平穩過關 投資人關注央行後續升息節奏
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC2%E5%B9%B4%E6%9C%9F%E5%85%AC%E5%82%B5%E6%A8%99%E5%94%AE%E5%B9%B3%E7%A9%A9%E9%81%8E%E9%97%9C-%E6%8A%95%E8%B3%87%E4%BA%BA%E9%97%9C%E6%B3%A8%E5%A4%AE%E8%A1%8C%E5%BE%8C%E7%BA%8C%E5%8D%87%E6%81%AF%E7%AF%80%E5%A5%8F-054002780.html
+【升息】4 則  🟢高信心
+  ▸ 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
+  ▸ 台經院：央行預防性升息 高槓桿投資族在股、房市消風中
+    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2-%E5%A4%AE%E8%A1%8C%E9%A0%90%E9%98%B2%E6%80%A7%E5%8D%87%E6%81%AF-%E9%AB%98%E6%A7%93%E6%A1%BF%E6%8A%95%E8%B3%87%E6%97%8F%E5%9C%A8%E8%82%A1-%E6%88%BF%E5%B8%82%E6%B6%88%E9%A2%A8%E4%B8%AD-071110902.html
+  ▸ 日銀升息難救日圓頹勢　學者估後續回升空間有限
+    https://money.udn.com/money/story/5612/9960427
 
-【油價下降】2 則  🟢高信心
-  ▸ Oil extends losses as traders weigh Middle East risks agains
-    https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605
-  ▸ 油價下跌、客戶需求轉趨觀望 和益審慎看明年營運
-    https://money.udn.com/money/story/5612/9960098
+【記憶體漲價】3 則  🟢高信心
+  ▸ 全球DRAM供需前景現分歧 市調機構預估明年轉向供過於求3%
+    https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83dram%E4%BE%9B%E9%9C%80%E5%89%8D%E6%99%AF%E7%8F%BE%E5%88%86%E6%AD%A7-%E5%B8%82%E8%AA%BF%E6%A9%9F%E6%A7%8B%E9%A0%90%E4%BC%B0%E6%98%8E%E5%B9%B4%E8%BD%89%E5%90%91%E4%BE%9B%E9%81%8E%E6%96%BC%E6%B1%823-072026041.html
+  ▸ HBM 龍頭明年恐換人！TrendForce 估三星超車 SK 海力士 市占衝四成
+    https://money.udn.com/money/story/5612/9960386
+  ▸ 華東法說會／看好明年營運更旺 DRAM 封測委外需求升溫、爭取調漲報價
+    https://money.udn.com/money/story/5612/9960369
 
 【景氣轉弱】2 則  🟢高信心
+  ▸ 經濟愈差 社會愈靜？中國高失業下的集體沉默
+    https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E6%84%88%E5%B7%AE-%E7%A4%BE%E6%9C%83%E6%84%88%E9%9D%9C-%E4%B8%AD%E5%9C%8B%E9%AB%98%E5%A4%B1%E6%A5%AD%E4%B8%8B%E7%9A%84%E9%9B%86%E9%AB%94%E6%B2%89%E9%BB%98-074710268.html
   ▸ U.S. new home sales drop to more than four-year low in Novem
     https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html
-  ▸ 台經院孫明德：明年景氣要關注三個轉折點的衝擊
-    https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%B6%93%E9%99%A2%E5%AD%AB%E6%98%8E%E5%BE%B7-%E6%98%8E%E5%B9%B4%E6%99%AF%E6%B0%A3%E8%A6%81%E9%97%9C%E6%B3%A8%E4%B8%89%E5%80%8B%E8%BD%89%E6%8A%98%E9%BB%9E%E7%9A%84%E8%A1%9D%E6%93%8A-052550156.html
 
-【記憶體漲價】1 則  🟡單篇
-  ▸ SK hynix commits $10B to AI and semiconductor investments in
-    https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-
-【戰爭升溫】1 則  🟡單篇
-  ▸ SpaceX says it found ‘extensive’ unauthorized drone use by U
-    https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
-
-【政策補助】1 則  🟡單篇
-  ▸ States launch home energy rebates after hiatus — some consum
-    https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
-
-【通膨上升】1 則  🟡單篇
+【通膨上升】2 則  🟢高信心
+  ▸ 美核心PCE升至3.4% Fed升息預期仍高！台指期漲幅收斂
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%A0%B8%E5%BF%83pce%E5%8D%87%E8%87%B33-4-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%BB%8D%E9%AB%98-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2%E5%B9%85%E6%94%B6%E6%96%82-073846872.html
   ▸ Core inflation accelerated to a three-year high, Fed’s prefe
     https://www.cnbc.com/2026/12/23/pce-inflation-november.html
 
-【美元升值】1 則  🟡單篇
-  ▸ 新台幣午盤貶1.5分　暫收33.111元
-    https://money.udn.com/money/story/5612/9959937
+【政策補助】2 則  🟢高信心
+  ▸ 普發一萬兩院交鋒！立院：要法律依據 政院：不用透過法律
+    https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC-%E8%90%AC%E5%85%A9%E9%99%A2%E4%BA%A4%E9%8B%92-%E7%AB%8B%E9%99%A2-%E8%A6%81%E6%B3%95%E5%BE%8B%E4%BE%9D%E6%93%9A-%E6%94%BF%E9%99%A2-071618686.html
+  ▸ States launch home energy rebates after hiatus — some consum
+    https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html
+
+【油價下降】1 則  🟡單篇
+  ▸ Oil falls on Trump comments ruling out immediate Iran action
+    https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 2880.TW      +3.4  金融｜升息、戰爭升溫
- 2. 2881.TW      +3.4  金融｜升息、戰爭升溫
- 3. 2882.TW      +3.4  金融｜升息、戰爭升溫
- 4. 2884.TW      +3.4  金融｜升息、戰爭升溫
- 5. 2886.TW      +3.4  金融｜升息、戰爭升溫
- 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
- 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
- 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
- 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
-10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 1. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 2. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 3. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 4. 3017.TW      +3.0  AI伺服器｜AI熱潮
+ 5. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+ 6. 2408.TW      +2.5  記憶體｜記憶體漲價
+ 7. 3260.TW      +2.5  記憶體｜記憶體漲價
+ 8. 3576.TWO     +2.5  綠能｜政策補助
+ 9. 6443.TW      +2.5  綠能｜政策補助
+10. 3691.TW      +2.5  綠能｜政策補助
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2515.TW      -3.0  建材營造｜升息
- 2. 5534.TW      -3.0  建材營造｜升息
- 3. 2504.TW      -3.0  建材營造｜升息
- 4. 2317.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
- 5. 2327.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
- 6. 3037.TW      -3.0  電子零組件｜關稅/貿易戰、景氣轉弱
- 7. 2901.TW      -2.1  休閒娛樂｜戰爭升溫
- 8. 9941.TW      -2.1  休閒娛樂｜戰爭升溫
- 9. 2330.TW      -2.1  半導體｜AI熱潮、關稅/貿易戰
-10. 2454.TW      -2.1  半導體｜AI熱潮、關稅/貿易戰
+ 1. 2317.TW      -4.2  電子零組件｜關稅/貿易戰、記憶體漲價
+ 2. 2327.TW      -4.2  電子零組件｜關稅/貿易戰、記憶體漲價
+ 3. 3037.TW      -4.2  電子零組件｜關稅/貿易戰、記憶體漲價
+ 4. 2330.TW      -3.2  半導體｜AI熱潮、關稅/貿易戰
+ 5. 2454.TW      -3.2  半導體｜AI熱潮、關稅/貿易戰
+ 6. 2303.TW      -3.2  半導體｜AI熱潮、關稅/貿易戰
+ 7. 3711.TW      -3.2  半導體｜AI熱潮、關稅/貿易戰
+ 8. 2515.TW      -3.0  建材營造｜升息
+ 9. 5534.TW      -3.0  建材營造｜升息
+10. 2504.TW      -3.0  建材營造｜升息
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
