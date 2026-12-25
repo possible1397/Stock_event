@@ -1,19 +1,19 @@
 📊 事件驅動選股日報 2026-12-25
 ════════════════════════════════
-掃描 114 則新聞  |  偵測 10 個事件
+掃描 114 則新聞  |  偵測 9 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
 **【今日盤勢與焦點速報】**
 
 【重點提要】
-* **美中科技角力升溫**：美國將簽署法案進一步限制中國取得AI晶片，引發中國稀土類股逆勢走揚，地緣政治與供應鏈風險持續干擾市場情緒。
-* **記憶體需求強勁**：受惠於AI應用擴張，三星、SK海力士與美光等大廠積極備戰搶貨熱戰，相關台廠供應鏈同步備受市場關注。
-* **中國祭出穩市政策**：面對民間投資降幅擴大與景氣轉弱隱憂，中國央行與證監會高層會談並計畫擴大財政支出，力求提振經濟與資本市場信心。
-* **供應鏈庫存壓力浮現**：美國晶片出口管制趨嚴，使部分台廠在帳上庫存與資金調度上面臨逐漸增高的壓力。
+* **美中科技角力升溫**：美國持續推動限制中國獲取AI晶片的法案，牽動全球半導體供應鏈與相關科技類股表現。
+* **地緣政治風險分化**：俄烏戰局與中東情勢持續牽動市場神經，同時帶動國防軍工與反無人機系統等防禦性產業的資金關注。
+* **記憶體產業供需熱絡**：大廠積極布局AI與半導體投資，帶動搶貨熱戰，使相關供應鏈成為盤面焦點。
+* **宏觀政策動向觀望**：市場聚焦美國聯準會（Fed）會議紀錄與歐洲央行官員談話，評估後續利率路徑與經濟動能。
 
 【具體總結】
-今日盤勢主要受到美中科技戰升溫及AI需求續強的雙重夾擊。一方面，晶片禁令擴大與供應鏈庫存壓力為市場增添不確定性；另一方面，記憶體熱潮與中國頻發的穩市補助政策則為部分產業提供支撐。整體資金在科技防禦與政策受惠板塊間快速流動，市場觀望氣氛濃厚。
+今日盤勢主要受美中科技管制升溫、地緣政治風險及記憶體產業熱潮交織影響。科技與半導體族群在政策與需求雙重夾擊下震盪，而宏觀貨幣政策走向不明亦使資金趨於審慎。整體而言，市場正密切評估地緣政治與貿易壁壘對全球供應鏈及企業獲利帶來的潛在衝擊。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
@@ -22,48 +22,50 @@
     https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063
   ▸ Trump to sign bill restricting China’s access to AI chips; B
     https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996
-  ▸ Chinese rare earth stocks rally as U.S. chip curbs raise ret
-    https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061
+  ▸ An inside look at OpenAI’s viral wedding of AI agents: ‘Thes
+    https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories
 
-【關稅/貿易戰】11 則  🟢高信心
-  ▸ What has Trump said on bill passed by Congress to restrict C
-    https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063
+【關稅/貿易戰】8 則  🟢高信心
   ▸ Trump to sign bill restricting China’s access to AI chips; B
     https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996
-  ▸ Chinese rare earth stocks rally as U.S. chip curbs raise ret
-    https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061
-
-【記憶體漲價】3 則  🟢高信心
-  ▸ 記憶體搶貨熱戰 三星、SK海力士、美光都有動作 台廠受惠
-    https://money.udn.com/money/story/5612/9961346
-  ▸ SK Hynix says it will invest $10 billion in AI, semiconducto
-    https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
-  ▸ 日本品牌推入門電競筆電 罕見支援擴充至 64GB 記憶體
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC%E5%93%81%E7%89%8C%E6%8E%A8%E5%85%A5%E9%96%80%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB-%E7%BD%95%E8%A6%8B%E6%94%AF%E6%8F%B4%E6%93%B4%E5%85%85%E8%87%B3-64gb-%E8%A8%98%E6%86%B6%E9%AB%94-044152873.html
-
-【政策補助】2 則  🟢高信心
-  ▸ China plans to boost spending next year to prop up economy
-    https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062
-  ▸ 釋放穩市訊息　中國央行行長、證監會主席會談
-    https://tw.stock.yahoo.com/news/%E9%87%8B%E6%94%BE%E7%A9%A9%E5%B8%82%E8%A8%8A%E6%81%AF-%E4%B8%AD%E5%9C%8B%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%B7-%E8%AD%89%E7%9B%A3%E6%9C%83%E4%B8%BB%E5%B8%AD%E6%9C%83%E8%AB%87-032637017.html
-
-【景氣轉弱】2 則  🟢高信心
+  ▸ China stocks head for worst week in two months as tighter US
+    https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html
   ▸ 美國晶片出口管制趨嚴　台廠帳上庫存與資金壓力漸增
     https://money.udn.com/money/story/5612/9962030
-  ▸ 民間投資降幅持續擴大　中國激發投資活力措施不斷
-    https://tw.stock.yahoo.com/news/%E6%B0%91%E9%96%93%E6%8A%95%E8%B3%87%E9%99%8D%E5%B9%85%E6%8C%81%E7%BA%8C%E6%93%B4%E5%A4%A7-%E4%B8%AD%E5%9C%8B%E6%BF%80%E7%99%BC%E6%8A%95%E8%B3%87%E6%B4%BB%E5%8A%9B%E6%8E%AA%E6%96%BD%E4%B8%8D%E6%96%B7-032643784.html
+
+【戰爭升溫】5 則  🟢高信心
+  ▸ 俄烏首波停火最後一日 烏南遇襲4傷、克里米亞大橋恢復通車
+    https://tw.news.yahoo.com/%E4%BF%84%E7%83%8F%E9%A6%96%E6%B3%A2%E5%81%9C%E7%81%AB%E6%9C%80%E5%BE%8C-%E6%97%A5-%E7%83%8F%E5%8D%97%E9%81%87%E8%A5%B24%E5%82%B7-%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9E%E5%A4%A7%E6%A9%8B%E6%81%A2%E5%BE%A9%E9%80%9A%E8%BB%8A-073516579.html
+  ▸ 伊拉克「真主黨旅」車輛事件釀至少5死 事發原因各執一詞
+    https://tw.news.yahoo.com/%E4%BC%8A%E6%8B%89%E5%85%8B-%E7%9C%9F%E4%B8%BB%E9%BB%A8%E6%97%85-%E8%BB%8A%E8%BC%9B%E4%BA%8B%E4%BB%B6%E9%87%80%E8%87%B3%E5%B0%915%E6%AD%BB-%E4%BA%8B%E7%99%BC%E5%8E%9F%E5%9B%A0%E5%90%84%E5%9F%B7-%E8%A9%9E-055741835.html
+  ▸ 美軍砸5億美元採購反無人機系統 Ondas盤中股價上揚2%
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%BB%8D%E7%A0%B85%E5%84%84%E7%BE%8E%E5%85%83%E6%8E%A1%E8%B3%BC%E5%8F%8D%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%B3%BB%E7%B5%B1-ondas%E7%9B%A4%E4%B8%AD%E8%82%A1%E5%83%B9%E4%B8%8A%E6%8F%9A2-054439542.html
+
+【記憶體漲價】4 則  🟢高信心
+  ▸ SK Hynix says it will invest $10 billion in AI, semiconducto
+    https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html
+  ▸ 記憶體搶貨熱戰 三星、SK海力士、美光都有動作 台廠受惠
+    https://money.udn.com/money/story/5612/9961346
+  ▸ DDR5現貨價自高點回跌17% 零售套裝記憶體價格仍居高不下
+    https://tw.stock.yahoo.com/news/ddr5%E7%8F%BE%E8%B2%A8%E5%83%B9%E8%87%AA%E9%AB%98%E9%BB%9E%E5%9B%9E%E8%B7%8C17-%E9%9B%B6%E5%94%AE%E5%A5%97%E8%A3%9D%E8%A8%98%E6%86%B6%E9%AB%94%E5%83%B9%E6%A0%BC%E4%BB%8D%E5%B1%85%E9%AB%98%E4%B8%8D%E4%B8%8B-080911802.html
+
+【升息】2 則  🟢高信心
+  ▸ Investors eye Fed minutes to close out volatile US stocks ye
+    https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739
+  ▸ 能源衝擊拉扯歐洲經濟 歐洲央行官員暗示下回擬暫停升息
+    https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E8%A1%9D%E6%93%8A%E6%8B%89%E6%89%AF%E6%AD%90%E6%B4%B2%E7%B6%93%E6%BF%9F-%E6%AD%90%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%AE%98%E5%93%A1%E6%9A%97%E7%A4%BA%E4%B8%8B%E5%9B%9E%E6%93%AC%E6%9A%AB%E5%81%9C%E5%8D%87%E6%81%AF-065750929.html
+
+【景氣轉弱】2 則  🟢高信心
+  ▸ China plans to boost spending next year to prop up economy
+    https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062
+  ▸ 美國晶片出口管制趨嚴　台廠帳上庫存與資金壓力漸增
+    https://money.udn.com/money/story/5612/9962030
 
 【通膨上升】2 則  🟢高信心
   ▸ 科技通膨延續 高盛：PC 價明年再漲 10%
     https://money.udn.com/money/story/5612/9961340
   ▸ 通膨高壓嚇跑買家 美國零售商砍包裝換產地力求凍漲
     https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E9%AB%98%E5%A3%93%E5%9A%87%E8%B7%91%E8%B2%B7%E5%AE%B6-%E7%BE%8E%E5%9C%8B%E9%9B%B6%E5%94%AE%E5%95%86%E7%A0%8D%E5%8C%85%E8%A3%9D%E6%8F%9B%E7%94%A2%E5%9C%B0%E5%8A%9B%E6%B1%82%E5%87%8D%E6%BC%B2-041842044.html
-
-【戰爭升溫】2 則  🟢高信心
-  ▸ 美軍砸5億美元採購反無人機系統 Ondas盤中股價上揚2%
-    https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%BB%8D%E7%A0%B85%E5%84%84%E7%BE%8E%E5%85%83%E6%8E%A1%E8%B3%BC%E5%8F%8D%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%B3%BB%E7%B5%B1-ondas%E7%9B%A4%E4%B8%AD%E8%82%A1%E5%83%B9%E4%B8%8A%E6%8F%9A2-054439542.html
-  ▸ 受伊朗戰事衝擊能源供應 西方八大石油巨擘今年獲利估突破2,100億美元
-    https://tw.stock.yahoo.com/news/%E5%8F%97%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E8%A1%9D%E6%93%8A%E8%83%BD%E6%BA%90%E4%BE%9B%E6%87%89-%E8%A5%BF%E6%96%B9%E5%85%AB%E5%A4%A7%E7%9F%B3%E6%B2%B9%E5%B7%A8%E6%93%98%E4%BB%8A%E5%B9%B4%E7%8D%B2%E5%88%A9%E4%BC%B0%E7%AA%81%E7%A0%B42-100%E5%84%84%E7%BE%8E%E5%85%83-044040095.html
 
 【美元升值】1 則  🟡單篇
   ▸ 美日利差難以收斂 日圓兌美元連三日走貶恐弱至2027年
@@ -73,19 +75,15 @@
   ▸ 受伊朗戰事衝擊能源供應 西方八大石油巨擘今年獲利估突破2,100億美元
     https://tw.stock.yahoo.com/news/%E5%8F%97%E4%BC%8A%E6%9C%97%E6%88%B0%E4%BA%8B%E8%A1%9D%E6%93%8A%E8%83%BD%E6%BA%90%E4%BE%9B%E6%87%89-%E8%A5%BF%E6%96%B9%E5%85%AB%E5%A4%A7%E7%9F%B3%E6%B2%B9%E5%B7%A8%E6%93%98%E4%BB%8A%E5%B9%B4%E7%8D%B2%E5%88%A9%E4%BC%B0%E7%AA%81%E7%A0%B42-100%E5%84%84%E7%BE%8E%E5%85%83-044040095.html
 
-【升息】1 則  🟡單篇
-  ▸ 華爾街押注聯準會2027年利率走向分歧擴大！最鷹派與最鴿派預測差125個基點
-    https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%88%BE%E8%A1%97%E6%8A%BC%E6%B3%A8%E8%81%AF%E6%BA%96%E6%9C%832027%E5%B9%B4%E5%88%A9%E7%8E%87%E8%B5%B0%E5%90%91%E5%88%86%E6%AD%A7%E6%93%B4%E5%A4%A7-%E6%9C%80%E9%B7%B9%E6%B4%BE%E8%88%87%E6%9C%80%E9%B4%BF%E6%B4%BE%E9%A0%90%E6%B8%AC%E5%B7%AE125%E5%80%8B%E5%9F%BA%E9%BB%9E-035003149.html
-
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +7.7  油電燃氣｜通膨上升、戰爭升溫
- 2. 8917.TW      +7.7  油電燃氣｜通膨上升、戰爭升溫
- 3. 2880.TW      +3.4  金融｜戰爭升溫、升息
- 4. 2881.TW      +3.4  金融｜戰爭升溫、升息
- 5. 2882.TW      +3.4  金融｜戰爭升溫、升息
- 6. 2884.TW      +3.4  金融｜戰爭升溫、升息
- 7. 2886.TW      +3.4  金融｜戰爭升溫、升息
+ 1. 6505.TW      +7.7  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +7.7  油電燃氣｜戰爭升溫、通膨上升
+ 3. 2880.TW      +4.0  金融｜戰爭升溫、升息
+ 4. 2881.TW      +4.0  金融｜戰爭升溫、升息
+ 5. 2882.TW      +4.0  金融｜戰爭升溫、升息
+ 6. 2884.TW      +4.0  金融｜戰爭升溫、升息
+ 7. 2886.TW      +4.0  金融｜戰爭升溫、升息
  8. 2382.TW      +3.0  AI伺服器｜AI熱潮
  9. 2356.TW      +3.0  AI伺服器｜AI熱潮
 10. 2308.TW      +3.0  AI伺服器｜AI熱潮
@@ -101,7 +99,7 @@
  7. 3037.TW      -4.2  電子零組件｜關稅/貿易戰、記憶體漲價
  8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
  9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
-10. 2515.TW      -2.1  建材營造｜升息
+10. 2515.TW      -3.0  建材營造｜升息
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
