@@ -1,0 +1,82 @@
+📊 事件驅動選股日報 2026-12-28
+════════════════════════════════
+掃描 109 則新聞  |  偵測 7 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】
+* **AI 供應鏈持續推進**：記憶體大廠量產高階 HBM4E，反映 AI 硬體規格升級與技術競賽加速，相關半導體與設備產業持續受市場關注。
+* **地緣政治風險升溫**：中東衝突擴大及美洲潛在局勢緊張，引發市場對區域安全與供應鏈干擾的擔憂。
+* **全球景氣復甦力道放緩**：中國與日本最新經濟數據顯示工業利潤與零售成長放緩，國內亦受股災影響致消費者信心連續下降，增添出口與景氣不確定性。
+* **原物料與貨幣政策變數**：美伊談話預期使油價回落，搭配市場對聯準會政策走向的討論，牽動全球資金配置與避險情緒。
+
+【具體總結】
+今日市場同時受到 AI 技術深化、地緣政治衝突升溫及亞洲主要經濟體數據走弱的夾擊。儘管 AI 供應鏈維持動能，但景氣放緩疑慮與區域衝突使整體市場避險情緒上升，資金在科技創新與防禦性資產間快速拉鋸，盤勢預料維持震盪格局。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】13 則  🟢高信心
+  ▸ SK hynix begins mass production of 8-High HBM4E with over 16
+    https://seekingalpha.com/news/4686764-k-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
+    https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+  ▸ China submits draft AI law to top legislature for first revi
+    https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269
+
+【戰爭升溫】5 則  🟢高信心
+  ▸ Lawmakers recoil from potential war with Cuba, as Trump inte
+    https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html
+  ▸ Pro-Netanyahu protesters clash with Israeli police, set fire
+    https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html
+  ▸ Israel launches wave of strikes on eastern Lebanon, after ki
+    https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html
+
+【景氣轉弱】4 則  🟢高信心
+  ▸ China's industrial profit growth slows sharply in November; 
+    https://seekingalpha.com/news/4686762-china-industrial-profit-growth-slows-sharply-in-november-jan-nov-fdi-drops-46-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ Japan retail sales slow to 2.2% Y/Y in November; industrial 
+    https://seekingalpha.com/news/4686761-japan-retail-sales-slow-to-22-yy-in-november-industrial-production-ticks-up-02-mm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+  ▸ 股災拖累消費者信心指數連3降　學者揭明年AI出口2變數
+    https://money.udn.com/money/story/5612/9966196
+
+【油價下降】1 則  🟡單篇
+  ▸ Brent futures edge lower as hopes of US-Iran talks offset ta
+    https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234
+
+【降息】1 則  🟡單篇
+  ▸ The Federal Reserve is the 'most dangerous enemy' of the U.S
+    https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
+
+【記憶體漲價】1 則  🟡單篇
+  ▸ 華東本業轉盈　AI帶動傳統DRAM委外需求，產能利用率維持高檔
+    https://tw.stock.yahoo.com/news/%E8%8F%AF%E6%9D%B1%E6%9C%AC%E6%A5%AD%E8%BD%89%E7%9B%88-ai%E5%B8%B6%E5%8B%95%E5%82%B3%E7%B5%B1dram%E5%A7%94%E5%A4%96%E9%9C%80%E6%B1%82-%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87%E7%B6%AD%E6%8C%81%E9%AB%98%E6%AA%94-063942442.html
+
+【美元升值】1 則  🟡單篇
+  ▸ 孟加拉商業銀行美元告急 年底面臨 5 億美元政府進口債務結算
+    https://tw.stock.yahoo.com/news/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%95%86%E6%A5%AD%E9%8A%80%E8%A1%8C%E7%BE%8E%E5%85%83%E5%91%8A%E6%80%A5-%E5%B9%B4%E5%BA%95%E9%9D%A2%E8%87%A8-5-%E5%84%84%E7%BE%8E%E5%85%83%E6%94%BF%E5%BA%9C%E9%80%B2%E5%8F%A3%E5%82%B5%E5%8B%99%E7%B5%90%E7%AE%97-061431638.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 2344.TW      +6.5  半導體/記憶體｜AI熱潮、景氣轉弱
+ 2. 2330.TW      +4.7  半導體｜AI熱潮、景氣轉弱
+ 3. 2454.TW      +4.7  半導體｜AI熱潮、景氣轉弱
+ 4. 2303.TW      +4.7  半導體｜AI熱潮、景氣轉弱
+ 5. 3711.TW      +4.7  半導體｜AI熱潮、景氣轉弱
+ 6. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 7. 2356.TW      +3.0  AI伺服器｜AI熱潮
+ 8. 2308.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 3017.TW      +3.0  AI伺服器｜AI熱潮
+10. 6669.TWO     +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2317.TW      -3.1  電子零組件｜景氣轉弱、記憶體漲價
+ 2. 2327.TW      -3.1  電子零組件｜景氣轉弱、記憶體漲價
+ 3. 3037.TW      -3.1  電子零組件｜景氣轉弱、記憶體漲價
+ 4. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 5. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
