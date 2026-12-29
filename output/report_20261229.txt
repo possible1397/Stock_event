@@ -1,23 +1,23 @@
 📊 事件驅動選股日報 2026-12-29
 ════════════════════════════════
-掃描 116 則新聞  |  偵測 9 個事件
+掃描 118 則新聞  |  偵測 9 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
 **【今日盤勢與焦點速報】**
 
 【重點提要】
-* **AI 發展與出口管制**：AI 應用風險持續引發關注，加上美中晶片出口管制措施再度加碼，牽動全球半導體與高科技供應鏈走向。
-* **地緣政治與能源供應**：中東局勢與荷姆茲海峽控制權爭議升溫，引發市場對油價波動與能源供應穩定的擔憂。
-* **國際貿易與關稅變動**：中國宣布調降部分商品進口關稅，同時美國持續祭出貿易與關稅壁壘，影響太陽能及科技等相關產業展望。
-* **記憶體市況修正**：研調機構指出，受終端需求及雲端大廠動向影響，記憶體漲勢面臨收斂，明年首季 DRAM 漲幅恐趨緩且 NAND Flash 面臨下跌壓力。
+* **AI與出口管制深化**：AI技術自主性與潛在風險持續受到關注，同時針對中國的晶片與技術出口管制範圍擴大，牽動全球半導體與科技供應鏈布局。
+* **地緣政治與能源動盪**：美古關係緊張與荷姆茲海峽情勢牽動油價走勢，地緣政治風險升溫增加能源市場的波動性。
+* **通膨壓力與民生成本**：國內餐飲服務業面臨成本上升壓力相繼調漲，反映出中小企業在缺工與原物料成本夾擊下的營運挑戰。
+* **內需政策補助討論**：商總積極爭取將普發現金改以「消費券」常態化發放，藉此提振內需市場，相關政策動向備受市場關注。
 
 【具體總結】
-今日市場焦點集中於地緣政治緊張帶動的能源疑慮、美中科技與貿易壁壘升級，以及記憶體市況出現漲勢收斂訊號。多空交織下，整體盤勢波動加劇，資金在防禦性資產與科技股之間快速調配，市場正審慎評估總體經濟與產業供需的最新變化。
+今日市場焦點集中於科技出口管制、地緣政治風險引發的能源波動，以及國內面臨的通膨與內需政策討論。整體而言，外部政經變數增加使資金趨於審慎，而國內則在成本壓力與內需振興政策交織下，牽動相關產業的營運表現與市場資金流向。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】14 則  🟢高信心
+【AI熱潮】15 則  🟢高信心
   ▸ ‘This keeps me awake at night’: Could rogue AI agents empty 
     https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
   ▸ Sound smart this holiday season with these conversation star
@@ -25,29 +25,25 @@
   ▸ It’s not just chips — how new controls on exports to China c
     https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories
 
-【戰爭升溫】6 則  🟢高信心
+【戰爭升溫】5 則  🟢高信心
+  ▸ European shares climb as Cuba does not retaliate to US strik
+    https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795
   ▸ Trump says Cuba posed ‘direct threat to our homeland’ after 
     https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html
   ▸ Trump says U.S. has 'total control' of Hormuz as Iran questi
     https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html
-  ▸ The Iran war tested crypto. Here's how Dubai and bitcoin far
-    https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
 
-【關稅/貿易戰】4 則  🟢高信心
-  ▸ China to cut import tariffs on 936 goods starting Jan. 1, 20
-    https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-  ▸ SolarEdge stock price target cut to $20 by HSBC on tariff an
-    https://www.investing.com/news/analyst-ratings/solaredge-stock-price-target-cut-to-20-by-hsbc-on-tariff-and-supply-chain-risks-93CH-5105779
-  ▸ Tougher U.S. chip curbs put Washington and Beijing’s trade t
-    https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+【通膨上升】2 則  🟢高信心
+  ▸ 荷包縮水！路易莎宣布明起漲價 飲品、餐食、甜點全漲5元
+    https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%8C%85%E7%B8%AE%E6%B0%B4%EF%BC%81%E8%B7%AF%E6%98%93%E8%8E%8E%E5%AE%A3%E5%B8%83%E6%98%8E%E8%B5%B7%E6%BC%B2%E5%83%B9-%E9%A3%B2%E5%93%81%E3%80%81%E9%A4%90%E9%A3%9F%E3%80%81%E7%94%9C%E9%BB%9E%E5%85%A8%E6%BC%B25%E5%85%83-083111695.html
+  ▸ 包辦台灣近8成就業！經濟部揭《中小企業白皮書》：成本升、缺工是最大壓力
+    https://tw.stock.yahoo.com/news/%E5%8C%85%E8%BE%A6%E5%8F%B0%E7%81%A3%E8%BF%918%E6%88%90%E5%B0%B1%E6%A5%AD%EF%BC%81%E7%B6%93%E6%BF%9F%E9%83%A8%E6%8F%AD%E3%80%8A%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%99%BD%E7%9A%AE%E6%9B%B8%E3%80%8B%EF%BC%9A%E6%88%90%E6%9C%AC%E5%8D%87%E3%80%81%E7%BC%BA%E5%B7%A5%E6%98%AF%E6%9C%80%E5%A4%A7%E5%A3%93%E5%8A%9B-082039759.html
 
-【記憶體漲價】3 則  🟢高信心
-  ▸ 集邦：明年第1季NAND Flash恐跌　DRAM漲勢收斂
-    https://money.udn.com/money/story/5612/9968753
-  ▸ 陸雲端大廠縮手？韓系券商下修海力士出貨 DRAM、NAND 明年首季恐雙降
-    https://money.udn.com/money/story/5612/9968682
-  ▸ 記憶體漲勢變調！集邦估明年首季 DRAM 漲幅縮至3%至8% NAND 反轉下跌
-    https://money.udn.com/money/story/5612/9968673
+【政策補助】2 則  🟢高信心
+  ▸ 普發現金常態化？商總爭取以「消費券」型態發放
+    https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC%E7%8F%BE%E9%87%91%E5%B8%B8%E6%85%8B%E5%8C%96-%E5%95%86%E7%B8%BD%E7%88%AD%E5%8F%96%E4%BB%A5-%E6%B6%88%E8%B2%BB%E5%88%B8-%E5%9E%8B%E6%85%8B%E7%99%BC%E6%94%BE-082207840.html
+  ▸ 商總籲普發政策消費券帶動內需　許舒博：卓榮泰認為可行
+    https://money.udn.com/money/story/5612/9968838
 
 【油價上升】2 則  🟢高信心
   ▸ Trump says U.S. has 'total control' of Hormuz as Iran questi
@@ -55,26 +51,28 @@
   ▸ From AI bets to oil shocks: Turbulent 2026 in six charts
     https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
 
+【關稅/貿易戰】2 則  🟢高信心
+  ▸ Tougher U.S. chip curbs put Washington and Beijing’s trade t
+    https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+  ▸ Trump could hike tariffs on Canadian vehicles and auto parts
+    https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html
+
 【升息】1 則  🟡單篇
   ▸ Trump calls the Fed America’s biggest enemy. Here’s why — an
     https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
 
-【通膨上升】1 則  🟡單篇
-  ▸ 中研院調查：通膨預期升溫　逾6成看1年後CPI漲幅逾2%
-    https://money.udn.com/money/story/5612/9968754
-
 【景氣轉弱】1 則  🟡單篇
-  ▸ 房市還要冷2年？ 賴正鎰揭建商困境：利潤剩不到一半
-    https://tw.stock.yahoo.com/news/%E6%88%BF%E5%B8%82%E9%82%84%E8%A6%81%E5%86%B72%E5%B9%B4-%E8%B3%B4%E6%AD%A3%E9%8E%B0%E6%8F%AD%E5%BB%BA%E5%95%86%E5%9B%B0%E5%A2%83-%E5%88%A9%E6%BD%A4%E5%89%A9%E4%B8%8D%E5%88%B0-%E5%8D%8A-070100394.html
+  ▸ 包辦台灣近8成就業！經濟部揭《中小企業白皮書》：成本升、缺工是最大壓力
+    https://tw.stock.yahoo.com/news/%E5%8C%85%E8%BE%A6%E5%8F%B0%E7%81%A3%E8%BF%918%E6%88%90%E5%B0%B1%E6%A5%AD%EF%BC%81%E7%B6%93%E6%BF%9F%E9%83%A8%E6%8F%AD%E3%80%8A%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%99%BD%E7%9A%AE%E6%9B%B8%E3%80%8B%EF%BC%9A%E6%88%90%E6%9C%AC%E5%8D%87%E3%80%81%E7%BC%BA%E5%B7%A5%E6%98%AF%E6%9C%80%E5%A4%A7%E5%A3%93%E5%8A%9B-082039759.html
 
-【美元升值】1 則  🟡單篇
-  ▸ 日圓走貶帶動出口股買盤，日經指數週二上揚808.54點或1.35%
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E5%9C%93%E8%B5%B0%E8%B2%B6%E5%B8%B6%E5%8B%95%E5%87%BA%E5%8F%A3%E8%82%A1%E8%B2%B7%E7%9B%A4-%E6%97%A5%E7%B6%93%E6%8C%87%E6%95%B8%E9%80%B1%E4%BA%8C%E4%B8%8A%E6%8F%9A808-54%E9%BB%9E%E6%88%961-35-065456222.html
+【記憶體漲價】1 則  🟡單篇
+  ▸ TrendForce：估明年首季 DRAM 合約價漲幅收斂 NAND 轉為下跌
+    https://money.udn.com/money/story/5612/9968885
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +7.8  油電燃氣｜戰爭升溫、油價上升
- 2. 8917.TW      +7.8  油電燃氣｜戰爭升溫、油價上升
+ 1. 6505.TW      +8.6  油電燃氣｜戰爭升溫、通膨上升
+ 2. 8917.TW      +8.6  油電燃氣｜戰爭升溫、通膨上升
  3. 2880.TW      +3.4  金融｜戰爭升溫、升息
  4. 2881.TW      +3.4  金融｜戰爭升溫、升息
  5. 2882.TW      +3.4  金融｜戰爭升溫、升息
@@ -90,11 +88,11 @@
  2. 2609.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
  3. 2615.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
  4. 2618.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
- 5. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
- 6. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
- 7. 2317.TW      -2.9  電子零組件｜關稅/貿易戰、記憶體漲價
- 8. 2327.TW      -2.9  電子零組件｜關稅/貿易戰、記憶體漲價
- 9. 3037.TW      -2.9  電子零組件｜關稅/貿易戰、記憶體漲價
+ 5. 2317.TW      -3.1  電子零組件｜通膨上升、關稅/貿易戰
+ 6. 2327.TW      -3.1  電子零組件｜通膨上升、關稅/貿易戰
+ 7. 3037.TW      -3.1  電子零組件｜通膨上升、關稅/貿易戰
+ 8. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 9. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
 10. 2515.TW      -2.1  建材營造｜升息
 
 ────────────────────────────────
