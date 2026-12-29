@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>事件驅動選股日報 2026-12-29</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+  background: #f5f6fa; color: #2c3e50; padding: 20px;
+}
+.container { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 1.5rem; border-bottom: 3px solid #3498db; padding-bottom: 10px; margin-bottom: 6px; }
+h2 { font-size: 1.05rem; margin: 28px 0 8px; color: #34495e; }
+.meta { color: #888; font-size: .85rem; margin-bottom: 16px; }
+.stat-bar {
+  display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px;
+}
+.stat {
+  background: #fff; border-radius: 10px; padding: 14px 22px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08); text-align: center; flex: 1; min-width: 100px;
+}
+.stat strong { display: block; font-size: 2rem; color: #3498db; line-height: 1.1; }
+.stat.red  strong { color: #e74c3c; }
+.stat.blue strong { color: #2980b9; }
+table {
+  width: 100%; border-collapse: collapse; background: #fff;
+  border-radius: 10px; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+th {
+  background: #2c3e50; color: #fff; padding: 10px 12px;
+  font-size: .82rem; text-align: left;
+}
+td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; font-size: .87rem; vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #fafbfc; }
+.center { text-align: center; }
+.red  { color: #c0392b; font-weight: bold; }
+.blue { color: #2980b9; font-weight: bold; }
+.badge {
+  display: inline-block; padding: 2px 8px; border-radius: 4px;
+  font-size: .75rem; font-weight: bold;
+}
+.badge.green  { background: #d5f5e3; color: #1e8449; }
+.badge.orange { background: #fdebd0; color: #d35400; }
+.news-list {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.news-list li { line-height: 1.4; }
+.news-list a {
+  color: #2980b9; text-decoration: none; font-weight: 500;
+}
+.news-list a:hover { text-decoration: underline; }
+.url-text {
+  font-size: .72rem; color: #aaa; word-break: break-all;
+}
+.chart-box {
+  background: #fff; border-radius: 10px; padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-top: 8px;
+}
+.ai-summary-box {
+  background: #eaf2f8; border-left: 5px solid #2980b9; 
+  border-radius: 8px; padding: 16px 20px; margin-bottom: 20px;
+  font-size: .95rem; line-height: 1.6;
+}
+.ai-summary-box h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+footer {
+  margin-top: 40px; font-size: .78rem; color: #bbb; text-align: center; padding: 10px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>📊 事件驅動選股日報</h1>
+<p class="meta">2026-12-29 &nbsp;·&nbsp; 自動掃描</p>
+
+<div class="stat-bar">
+  <div class="stat"><strong>116</strong>則新聞</div>
+  <div class="stat"><strong>9</strong>個事件</div>
+  <div class="stat red"><strong>14</strong>買進信號</div>
+  <div class="stat blue"><strong>12</strong>賣出信號</div>
+</div>
+
+<div class="ai-summary-box"><h2>💡 AI 今日盤勢與焦點速報</h2><p>**【今日盤勢與焦點速報】**<br><br>【重點提要】<br>* **AI 發展與出口管制**：AI 應用風險持續引發關注，加上美中晶片出口管制措施再度加碼，牽動全球半導體與高科技供應鏈走向。<br>* **地緣政治與能源供應**：中東局勢與荷姆茲海峽控制權爭議升溫，引發市場對油價波動與能源供應穩定的擔憂。<br>* **國際貿易與關稅變動**：中國宣布調降部分商品進口關稅，同時美國持續祭出貿易與關稅壁壘，影響太陽能及科技等相關產業展望。<br>* **記憶體市況修正**：研調機構指出，受終端需求及雲端大廠動向影響，記憶體漲勢面臨收斂，明年首季 DRAM 漲幅恐趨緩且 NAND Flash 面臨下跌壓力。<br><br>【具體總結】<br>今日市場焦點集中於地緣政治緊張帶動的能源疑慮、美中科技與貿易壁壘升級，以及記憶體市況出現漲勢收斂訊號。多空交織下，整體盤勢波動加劇，資金在防禦性資產與科技股之間快速調配，市場正審慎評估總體經濟與產業供需的最新變化。</p></div>
+
+<!-- 事件表格 -->
+<h2>🔍 偵測到的事件 &amp; 新聞來源</h2>
+<table>
+  <tr>
+    <th>事件</th>
+    <th style="text-align:center;width:60px">則數</th>
+    <th style="text-align:center;width:80px">信心</th>
+    <th>相關新聞（點標題可看原文）</th>
+  </tr>
+  
+        <tr>
+          <td><strong>AI熱潮</strong></td>
+          <td class="center">14</td>
+          <td class="center"><span class="badge green">高信心</span></td>
+          <td><ul class="news-list"><li><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener">‘This keeps me awake at night’: Could rogue AI agents empty </a><br><span class="url-text">https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</span></li><li><a href="https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories" target="_blank" rel="noopener">Sound smart this holiday season with these conversation star</a><br><span class="url-text">https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories</span></li><li><a href="https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories" target="_blank" rel="noopener">It’s not just chips — how new controls on exports to China c</a><br><span class="url-text">https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories</span></li><li><a href="https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html" target="_blank" rel="noopener">From the jet fuel crunch to AI frenzy: 8 charts that defined</a><br><span class="url-text">https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html</span></li><li><a href="https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html" target="_blank" rel="noopener">The biggest winners of the data center backlash are hypersca</a><br><span class="url-text">https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>戰爭升溫</strong></td>
+          <td class="center">6</td>
+          <td class="center"><span class="badge green">高信心</span></td>
+          <td><ul class="news-list"><li><a href="https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html" target="_blank" rel="noopener">Trump says Cuba posed ‘direct threat to our homeland’ after </a><br><span class="url-text">https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html</span></li><li><a href="https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html" target="_blank" rel="noopener">Trump says U.S. has 'total control' of Hormuz as Iran questi</a><br><span class="url-text">https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html</span></li><li><a href="https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html" target="_blank" rel="noopener">The Iran war tested crypto. Here's how Dubai and bitcoin far</a><br><span class="url-text">https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html</span></li><li><a href="https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html" target="_blank" rel="noopener">U.S. strikes on Cuba disrupted flights. What travel insuranc</a><br><span class="url-text">https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html</span></li><li><a href="https://tw.news.yahoo.com/%E6%99%AE%E4%B8%81%E7%BD%95%E8%A6%8B%E4%BD%8E%E9%A0%AD%E9%81%93%E6%AD%89-%E5%9D%A6%E6%89%BF%E4%BF%84%E9%A3%9B%E5%BD%88%E9%97%96%E5%85%A5%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA-072400855.html" target="_blank" rel="noopener">普丁罕見低頭道歉！坦承俄飛彈闖入芬蘭領空</a><br><span class="url-text">https://tw.news.yahoo.com/%E6%99%AE%E4%B8%81%E7%BD%95%E8%A6%8B%E4%BD%8E%E9%A0%AD%E9%81%93%E6%AD%89-%E5%9D%A6%E6%89%BF%E4%BF%84%E9%A3%9B%E5%BD%88%E9%97%96%E5%85%A5%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA-072400855.html</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>關稅/貿易戰</strong></td>
+          <td class="center">4</td>
+          <td class="center"><span class="badge green">高信心</span></td>
+          <td><ul class="news-list"><li><a href="https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news" target="_blank" rel="noopener">China to cut import tariffs on 936 goods starting Jan. 1, 20</a><br><span class="url-text">https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news</span></li><li><a href="https://www.investing.com/news/analyst-ratings/solaredge-stock-price-target-cut-to-20-by-hsbc-on-tariff-and-supply-chain-risks-93CH-5105779" target="_blank" rel="noopener">SolarEdge stock price target cut to $20 by HSBC on tariff an</a><br><span class="url-text">https://www.investing.com/news/analyst-ratings/solaredge-stock-price-target-cut-to-20-by-hsbc-on-tariff-and-supply-chain-risks-93CH-5105779</span></li><li><a href="https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html" target="_blank" rel="noopener">Tougher U.S. chip curbs put Washington and Beijing’s trade t</a><br><span class="url-text">https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html</span></li><li><a href="https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html" target="_blank" rel="noopener">Trump could hike tariffs on Canadian vehicles and auto parts</a><br><span class="url-text">https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>記憶體漲價</strong></td>
+          <td class="center">3</td>
+          <td class="center"><span class="badge green">高信心</span></td>
+          <td><ul class="news-list"><li><a href="https://money.udn.com/money/story/5612/9968753" target="_blank" rel="noopener">集邦：明年第1季NAND Flash恐跌　DRAM漲勢收斂</a><br><span class="url-text">https://money.udn.com/money/story/5612/9968753</span></li><li><a href="https://money.udn.com/money/story/5612/9968682" target="_blank" rel="noopener">陸雲端大廠縮手？韓系券商下修海力士出貨 DRAM、NAND 明年首季恐雙降</a><br><span class="url-text">https://money.udn.com/money/story/5612/9968682</span></li><li><a href="https://money.udn.com/money/story/5612/9968673" target="_blank" rel="noopener">記憶體漲勢變調！集邦估明年首季 DRAM 漲幅縮至3%至8% NAND 反轉下跌</a><br><span class="url-text">https://money.udn.com/money/story/5612/9968673</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>油價上升</strong></td>
+          <td class="center">2</td>
+          <td class="center"><span class="badge green">高信心</span></td>
+          <td><ul class="news-list"><li><a href="https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html" target="_blank" rel="noopener">Trump says U.S. has 'total control' of Hormuz as Iran questi</a><br><span class="url-text">https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html</span></li><li><a href="https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html" target="_blank" rel="noopener">From AI bets to oil shocks: Turbulent 2026 in six charts</a><br><span class="url-text">https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>升息</strong></td>
+          <td class="center">1</td>
+          <td class="center"><span class="badge orange">單篇</span></td>
+          <td><ul class="news-list"><li><a href="https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories" target="_blank" rel="noopener">Trump calls the Fed America’s biggest enemy. Here’s why — an</a><br><span class="url-text">https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>通膨上升</strong></td>
+          <td class="center">1</td>
+          <td class="center"><span class="badge orange">單篇</span></td>
+          <td><ul class="news-list"><li><a href="https://money.udn.com/money/story/5612/9968754" target="_blank" rel="noopener">中研院調查：通膨預期升溫　逾6成看1年後CPI漲幅逾2%</a><br><span class="url-text">https://money.udn.com/money/story/5612/9968754</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>景氣轉弱</strong></td>
+          <td class="center">1</td>
+          <td class="center"><span class="badge orange">單篇</span></td>
+          <td><ul class="news-list"><li><a href="https://tw.stock.yahoo.com/news/%E6%88%BF%E5%B8%82%E9%82%84%E8%A6%81%E5%86%B72%E5%B9%B4-%E8%B3%B4%E6%AD%A3%E9%8E%B0%E6%8F%AD%E5%BB%BA%E5%95%86%E5%9B%B0%E5%A2%83-%E5%88%A9%E6%BD%A4%E5%89%A9%E4%B8%8D%E5%88%B0-%E5%8D%8A-070100394.html" target="_blank" rel="noopener">房市還要冷2年？ 賴正鎰揭建商困境：利潤剩不到一半</a><br><span class="url-text">https://tw.stock.yahoo.com/news/%E6%88%BF%E5%B8%82%E9%82%84%E8%A6%81%E5%86%B72%E5%B9%B4-%E8%B3%B4%E6%AD%A3%E9%8E%B0%E6%8F%AD%E5%BB%BA%E5%95%86%E5%9B%B0%E5%A2%83-%E5%88%A9%E6%BD%A4%E5%89%A9%E4%B8%8D%E5%88%B0-%E5%8D%8A-070100394.html</span></li></ul></td>
+        </tr>
+        <tr>
+          <td><strong>美元升值</strong></td>
+          <td class="center">1</td>
+          <td class="center"><span class="badge orange">單篇</span></td>
+          <td><ul class="news-list"><li><a href="https://tw.stock.yahoo.com/news/%E6%97%A5%E5%9C%93%E8%B5%B0%E8%B2%B6%E5%B8%B6%E5%8B%95%E5%87%BA%E5%8F%A3%E8%82%A1%E8%B2%B7%E7%9B%A4-%E6%97%A5%E7%B6%93%E6%8C%87%E6%95%B8%E9%80%B1%E4%BA%8C%E4%B8%8A%E6%8F%9A808-54%E9%BB%9E%E6%88%961-35-065456222.html" target="_blank" rel="noopener">日圓走貶帶動出口股買盤，日經指數週二上揚808.54點或1.35%</a><br><span class="url-text">https://tw.stock.yahoo.com/news/%E6%97%A5%E5%9C%93%E8%B5%B0%E8%B2%B6%E5%B8%B6%E5%8B%95%E5%87%BA%E5%8F%A3%E8%82%A1%E8%B2%B7%E7%9B%A4-%E6%97%A5%E7%B6%93%E6%8C%87%E6%95%B8%E9%80%B1%E4%BA%8C%E4%B8%8A%E6%8F%9A808-54%E9%BB%9E%E6%88%961-35-065456222.html</span></li></ul></td>
+        </tr>
+</table>
+
+<!-- 事件熱度圖 -->
+<h2>📈 事件熱度圖</h2>
+<div class="chart-box" style="height:320px">
+  <canvas id="chartEvents"></canvas>
+</div>
+
+<!-- 買進信號 -->
+<h2>▲ 買進信號 TOP 14</h2>
+<table>
+  <tr>
+    <th style="width:36px">#</th>
+    <th>代號</th>
+    <th style="text-align:center;width:70px">評分</th>
+    <th>產業</th>
+    <th>事件來源</th>
+    <th style="text-align:center;width:60px">信心</th>
+  </tr>
+  
+            <tr>
+              <td class="center">1</td>
+              <td><strong>6505.TW</strong></td>
+              <td class="center red">+7.8</td>
+              <td>油電燃氣</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">90%</td>
+            </tr>
+            <tr>
+              <td class="center">2</td>
+              <td><strong>8917.TW</strong></td>
+              <td class="center red">+7.8</td>
+              <td>油電燃氣</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">90%</td>
+            </tr>
+            <tr>
+              <td class="center">3</td>
+              <td><strong>2880.TW</strong></td>
+              <td class="center red">+3.4</td>
+              <td>金融</td>
+              <td>戰爭升溫、升息</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">4</td>
+              <td><strong>2881.TW</strong></td>
+              <td class="center red">+3.4</td>
+              <td>金融</td>
+              <td>戰爭升溫、升息</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">5</td>
+              <td><strong>2882.TW</strong></td>
+              <td class="center red">+3.4</td>
+              <td>金融</td>
+              <td>戰爭升溫、升息</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">6</td>
+              <td><strong>2884.TW</strong></td>
+              <td class="center red">+3.4</td>
+              <td>金融</td>
+              <td>戰爭升溫、升息</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">7</td>
+              <td><strong>2886.TW</strong></td>
+              <td class="center red">+3.4</td>
+              <td>金融</td>
+              <td>戰爭升溫、升息</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">8</td>
+              <td><strong>2382.TW</strong></td>
+              <td class="center red">+3.0</td>
+              <td>AI伺服器</td>
+              <td>AI熱潮</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">9</td>
+              <td><strong>2356.TW</strong></td>
+              <td class="center red">+3.0</td>
+              <td>AI伺服器</td>
+              <td>AI熱潮</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">10</td>
+              <td><strong>2308.TW</strong></td>
+              <td class="center red">+3.0</td>
+              <td>AI伺服器</td>
+              <td>AI熱潮</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">11</td>
+              <td><strong>3017.TW</strong></td>
+              <td class="center red">+3.0</td>
+              <td>AI伺服器</td>
+              <td>AI熱潮</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">12</td>
+              <td><strong>6669.TWO</strong></td>
+              <td class="center red">+3.0</td>
+              <td>AI伺服器</td>
+              <td>AI熱潮</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">13</td>
+              <td><strong>2408.TW</strong></td>
+              <td class="center red">+2.5</td>
+              <td>記憶體</td>
+              <td>記憶體漲價</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">14</td>
+              <td><strong>3260.TW</strong></td>
+              <td class="center red">+2.5</td>
+              <td>記憶體</td>
+              <td>記憶體漲價</td>
+              <td class="center">100%</td>
+            </tr>
+</table>
+
+<!-- 賣出信號 -->
+<h2>▼ 賣出信號 TOP 12</h2>
+<table>
+  <tr>
+    <th style="width:36px">#</th>
+    <th>代號</th>
+    <th style="text-align:center;width:70px">評分</th>
+    <th>產業</th>
+    <th>事件來源</th>
+    <th style="text-align:center;width:60px">信心</th>
+  </tr>
+  
+            <tr>
+              <td class="center">1</td>
+              <td><strong>2603.TW</strong></td>
+              <td class="center blue">-6.0</td>
+              <td>交通運輸及航運</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">2</td>
+              <td><strong>2609.TW</strong></td>
+              <td class="center blue">-6.0</td>
+              <td>交通運輸及航運</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">3</td>
+              <td><strong>2615.TW</strong></td>
+              <td class="center blue">-6.0</td>
+              <td>交通運輸及航運</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">4</td>
+              <td><strong>2618.TW</strong></td>
+              <td class="center blue">-6.0</td>
+              <td>交通運輸及航運</td>
+              <td>戰爭升溫、油價上升</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">5</td>
+              <td><strong>2901.TW</strong></td>
+              <td class="center blue">-3.0</td>
+              <td>休閒娛樂</td>
+              <td>戰爭升溫</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">6</td>
+              <td><strong>9941.TW</strong></td>
+              <td class="center blue">-3.0</td>
+              <td>休閒娛樂</td>
+              <td>戰爭升溫</td>
+              <td class="center">100%</td>
+            </tr>
+            <tr>
+              <td class="center">7</td>
+              <td><strong>2317.TW</strong></td>
+              <td class="center blue">-2.9</td>
+              <td>電子零組件</td>
+              <td>關稅/貿易戰、記憶體漲價</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">8</td>
+              <td><strong>2327.TW</strong></td>
+              <td class="center blue">-2.9</td>
+              <td>電子零組件</td>
+              <td>關稅/貿易戰、記憶體漲價</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">9</td>
+              <td><strong>3037.TW</strong></td>
+              <td class="center blue">-2.9</td>
+              <td>電子零組件</td>
+              <td>關稅/貿易戰、記憶體漲價</td>
+              <td class="center">85%</td>
+            </tr>
+            <tr>
+              <td class="center">10</td>
+              <td><strong>2515.TW</strong></td>
+              <td class="center blue">-2.1</td>
+              <td>建材營造</td>
+              <td>升息</td>
+              <td class="center">70%</td>
+            </tr>
+            <tr>
+              <td class="center">11</td>
+              <td><strong>5534.TW</strong></td>
+              <td class="center blue">-2.1</td>
+              <td>建材營造</td>
+              <td>升息</td>
+              <td class="center">70%</td>
+            </tr>
+            <tr>
+              <td class="center">12</td>
+              <td><strong>2504.TW</strong></td>
+              <td class="center blue">-2.1</td>
+              <td>建材營造</td>
+              <td>升息</td>
+              <td class="center">70%</td>
+            </tr>
+</table>
+
+<!-- 信號強度圖 -->
+<h2>📉 信號強度分布</h2>
+<div class="chart-box" style="height:420px">
+  <canvas id="chartSignals"></canvas>
+</div>
+
+<footer>由事件驅動選股系統自動產生 &nbsp;·&nbsp; 2026-12-29<br>本報告僅供參考，不構成投資建議</footer>
+
+</div><!-- /container -->
+
+<script>
+// 事件熱度圖
+(function() {
+  const ctx = document.getElementById('chartEvents').getContext('2d');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ["美元升值", "景氣轉弱", "通膨上升", "升息", "油價上升", "記憶體漲價", "關稅/貿易戰", "戰爭升溫", "AI熱潮"],
+      datasets: [{
+        label: '新聞則數',
+        data:   [1, 1, 1, 1, 2, 3, 4, 6, 14],
+        backgroundColor: ["rgba(243,156,18,0.8)", "rgba(243,156,18,0.8)", "rgba(243,156,18,0.8)", "rgba(243,156,18,0.8)", "rgba(46,204,113,0.8)", "rgba(46,204,113,0.8)", "rgba(46,204,113,0.8)", "rgba(46,204,113,0.8)", "rgba(46,204,113,0.8)"],
+        borderRadius: 4,
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: { callbacks: {
+          label: ctx => ctx.parsed.x + ' 則新聞'
+        }}
+      },
+      scales: {
+        x: { beginAtZero: true, ticks: { stepSize: 1 } },
+        y: { ticks: { font: { size: 13 } } }
+      }
+    }
+  });
+})();
+
+// 信號強度圖
+(function() {
+  const ctx = document.getElementById('chartSignals').getContext('2d');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ["3017.TW", "2308.TW", "2356.TW", "2382.TW", "2886.TW", "2884.TW", "2882.TW", "2881.TW", "2880.TW", "2618.TW", "2615.TW", "2609.TW", "2603.TW", "8917.TW", "6505.TW"],
+      datasets: [{
+        label: '信號分數',
+        data:   [3.0, 3.0, 3.0, 3.0, 3.4, 3.4, 3.4, 3.4, 3.4, -6.0, -6.0, -6.0, -6.0, 7.79, 7.79],
+        backgroundColor: ["rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)", "rgba(52,152,219,0.8)", "rgba(52,152,219,0.8)", "rgba(52,152,219,0.8)", "rgba(52,152,219,0.8)", "rgba(231,76,60,0.8)", "rgba(231,76,60,0.8)"],
+        borderRadius: 4,
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: { callbacks: {
+          label: ctx => (ctx.parsed.x > 0 ? '買進 ' : '賣出 ') + ctx.parsed.x.toFixed(1)
+        }}
+      },
+      scales: {
+        x: { ticks: { callback: v => (v > 0 ? '+' : '') + v } },
+        y: { ticks: { font: { size: 12 } } }
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
