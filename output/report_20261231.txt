@@ -1,0 +1,97 @@
+📊 事件驅動選股日報 2026-12-31
+════════════════════════════════
+掃描 123 則新聞  |  偵測 8 個事件
+
+💡 AI 今日盤勢與焦點速報
+────────────────────────────────
+**【今日盤勢與焦點速報】**
+
+【重點提要】
+* **AI與地緣政治競賽**：AI發展持續深化，帶動相關基礎建設與資安需求，但也伴隨地緣政治與網路安全風險，成為2027年投資人核心關注焦點。
+* **貿易保護主義升溫**：美國宣布對精煉銅進口加徵15%關稅，並簽署法案禁止中國車輛進口，持續重塑全球供應鏈與貿易格局。
+* **聯準會鷹派預期與升息壓力**：市場擔憂聯準會緊縮政策與高利率環境，壓抑亞洲股市表現，並使金價面臨連續多月回檔壓力。
+* **總體經濟與景氣疑慮**：中國製造業活動連續三個月收縮，加上美國餐飲業破產數創下新高，顯示部分實體經濟與消費動能出現放緩訊號。
+
+【具體總結】
+今日市場同時受到AI產業競賽、貿易保護政策升溫及聯準會鷹派預期的多空夾擊。一方面，科技與資安領域持續吸引資金目光；另一方面，關稅壁壘、地緣衝突風險及景氣轉弱的訊號，加劇了市場對全球經濟成長放緩與通膨黏著的擔憂，整體資金操作更趨保守。
+
+🔍 今日事件 & 新聞
+────────────────────────────────
+【AI熱潮】9 則  🟢高信心
+  ▸ Analysis-Wars, hacks and the AI race top investors’ 2027 geo
+    https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464
+  ▸ Asia stocks subdued amid AI, Fed tightening worries; annual 
+    https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449
+  ▸ Cybersecurity stocks look poised to soar again in 2027 as re
+    https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
+
+【關稅/貿易戰】5 則  🟢高信心
+  ▸ Trump imposes 15% tariff on refined copper imports from Janu
+    https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443
+  ▸ Reaction to US imposing import tariffs on refined copper
+    https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465
+  ▸ Trump signs legislation to ban Chinese cars through at least
+    https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html
+
+【戰爭升溫】4 則  🟢高信心
+  ▸ Analysis-Wars, hacks and the AI race top investors’ 2027 geo
+    https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464
+  ▸ China rehearsed keeping U.S. forces out of a Taiwan conflict
+    https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
+  ▸ Trump's Cuba strikes raise stakes for Rubio in 2028
+    https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html
+
+【升息】3 則  🟢高信心
+  ▸ Gold heads for 4th monthly loss on hawkish Fed outlook, set 
+    https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418
+  ▸ Asia stocks subdued amid AI, Fed tightening worries; annual 
+    https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449
+  ▸ Prediction market traders are split on rate outlook for 2027
+    https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html
+
+【景氣轉弱】2 則  🟢高信心
+  ▸ Restaurant bankruptcies hit record high in 2026
+    https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html
+  ▸ China's factory activity contracts for a third straight mont
+    https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html
+
+【美元貶值】1 則  🟡單篇
+  ▸ 年底交投清淡遇出口商拋匯，韓元/美元盤中升值0.8%，創兩週新高
+    https://tw.stock.yahoo.com/news/%E5%B9%B4%E5%BA%95%E4%BA%A4%E6%8A%95%E6%B8%85%E6%B7%A1%E9%81%87%E5%87%BA%E5%8F%A3%E5%95%86%E6%8B%8B%E5%8C%AF-%E9%9F%93%E5%85%83-%E7%BE%8E%E5%85%83%E7%9B%A4%E4%B8%AD%E5%8D%87%E5%80%BC0-8-%E5%89%B5%E5%85%A9%E9%80%B1%E6%96%B0%E9%AB%98-065717447.html
+
+【油價上升】1 則  🟡單篇
+  ▸ 印尼能源補貼支出暴增　政府檢討燃油價格
+    https://tw.stock.yahoo.com/news/%E5%8D%B0%E5%B0%BC%E8%83%BD%E6%BA%90%E8%A3%9C%E8%B2%BC%E6%94%AF%E5%87%BA%E6%9A%B4%E5%A2%9E-%E6%94%BF%E5%BA%9C%E6%AA%A2%E8%A8%8E%E7%87%83%E6%B2%B9%E5%83%B9%E6%A0%BC-061617133.html
+
+【政策補助】1 則  🟡單篇
+  ▸ 文化幣明早8點開跑！ 領取時間有變動 加碼、優惠一次看
+    https://tw.stock.yahoo.com/news/%E6%96%87%E5%8C%96%E5%B9%A3%E6%98%8E%E6%97%A98%E9%BB%9E%E9%96%8B%E8%B7%91-%E9%A0%98%E5%8F%96%E6%99%82%E9%96%93%E6%9C%89%E8%AE%8A%E5%8B%95-%E5%8A%A0%E7%A2%BC-%E5%84%AA%E6%83%A0-%E6%AC%A1%E7%9C%8B-061000574.html
+
+▲ 買進信號
+────────────────────────────────
+ 1. 6505.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
+ 2. 8917.TW      +5.1  油電燃氣｜戰爭升溫、油價上升
+ 3. 2880.TW      +4.0  金融｜戰爭升溫、升息
+ 4. 2881.TW      +4.0  金融｜戰爭升溫、升息
+ 5. 2882.TW      +4.0  金融｜戰爭升溫、升息
+ 6. 2884.TW      +4.0  金融｜戰爭升溫、升息
+ 7. 2886.TW      +4.0  金融｜戰爭升溫、升息
+ 8. 2382.TW      +3.0  AI伺服器｜AI熱潮
+ 9. 2356.TW      +3.0  AI伺服器｜AI熱潮
+10. 2308.TW      +3.0  AI伺服器｜AI熱潮
+
+▼ 賣出信號
+────────────────────────────────
+ 1. 2603.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 2. 2609.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 3. 2615.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 4. 2618.TW      -5.1  交通運輸及航運｜戰爭升溫、油價上升
+ 5. 2330.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
+ 6. 2454.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
+ 7. 2303.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
+ 8. 2344.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
+ 9. 3711.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
+10. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+
+────────────────────────────────
+⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
