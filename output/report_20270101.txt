@@ -1,84 +1,86 @@
 📊 事件驅動選股日報 2027-01-01
 ════════════════════════════════
-掃描 119 則新聞  |  偵測 9 個事件
+掃描 118 則新聞  |  偵測 9 個事件
 
 💡 AI 今日盤勢與焦點速報
 ────────────────────────────────
 **【今日盤勢與焦點速報】**
 
 【重點提要】
-* **AI與科技前景**：輝達雖面臨短期股價波動，但市場機構對其長線發展與2027年展望仍維持正向看法，相關AI基礎建設投資持續受到關注。
-* **國際貿易壁壘**：美加汽車關稅提高至35%，引發美中貿易與供應鏈新一輪對抗，地緣政治與貿易摩擦持續干擾市場情緒。
-* **地緣政治風險**：紅海海域安全疑慮再起，加上美中台局勢演練，推動油價創下近年較大漲幅，牽動能源成本與通膨預期。
-* **總體經濟與房市**：高利率環境持續衝擊房地產與內需消費，美國房貸利率居高不下，餐飲業破產潮與特定地區房市賠售警訊浮現。
+* **AI與科技股波動**：輝達（Nvidia）迎來2022年以來表現最差的一年，反映市場對高估值與成長動能的重新評估，連帶影響次世代通訊與相關AI供應鏈情緒。
+* **地緣政治與貿易壁壘**：美中貿易摩擦升溫，美國針對中國車輛祭出禁令並引發中國反制；同時美國將對加拿大汽車關稅調高至35%，加劇汽車產業與供應鏈成本壓力。
+* **能源供應與油價飆漲**：中東地緣政治風險升溫及紅海航運危機（如胡塞武裝組織部署水雷），推動油價創下五年來最大年度漲幅，進一步帶動美國煉油股強勢表現。
+* **通膨與貨幣政策壓力**：通膨居高不下迫使聯準會考慮進一步升息，房貸利率持續維持高檔，並壓抑加密貨幣等風險資產表現。
 
 【具體總結】
-今日盤勢受貿易關稅升溫、地緣政治風險與高利率環境夾擊影響，市場避險情緒濃厚。儘管AI長線題材仍獲機構支撐，但實體經濟面臨高利率與景氣轉弱壓力，餐飲與房市等內需產業疲態漸顯，資金流向趨於保守，增添整體市場的波動性。
+今日市場同時受到地緣政治緊張推升能源價格、貿易保護主義加劇汽車關稅成本，以及通膨僵固引發的升息擔憂夾擊。加上AI產業龍頭表現震盪，整體資金避險情緒升溫，市場正重新定價總體經濟與地緣風險帶來的不確定性。
 
 🔍 今日事件 & 新聞
 ────────────────────────────────
-【AI熱潮】14 則  🟢高信心
+【AI熱潮】21 則  🟢高信心
+  ▸ Neuberger Berman Next Generation Connectivity Fund declares 
+    https://seekingalpha.com/news/4687940-neuberger-berman-next-generation-connectivity-fund-declares-0_132-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
   ▸ FAA strikes deal for potential stake in AI firm Air Space In
     https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
-  ▸ 2027 housing market forecast: Mortgage rates, home prices an
-    https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html
-  ▸ 輝達股價創4年最差表現　華爾街仍看好2027翻身
-    https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E5%89%B54%E5%B9%B4%E6%9C%80%E5%B7%AE%E8%A1%A8%E7%8F%BE-%E8%8F%AF%E7%88%BE%E8%A1%97%E4%BB%8D%E7%9C%8B%E5%A5%BD2027%E7%BF%BB%E8%BA%AB-071222923.html
+  ▸ Nvidia’s stock just had its worst year since 2022. Why analy
+    https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
 
-【關稅/貿易戰】9 則  🟢高信心
-  ▸ Trump raises tariff on Canadian cars to 35%
-    https://seekingalpha.com/news/4687885-trump-raises-tariff-canadian-cars-35-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
+【關稅/貿易戰】6 則  🟢高信心
+  ▸ China vows countermeasures over U.S. car ban
+    https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641
   ▸ China vows countermeasures over US law banning Chinese cars
     https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638
   ▸ Trump hikes Canada auto tariffs to 35%
     https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
 
 【戰爭升溫】5 則  🟢高信心
-  ▸ China rehearsed keeping U.S. forces out of a Taiwan conflict
-    https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
+  ▸ Will the Iran war end in 2027? Why experts see a prolonged s
+    https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
   ▸ Houthis deploy mines at oil chokepoint in southern Red Sea, 
     https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html
   ▸ Oil prices post biggest annual gain in 5 years as Trump weig
     https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
 
-【景氣轉弱】3 則  🟢高信心
-  ▸ 中國2026年電影總票房　創下疫情後新低
-    https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B2026%E5%B9%B4%E9%9B%BB%E5%BD%B1%E7%B8%BD%E7%A5%A8%E6%88%BF-%E5%89%B5%E4%B8%8B%E7%96%AB%E6%83%85%E5%BE%8C%E6%96%B0%E4%BD%8E-071324841.html
-  ▸ 抱了9年還賠錢！「北市這地區」建案竟賠售270萬　專家揭房市警訊
-    https://tw.stock.yahoo.com/news/%E6%8A%B1%E4%BA%869%E5%B9%B4%E9%82%84%E8%B3%A0%E9%8C%A2-%E5%8C%97%E5%B8%82%E9%80%99%E5%9C%B0%E5%8D%80-%E5%BB%BA%E6%A1%88%E7%AB%9F%E8%B3%A0%E5%94%AE270%E8%90%AC-%E5%B0%88%E5%AE%B6%E6%8F%AD%E6%88%BF%E5%B8%82%E8%AD%A6%E8%A8%8A-060705937.html
-  ▸ 美國餐飲業2026年破產量暴增兩成 高利率與加盟成本夾殺掀倒閉潮
-    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%A4%90%E9%A3%B2%E6%A5%AD2026%E5%B9%B4%E7%A0%B4%E7%94%A2%E9%87%8F%E6%9A%B4%E5%A2%9E%E5%85%A9%E6%88%90-%E9%AB%98%E5%88%A9%E7%8E%87%E8%88%87%E5%8A%A0%E7%9B%9F%E6%88%90%E6%9C%AC%E5%A4%BE%E6%AE%BA%E6%8E%80%E5%80%92%E9%96%89%E6%BD%AE-053702779.html
-
-【升息】2 則  🟢高信心
+【升息】3 則  🟢高信心
+  ▸ Bitcoin pinned below $50k as 2027 heralds more rate pain
+    https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642
   ▸ Mortgage rates stuck above 7% cap a tough year for home buye
     https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories
-  ▸ 美國餐飲業2026年破產量暴增兩成 高利率與加盟成本夾殺掀倒閉潮
-    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%A4%90%E9%A3%B2%E6%A5%AD2026%E5%B9%B4%E7%A0%B4%E7%94%A2%E9%87%8F%E6%9A%B4%E5%A2%9E%E5%85%A9%E6%88%90-%E9%AB%98%E5%88%A9%E7%8E%87%E8%88%87%E5%8A%A0%E7%9B%9F%E6%88%90%E6%9C%AC%E5%A4%BE%E6%AE%BA%E6%8E%80%E5%80%92%E9%96%89%E6%BD%AE-053702779.html
+  ▸ 通膨居高不下逼聯準會升息兩次 美國實質薪資成長落後物價
+    https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E5%B1%85%E9%AB%98%E4%B8%8D%E4%B8%8B%E9%80%BC%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E5%85%A9%E6%AC%A1-%E7%BE%8E%E5%9C%8B%E5%AF%A6%E8%B3%AA%E8%96%AA%E8%B3%87%E6%88%90%E9%95%B7%E8%90%BD%E5%BE%8C%E7%89%A9%E5%83%B9-084729416.html
 
-【油價上升】2 則  🟢高信心
+【油價上升】3 則  🟢高信心
   ▸ Houthis deploy mines at oil chokepoint in southern Red Sea, 
     https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html
   ▸ Oil prices post biggest annual gain in 5 years as Trump weig
     https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+  ▸ 美國煉油股2026年飆漲逾一倍 裂解價差大增六成獲利亮眼
+    https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E7%85%89%E6%B2%B9%E8%82%A12026%E5%B9%B4%E9%A3%86%E6%BC%B2%E9%80%BE-%E5%80%8D-%E8%A3%82%E8%A7%A3%E5%83%B9%E5%B7%AE%E5%A4%A7%E5%A2%9E%E5%85%AD%E6%88%90%E7%8D%B2%E5%88%A9%E4%BA%AE%E7%9C%BC-071558441.html
 
-【政策補助】2 則  🟢高信心
-  ▸ 財長：普發現金首批1月26日入帳 領取期限至8月31日
-    https://tw.news.yahoo.com/%E8%B2%A1%E9%95%B7-%E6%99%AE%E7%99%BC%E7%8F%BE%E9%87%91%E9%A6%96%E6%89%B91%E6%9C%8826%E6%97%A5%E5%85%A5%E5%B8%B3-%E9%A0%98%E5%8F%96%E6%9C%9F%E9%99%90%E8%87%B38%E6%9C%8831%E6%97%A5-045802477.html
-  ▸ 普發現金1萬　莊翠雲：約458萬人1/26直接入帳
-    https://money.udn.com/money/story/5612/9974841
+【航運運價上升】2 則  🟢高信心
+  ▸ The strongest El Niño in decades is set to push up shipping 
+    https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+  ▸ 宅配貨運漲價！ 三業者齊漲 中華郵政：暫不跟進
+    https://money.udn.com/money/story/5612/9975084
 
-【美元貶值】1 則  🟡單篇
-  ▸ 日本來台短期研習生增　日圓貶值與海外物價上漲為主因
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC%E4%BE%86%E5%8F%B0%E7%9F%AD%E6%9C%9F%E7%A0%94%E7%BF%92%E7%94%9F%E5%A2%9E-%E6%97%A5%E5%9C%93%E8%B2%B6%E5%80%BC%E8%88%87%E6%B5%B7%E5%A4%96%E7%89%A9%E5%83%B9%E4%B8%8A%E6%BC%B2%E7%82%BA%E4%B8%BB%E5%9B%A0-045352670.html
+【通膨上升】2 則  🟢高信心
+  ▸ The strongest El Niño in decades is set to push up shipping 
+    https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+  ▸ 通膨居高不下逼聯準會升息兩次 美國實質薪資成長落後物價
+    https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E5%B1%85%E9%AB%98%E4%B8%8D%E4%B8%8B%E9%80%BC%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E5%85%A9%E6%AC%A1-%E7%BE%8E%E5%9C%8B%E5%AF%A6%E8%B3%AA%E8%96%AA%E8%B3%87%E6%88%90%E9%95%B7%E8%90%BD%E5%BE%8C%E7%89%A9%E5%83%B9-084729416.html
 
-【通膨上升】1 則  🟡單篇
-  ▸ 日本來台短期研習生增　日圓貶值與海外物價上漲為主因
-    https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%AC%E4%BE%86%E5%8F%B0%E7%9F%AD%E6%9C%9F%E7%A0%94%E7%BF%92%E7%94%9F%E5%A2%9E-%E6%97%A5%E5%9C%93%E8%B2%B6%E5%80%BC%E8%88%87%E6%B5%B7%E5%A4%96%E7%89%A9%E5%83%B9%E4%B8%8A%E6%BC%B2%E7%82%BA%E4%B8%BB%E5%9B%A0-045352670.html
+【政策補助】1 則  🟡單篇
+  ▸ 挹注102.6億元　衛福部調升全國醫師診察費
+    https://tw.stock.yahoo.com/news/%E6%8C%B9%E6%B3%A8102-6%E5%84%84%E5%85%83-%E8%A1%9B%E7%A6%8F%E9%83%A8%E8%AA%BF%E5%8D%87%E5%85%A8%E5%9C%8B%E9%86%AB%E5%B8%AB%E8%A8%BA%E5%AF%9F%E8%B2%BB-083438308.html
+
+【景氣轉弱】1 則  🟡單篇
+  ▸ 抱了9年還賠錢！「北市這地區」建案竟賠售270萬　專家揭房市警訊
+    https://tw.stock.yahoo.com/news/%E6%8A%B1%E4%BA%869%E5%B9%B4%E9%82%84%E8%B3%A0%E9%8C%A2-%E5%8C%97%E5%B8%82%E9%80%99%E5%9C%B0%E5%8D%80-%E5%BB%BA%E6%A1%88%E7%AB%9F%E8%B3%A0%E5%94%AE270%E8%90%AC-%E5%B0%88%E5%AE%B6%E6%8F%AD%E6%88%BF%E5%B8%82%E8%AD%A6%E8%A8%8A-060705937.html
 
 ▲ 買進信號
 ────────────────────────────────
- 1. 6505.TW      +7.8  油電燃氣｜戰爭升溫、油價上升
- 2. 8917.TW      +7.8  油電燃氣｜戰爭升溫、油價上升
+ 1. 6505.TW      +8.6  油電燃氣｜戰爭升溫、油價上升
+ 2. 8917.TW      +8.6  油電燃氣｜戰爭升溫、油價上升
  3. 2880.TW      +4.0  金融｜戰爭升溫、升息
  4. 2881.TW      +4.0  金融｜戰爭升溫、升息
  5. 2882.TW      +4.0  金融｜戰爭升溫、升息
@@ -90,16 +92,16 @@
 
 ▼ 賣出信號
 ────────────────────────────────
- 1. 2603.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
- 2. 2609.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
- 3. 2615.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
- 4. 2618.TW      -6.0  交通運輸及航運｜戰爭升溫、油價上升
- 5. 2330.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
- 6. 2454.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
- 7. 2303.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
- 8. 2344.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
- 9. 3711.TW      -4.4  半導體｜AI熱潮、關稅/貿易戰
-10. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 1. 2603.TW      -3.0  交通運輸及航運｜戰爭升溫、油價上升
+ 2. 2609.TW      -3.0  交通運輸及航運｜戰爭升溫、油價上升
+ 3. 2615.TW      -3.0  交通運輸及航運｜戰爭升溫、油價上升
+ 4. 2618.TW      -3.0  交通運輸及航運｜戰爭升溫、油價上升
+ 5. 2901.TW      -3.0  休閒娛樂｜戰爭升溫
+ 6. 9941.TW      -3.0  休閒娛樂｜戰爭升溫
+ 7. 2515.TW      -3.0  建材營造｜升息
+ 8. 5534.TW      -3.0  建材營造｜升息
+ 9. 2504.TW      -3.0  建材營造｜升息
+10. 2317.TW      -3.0  電子零組件｜關稅/貿易戰、航運運價上升
 
 ────────────────────────────────
 ⚠️ 本報告為自動掃描，僅供參考，不構成投資建議
